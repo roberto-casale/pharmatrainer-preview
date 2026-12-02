@@ -1,0 +1,1139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cholinergic agents · PharmaTrainer</title>
+  <meta name="theme-color" content="#f4f6fa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f141f" media="(prefers-color-scheme: dark)">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="PharmaTrainer">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preload" href="./atkinson-next-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./app.css">
+  <script src="./static.js" defer></script>
+  <script src="./alpine.min.js" defer></script>
+</head>
+<body class="" data-topic="Cholinergic agents">
+  
+  <header class="topbar">
+    <a class="brand" href="./index.html" aria-label="PharmaTrainer, home"><img src="./icon-192.png" alt="" width="34" height="34"><span>Pharma<b>Trainer</b></span></a>
+  </header>
+  
+  <main class="container ">
+    
+<div class="page-head">
+  <a class="back" href="./index.html">‹ Topics</a>
+  <h1>Cholinergic agents</h1>
+  <p class="muted">Cholinomimetics, anticholinesterase agents and cholinoblockers</p>
+</div>
+
+<section class="section"><div class="card prose"><p>Cholinergic receptors are muscarinic (M, G-protein coupled; subtypes M1–M5, all present in the CNS) and nicotinic (N, ligand-gated ion channels; NN in ganglia, NM in skeletal muscle). Cholinomimetics stimulate them directly or indirectly (anticholinesterase agents); cholinoblockers block M or N receptors.</p></div></section>
+
+<nav class="contents" aria-label="Contents">
+  <a class="chip" href="#figures">Figures</a>
+  <a class="chip" href="#g-cholinomimetics-direct">Direct-acting cholinomimetics</a><a class="chip" href="#g-anticholinesterase">Anticholinesterase agents (indirect-acting cholinomimetics)</a><a class="chip" href="#g-reactivators">Cholinesterase reactivators (oximes)</a><a class="chip" href="#g-m-cholinoblockers">M-cholinoblockers</a><a class="chip" href="#g-n-cholinoblockers">N-cholinoblockers</a>
+  <a class="chip" href="#receptors">Receptors</a>
+  <a class="chip" href="#mnemonics">Mnemonics</a>
+  <a class="chip" href="#facts">Key facts</a>
+  <a class="chip chip-practice" href="#practice">Practice ↓</a>
+</nav>
+
+
+<script type="application/json" id="figures-data">[{"id": "cholinergic-receptors", "title": "Cholinergic receptors", "file": "figure-cholinergic-receptors.jpg", "blank": "figure-cholinergic-receptors-blank.jpg", "caption": "Muscarinic M1–M5 and nicotinic NN and NM receptors, with the organs where they act.", "legend": "", "credit": ""}, {"id": "cholinomimetics", "title": "Cholinomimetics", "file": "figure-cholinomimetics.jpg", "blank": "figure-cholinomimetics-blank.jpg", "caption": "Direct-acting M-, N- and M,N-cholinomimetics with their target organs.", "legend": "", "credit": ""}, {"id": "anticholinesterases", "title": "Anticholinesterase agents", "file": "figure-anticholinesterases.jpg", "blank": "figure-anticholinesterases-blank.jpg", "caption": "Reversible and irreversible inhibitors of acetylcholinesterase.", "legend": "", "credit": ""}, {"id": "cholinoblockers", "title": "Cholinoblockers", "file": "figure-cholinoblockers.jpg", "blank": "figure-cholinoblockers-blank.jpg", "caption": "M-cholinoblockers, ganglioblockers and neuromuscular blockers (non-depolarizing and depolarizing).", "legend": "", "credit": ""}]</script>
+<section class="section" id="figures" x-data="figures(JSON.parse(document.getElementById('figures-data').textContent))">
+  <h2 class="section-title">The whole picture</h2>
+  <p class="muted small">The classification of this topic in the author's figures. Tap a figure to open it full screen, then pinch or press + to enlarge. "Test yourself" hides the names: say them from memory, then show them again.</p>
+  
+  <figure class="card figure">
+    <figcaption>
+      <h3 class="figure-title">Cholinergic receptors</h3>
+      <p class="muted small">Muscarinic M1–M5 and nicotinic NN and NM receptors, with the organs where they act.</p>
+    </figcaption>
+    <button type="button" class="figure-open" @click="open(0)" aria-label="Enlarge the figure Cholinergic receptors">
+      <img src="./figure-cholinergic-receptors.jpg" :src="src(0)" alt="Cholinergic receptors" loading="lazy" @load="loaded(0)" @error="failed(0)">
+      <span class="figure-loading" x-show="busy[0]" x-text="busyText(0)" x-cloak></span>
+    </button>
+    
+    <label class="figure-test"><input type="checkbox" :checked="!!blank[0]" @change="toggle(0, $event.target.checked)"> Test yourself: hide the names</label>
+    
+    
+    
+  </figure>
+  
+  <figure class="card figure">
+    <figcaption>
+      <h3 class="figure-title">Cholinomimetics</h3>
+      <p class="muted small">Direct-acting M-, N- and M,N-cholinomimetics with their target organs.</p>
+    </figcaption>
+    <button type="button" class="figure-open" @click="open(1)" aria-label="Enlarge the figure Cholinomimetics">
+      <img src="./figure-cholinomimetics.jpg" :src="src(1)" alt="Cholinomimetics" loading="lazy" @load="loaded(1)" @error="failed(1)">
+      <span class="figure-loading" x-show="busy[1]" x-text="busyText(1)" x-cloak></span>
+    </button>
+    
+    <label class="figure-test"><input type="checkbox" :checked="!!blank[1]" @change="toggle(1, $event.target.checked)"> Test yourself: hide the names</label>
+    
+    
+    
+  </figure>
+  
+  <figure class="card figure">
+    <figcaption>
+      <h3 class="figure-title">Anticholinesterase agents</h3>
+      <p class="muted small">Reversible and irreversible inhibitors of acetylcholinesterase.</p>
+    </figcaption>
+    <button type="button" class="figure-open" @click="open(2)" aria-label="Enlarge the figure Anticholinesterase agents">
+      <img src="./figure-anticholinesterases.jpg" :src="src(2)" alt="Anticholinesterase agents" loading="lazy" @load="loaded(2)" @error="failed(2)">
+      <span class="figure-loading" x-show="busy[2]" x-text="busyText(2)" x-cloak></span>
+    </button>
+    
+    <label class="figure-test"><input type="checkbox" :checked="!!blank[2]" @change="toggle(2, $event.target.checked)"> Test yourself: hide the names</label>
+    
+    
+    
+  </figure>
+  
+  <figure class="card figure">
+    <figcaption>
+      <h3 class="figure-title">Cholinoblockers</h3>
+      <p class="muted small">M-cholinoblockers, ganglioblockers and neuromuscular blockers (non-depolarizing and depolarizing).</p>
+    </figcaption>
+    <button type="button" class="figure-open" @click="open(3)" aria-label="Enlarge the figure Cholinoblockers">
+      <img src="./figure-cholinoblockers.jpg" :src="src(3)" alt="Cholinoblockers" loading="lazy" @load="loaded(3)" @error="failed(3)">
+      <span class="figure-loading" x-show="busy[3]" x-text="busyText(3)" x-cloak></span>
+    </button>
+    
+    <label class="figure-test"><input type="checkbox" :checked="!!blank[3]" @change="toggle(3, $event.target.checked)"> Test yourself: hide the names</label>
+    
+    
+    
+  </figure>
+  
+
+  <div class="lightbox" x-show="current !== null" x-cloak role="dialog" aria-modal="true" aria-label="Figure" @keydown.escape.window="close()">
+    <div class="lightbox-bar">
+      <span class="lightbox-title" x-text="title()"></span>
+      <button type="button" @click="zoomOut()" aria-label="Smaller">−</button>
+      <button type="button" @click="zoomIn()" aria-label="Larger">+</button>
+      <button type="button" @click="close()" aria-label="Close">✕</button>
+    </div>
+    <div class="lightbox-scroll" x-ref="scroll" @dblclick="toggleZoom($event)"><img :src="current === null ? '' : src(current)" :style="'width:' + width + 'px'" alt="" draggable="false" @load="current !== null && loaded(current)" @error="current !== null && failed(current)"></div>
+    <div class="lightbox-foot">
+      <label class="figure-test" x-show="current !== null && figures[current].blank"><input type="checkbox" :checked="current !== null && !!blank[current]" @change="toggle(current, $event.target.checked)"> Hide the names</label>
+      <span class="muted small" x-show="!(current !== null && busy[current])">Pinch, double-tap or press + to enlarge; drag to move around.</span>
+      <span class="small figure-busy" x-show="current !== null && busy[current]" x-text="current === null ? '' : busyText(current)"></span>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+<section class="section">
+  
+  <h2 class="section-title anchor" id="g-cholinomimetics-direct">Direct-acting cholinomimetics</h2>
+  <p class="muted group-summary">Drugs that stimulate cholinergic receptors themselves.</p>
+  
+  
+  <h3 class="group-title">M-cholinomimetics</h3>
+  <p class="muted group-summary">Act selectively on muscarinic (M) receptors.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Muscarine</h4>
+    <button type="button" class="say" @click="say(&#34;Muscarine&#34;)" aria-label="Pronounce Muscarine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M</p>
+  <p>Stimulates muscarinic receptors.</p>
+  
+  <p class="muted small">Alkaloid of the fly agaric (Amanita muscaria); it gave its name to muscarinic receptors and is not used as a medicine.</p>
+  
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Pilocarpine</h4>
+    <button type="button" class="say" @click="say(&#34;Pilocarpine&#34;)" aria-label="Pronounce Pilocarpine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M</p>
+  <p>Causes miosis and a decrease in intraocular pressure.</p>
+  <p class="uses"><span class="use">Glaucoma</span></p>
+  
+  <p class="muted tiny">Listed: SRM, VEM, FDA, WHO</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Bethanechol</h4>
+    <button type="button" class="say" @click="say(&#34;Bethanechol&#34;)" aria-label="Pronounce Bethanechol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M</p>
+  <p>Increases the tone and motility of the intestines and bladder.</p>
+  <p class="uses"><span class="use">Atony of the intestines and bladder</span></p>
+  
+  <p class="muted tiny">Listed: SRM, FDA</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Cevimeline</h4>
+    <button type="button" class="say" @click="say(&#34;Cevimeline&#34;)" aria-label="Pronounce Cevimeline"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M</p>
+  <p>Stimulates secretion of the salivary glands.</p>
+  <p class="uses"><span class="use">Xerostomia (dry mouth)</span></p>
+  
+  <p class="muted tiny">Listed: FDA</p>
+</article>
+</div>
+  
+
+  <h3 class="group-title">N-cholinomimetics</h3>
+  <p class="muted group-summary">Act selectively on nicotinic (N) receptors.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Nicotine</h4>
+    <button type="button" class="say" @click="say(&#34;Nicotine&#34;)" aria-label="Pronounce Nicotine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">N</p>
+  <p>Stimulates nicotinic receptors.</p>
+  <p class="uses"><span class="use">Nicotine addiction</span></p>
+  <p class="muted small">Tobacco leaf alkaloid; it gave its name to nicotinic receptors. Prescribed in the fight against nicotine addiction.</p>
+  <p class="muted tiny">Listed: SRM, FDA, WHO</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Varenicline</h4>
+    <button type="button" class="say" @click="say(&#34;Varenicline&#34;)" aria-label="Pronounce Varenicline"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">N</p>
+  <p>Stimulates nicotinic receptors.</p>
+  <p class="uses"><span class="use">Nicotine addiction</span></p>
+  
+  <p class="muted tiny">Listed: SRM, FDA, WHO</p>
+</article>
+</div>
+  
+
+  <h3 class="group-title">M, N-cholinomimetics</h3>
+  <p class="muted group-summary">Act non-selectively on both M and N receptors.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Acetylcholine</h4>
+    <button type="button" class="say" @click="say(&#34;Acetylcholine&#34;)" aria-label="Pronounce Acetylcholine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M, N</p>
+  <p>Bradycardia and a decrease in blood pressure (vasodilation), increased secretion of the digestive glands, increased GIT motility and bladder tone. Destroyed by acetylcholinesterase within about 30 seconds.</p>
+  <p class="uses"><span class="use">Miosis during eye surgery</span><span class="use">Experimental pharmacology</span></p>
+  
+  <p class="muted tiny">Listed: FDA</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Methacholine</h4>
+    <button type="button" class="say" @click="say(&#34;Methacholine&#34;)" aria-label="Pronounce Methacholine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M, N</p>
+  <p>Causes bronchoconstriction: after inhalation, spirometry worsens by 20% or more in bronchial asthma.</p>
+  <p class="uses"><span class="use">Provocative test for bronchial asthma</span></p>
+  
+  <p class="muted tiny">Listed: FDA</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Carbachol</h4>
+    <button type="button" class="say" @click="say(&#34;Carbachol&#34;)" aria-label="Pronounce Carbachol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M, N</p>
+  <p>Decreases intraocular pressure.</p>
+  <p class="uses"><span class="use">Glaucoma</span><span class="use">Experimental pharmacology</span></p>
+  
+  <p class="muted tiny">Listed: FDA, WHO</p>
+</article>
+</div>
+  
+
+
+  <h2 class="section-title anchor" id="g-anticholinesterase">Anticholinesterase agents (indirect-acting cholinomimetics)</h2>
+  <p class="muted group-summary">Block acetylcholinesterase, so acetylcholine accumulates in the synaptic cleft and acts on M and N receptors.</p>
+  
+  
+  <h3 class="group-title">Reversible anticholinesterase agents</h3>
+  <p class="muted group-summary">Bind the enzyme reversibly; used in myasthenia gravis, Alzheimer&#39;s disease, atony of the GIT and bladder.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Edrophonium</h4>
+    <button type="button" class="say" @click="say(&#34;Edrophonium&#34;)" aria-label="Pronounce Edrophonium"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M, N (indirectly)</p>
+  <p>Short-acting reversible inhibition of acetylcholinesterase.</p>
+  <p class="uses"><span class="use">Diagnosis of myasthenia gravis</span></p>
+  <p class="muted small">Formerly used for the diagnosis of myasthenia gravis; now neostigmine is used.</p>
+  
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Neostigmine</h4>
+    <button type="button" class="say" @click="say(&#34;Neostigmine&#34;)" aria-label="Pronounce Neostigmine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M, N (indirectly)</p>
+  <p>Reversible inhibition of acetylcholinesterase: acetylcholine accumulates and stimulates M and N receptors.</p>
+  <p class="uses"><span class="use">Myasthenia gravis (diagnosis and treatment)</span><span class="use">Stimulation of the GIT and bladder</span><span class="use">Reversal of non-depolarizing neuromuscular block</span></p>
+  <p class="muted small">Test dose: if muscle tone increases, the therapeutic dose must be increased; if it decreases, there is a cholinergic crisis (overdose) and the dose must be reduced. Followed by atropine when reversing neuromuscular block.</p>
+  <p class="muted tiny">Listed: SRM, VEM, FDA, WHO</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Pyridostigmine</h4>
+    <button type="button" class="say" @click="say(&#34;Pyridostigmine&#34;)" aria-label="Pronounce Pyridostigmine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M, N (indirectly)</p>
+  <p>Longer-acting reversible inhibition of acetylcholinesterase.</p>
+  <p class="uses"><span class="use">Myasthenia gravis (treatment)</span><span class="use">Stimulation of the GIT and bladder</span></p>
+  
+  <p class="muted tiny">Listed: SRM, FDA, WHO</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Physostigmine</h4>
+    <button type="button" class="say" @click="say(&#34;Physostigmine&#34;)" aria-label="Pronounce Physostigmine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M, N (indirectly)</p>
+  <p>Longer-acting reversible inhibition of acetylcholinesterase; penetrates the CNS.</p>
+  <p class="uses"><span class="use">Myasthenia gravis (treatment)</span><span class="use">Poisoning by cholinoblockers (atropine)</span></p>
+  
+  
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Donepezil</h4>
+    <button type="button" class="say" @click="say(&#34;Donepezil&#34;)" aria-label="Pronounce Donepezil"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M, N (indirectly)</p>
+  <p>Reversible inhibition of acetylcholinesterase in the CNS.</p>
+  <p class="uses"><span class="use">Alzheimer&#39;s disease</span></p>
+  
+  <p class="muted tiny">Listed: FDA</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Rivastigmine</h4>
+    <button type="button" class="say" @click="say(&#34;Rivastigmine&#34;)" aria-label="Pronounce Rivastigmine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M, N (indirectly)</p>
+  <p>Reversible inhibition of acetylcholinesterase in the CNS.</p>
+  <p class="uses"><span class="use">Alzheimer&#39;s disease</span></p>
+  
+  <p class="muted tiny">Listed: SRM, VEM, FDA</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Galantamine</h4>
+    <button type="button" class="say" @click="say(&#34;Galantamine&#34;)" aria-label="Pronounce Galantamine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M, N (indirectly)</p>
+  <p>Reversible inhibition of acetylcholinesterase; penetrates the CNS.</p>
+  <p class="uses"><span class="use">Alzheimer&#39;s disease</span><span class="use">Poisoning by cholinoblockers (atropine)</span></p>
+  
+  <p class="muted tiny">Listed: SRM, VEM, FDA</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Tacrine</h4>
+    <button type="button" class="say" @click="say(&#34;Tacrine&#34;)" aria-label="Pronounce Tacrine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M, N (indirectly)</p>
+  <p>Reversible inhibition of acetylcholinesterase in the CNS.</p>
+  <p class="uses"><span class="use">Alzheimer&#39;s disease</span></p>
+  
+  
+</article>
+</div>
+  
+
+  <h3 class="group-title">Irreversible anticholinesterase agents (organophosphates)</h3>
+  <p class="muted group-summary">Synthetic organophosphorus compounds that bind acetylcholinesterase covalently: nerve agents, insecticides, two glaucoma drugs.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Soman</h4>
+    <button type="button" class="say" @click="say(&#34;Soman&#34;)" aria-label="Pronounce Soman"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M, N (indirectly)</p>
+  <p>Covalent, irreversible binding to acetylcholinesterase.</p>
+  
+  <p class="muted small">Neuroparalytic poison used as a chemical weapon.</p>
+  
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Sarin</h4>
+    <button type="button" class="say" @click="say(&#34;Sarin&#34;)" aria-label="Pronounce Sarin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M, N (indirectly)</p>
+  <p>Covalent, irreversible binding to acetylcholinesterase.</p>
+  
+  <p class="muted small">Neuroparalytic poison used as a chemical weapon.</p>
+  
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Tabun</h4>
+    <button type="button" class="say" @click="say(&#34;Tabun&#34;)" aria-label="Pronounce Tabun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M, N (indirectly)</p>
+  <p>Covalent, irreversible binding to acetylcholinesterase.</p>
+  
+  <p class="muted small">Neuroparalytic poison used as a chemical weapon.</p>
+  
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Echothiophate</h4>
+    <button type="button" class="say" @click="say(&#34;Echothiophate&#34;)" aria-label="Pronounce Echothiophate"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M, N (indirectly)</p>
+  <p>Irreversible inhibition of acetylcholinesterase in the eye: decrease in intraocular pressure.</p>
+  <p class="uses"><span class="use">Glaucoma</span></p>
+  
+  <p class="muted tiny">Listed: FDA</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Demecarium</h4>
+    <button type="button" class="say" @click="say(&#34;Demecarium&#34;)" aria-label="Pronounce Demecarium"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M, N (indirectly)</p>
+  <p>Irreversible inhibition of acetylcholinesterase in the eye: decrease in intraocular pressure.</p>
+  <p class="uses"><span class="use">Glaucoma</span></p>
+  
+  
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Malathion (carbophos)</h4>
+    <button type="button" class="say" @click="say(&#34;Malathion (carbophos)&#34;)" aria-label="Pronounce Malathion (carbophos)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M, N (indirectly)</p>
+  <p>Irreversible inhibition of acetylcholinesterase.</p>
+  
+  <p class="muted small">Organophosphate insecticide; less toxic to mammals, whose plasma carboxylesterases metabolize it to inactive products.</p>
+  
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Parathion (thiophos)</h4>
+    <button type="button" class="say" @click="say(&#34;Parathion (thiophos)&#34;)" aria-label="Pronounce Parathion (thiophos)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M, N (indirectly)</p>
+  <p>Irreversible inhibition of acetylcholinesterase.</p>
+  
+  <p class="muted small">Organophosphate insecticide; less toxic to mammals, whose plasma carboxylesterases metabolize it to inactive products.</p>
+  
+</article>
+</div>
+  
+
+
+  <h2 class="section-title anchor" id="g-reactivators">Cholinesterase reactivators (oximes)</h2>
+  <p class="muted group-summary">Dephosphorylate acetylcholinesterase after organophosphate poisoning; effective only in the first hours.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Pralidoxime</h4>
+    <button type="button" class="say" @click="say(&#34;Pralidoxime&#34;)" aria-label="Pronounce Pralidoxime"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  
+  <p>Oxime: dephosphorylates acetylcholinesterase and restores its activity, only in the first few hours after poisoning.</p>
+  <p class="uses"><span class="use">Poisoning by organophosphorus compounds</span></p>
+  <p class="muted small">Given together with atropine.</p>
+  
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Trimedoxime</h4>
+    <button type="button" class="say" @click="say(&#34;Trimedoxime&#34;)" aria-label="Pronounce Trimedoxime"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  
+  <p>Oxime: dephosphorylates acetylcholinesterase and restores its activity, only in the first few hours after poisoning.</p>
+  <p class="uses"><span class="use">Poisoning by organophosphorus compounds</span></p>
+  <p class="muted small">Given together with atropine.</p>
+  
+</article>
+</div>
+  
+
+  <h2 class="section-title anchor" id="g-m-cholinoblockers">M-cholinoblockers</h2>
+  <p class="muted group-summary">Antagonists of muscarinic receptors: non-selective, M1-selective or M3-selective.</p>
+  
+  
+  <h3 class="group-title">Non-selective M-cholinoblockers</h3>
+  <p class="muted group-summary">Block all M subtypes: belladonna alkaloids and their derivatives, bronchial and central M-blockers.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Atropine</h4>
+    <button type="button" class="say" @click="say(&#34;Atropine&#34;)" aria-label="Pronounce Atropine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M</p>
+  <p>Blocks all M receptors: mydriasis and accommodation paralysis, decreased tone of the GIT, increased heart rate (M2 blockade), decreased secretion of salivary and bronchial glands.</p>
+  <p class="uses"><span class="use">Mydriasis and accommodation paralysis in ophthalmology</span><span class="use">Spasms of the GIT</span><span class="use">Atrioventricular block and bradycardia</span><span class="use">Premedication before anesthesia</span><span class="use">Poisoning by M-cholinomimetics and anticholinesterase agents</span></p>
+  <p class="muted small">Alkaloid of plants of the nightshade family (belladonna, henbane, dope). In premedication it also prevents reflex bradycardia.</p>
+  <p class="muted tiny">Listed: SRM, VEM, FDA, WHO</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Hyoscine butylbromide</h4>
+    <button type="button" class="say" @click="say(&#34;Hyoscine butylbromide&#34;)" aria-label="Pronounce Hyoscine butylbromide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M</p>
+  <p>Reduces the tone of the GIT.</p>
+  <p class="uses"><span class="use">Spasms of the GIT</span></p>
+  <p class="muted small">Nightshade alkaloid derivative.</p>
+  <p class="muted tiny">Listed: SRM, WHO</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Scopolamine</h4>
+    <button type="button" class="say" @click="say(&#34;Scopolamine&#34;)" aria-label="Pronounce Scopolamine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M</p>
+  <p>Blocks M receptors; unlike atropine it has a sedative effect.</p>
+  <p class="uses"><span class="use">Motion sickness</span></p>
+  <p class="muted small">Nightshade alkaloid.</p>
+  <p class="muted tiny">Listed: FDA, WHO</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Homatropine</h4>
+    <button type="button" class="say" @click="say(&#34;Homatropine&#34;)" aria-label="Pronounce Homatropine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M</p>
+  <p>Mydriasis and accommodation paralysis.</p>
+  <p class="uses"><span class="use">Mydriasis and accommodation paralysis in ophthalmology</span></p>
+  
+  <p class="muted tiny">Listed: FDA, WHO</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Platyphylline</h4>
+    <button type="button" class="say" @click="say(&#34;Platyphylline&#34;)" aria-label="Pronounce Platyphylline"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M</p>
+  <p>Effects similar to atropine.</p>
+  <p class="uses"><span class="use">Spasms of smooth muscles (atropine-like action)</span></p>
+  <p class="muted small">Ragwort alkaloid.</p>
+  <p class="muted tiny">Listed: SRM, VEM</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Ipratropium bromide</h4>
+    <button type="button" class="say" @click="say(&#34;Ipratropium bromide&#34;)" aria-label="Pronounce Ipratropium bromide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M</p>
+  <p>Reduces bronchospasm and secretion of the bronchial glands.</p>
+  <p class="uses"><span class="use">COPD and bronchial asthma</span></p>
+  <p class="muted small">Inhaled.</p>
+  <p class="muted tiny">Listed: SRM, VEM, FDA, WHO</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Umeclidinium bromide</h4>
+    <button type="button" class="say" @click="say(&#34;Umeclidinium bromide&#34;)" aria-label="Pronounce Umeclidinium bromide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M</p>
+  <p>Reduces bronchospasm and secretion of the bronchial glands.</p>
+  <p class="uses"><span class="use">COPD and bronchial asthma</span></p>
+  <p class="muted small">Inhaled.</p>
+  <p class="muted tiny">Listed: SRM, VEM, FDA, WHO</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Biperiden</h4>
+    <button type="button" class="say" @click="say(&#34;Biperiden&#34;)" aria-label="Pronounce Biperiden"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M (central)</p>
+  <p>Blocks central cholinergic receptors.</p>
+  <p class="uses"><span class="use">Parkinson&#39;s disease</span></p>
+  
+  <p class="muted tiny">Listed: SRM, VEM, WHO</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Trihexyphenidyl</h4>
+    <button type="button" class="say" @click="say(&#34;Trihexyphenidyl&#34;)" aria-label="Pronounce Trihexyphenidyl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M (central)</p>
+  <p>Blocks central cholinergic receptors.</p>
+  <p class="uses"><span class="use">Parkinson&#39;s disease</span></p>
+  
+  <p class="muted tiny">Listed: SRM, VEM, FDA, WHO</p>
+</article>
+</div>
+  
+
+  <h3 class="group-title">M1-selective cholinoblockers</h3>
+  <p class="muted group-summary">Reduce gastric acid secretion.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Pirenzepine</h4>
+    <button type="button" class="say" @click="say(&#34;Pirenzepine&#34;)" aria-label="Pronounce Pirenzepine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M1</p>
+  <p>Selective M1 blockade: less histamine release and less HCl secretion in the stomach.</p>
+  <p class="uses"><span class="use">Gastric and duodenal ulcers</span></p>
+  
+  
+</article>
+</div>
+  
+
+  <h3 class="group-title">M3-selective cholinoblockers</h3>
+  <p class="muted group-summary">Predominantly block M3 receptors of the bronchi, the eye or the bladder.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Tiotropium</h4>
+    <button type="button" class="say" @click="say(&#34;Tiotropium&#34;)" aria-label="Pronounce Tiotropium"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M3</p>
+  <p>Reduces bronchospasm and secretion of the bronchial glands.</p>
+  <p class="uses"><span class="use">COPD and bronchial asthma</span></p>
+  <p class="muted small">More selective to M3 than ipratropium.</p>
+  <p class="muted tiny">Listed: SRM, VEM, FDA, WHO</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Aclidinium</h4>
+    <button type="button" class="say" @click="say(&#34;Aclidinium&#34;)" aria-label="Pronounce Aclidinium"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M3</p>
+  <p>Reduces bronchospasm and secretion of the bronchial glands.</p>
+  <p class="uses"><span class="use">COPD and bronchial asthma</span></p>
+  <p class="muted small">More selective to M3 than ipratropium.</p>
+  <p class="muted tiny">Listed: SRM, VEM, FDA, WHO</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Tropicamide</h4>
+    <button type="button" class="say" @click="say(&#34;Tropicamide&#34;)" aria-label="Pronounce Tropicamide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M3</p>
+  <p>Mydriasis and cycloplegia.</p>
+  <p class="uses"><span class="use">Mydriasis and cycloplegia in ophthalmology</span></p>
+  
+  <p class="muted tiny">Listed: SRM, VEM, FDA, WHO</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Cyclopentolate</h4>
+    <button type="button" class="say" @click="say(&#34;Cyclopentolate&#34;)" aria-label="Pronounce Cyclopentolate"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M3</p>
+  <p>Mydriasis and cycloplegia.</p>
+  <p class="uses"><span class="use">Mydriasis and cycloplegia in ophthalmology</span></p>
+  
+  <p class="muted tiny">Listed: SRM, FDA, WHO</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Tolterodine</h4>
+    <button type="button" class="say" @click="say(&#34;Tolterodine&#34;)" aria-label="Pronounce Tolterodine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M3</p>
+  <p>Blocks M3 receptors of the bladder.</p>
+  <p class="uses"><span class="use">Overactive bladder</span></p>
+  
+  <p class="muted tiny">Listed: SRM, FDA</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Oxybutynin</h4>
+    <button type="button" class="say" @click="say(&#34;Oxybutynin&#34;)" aria-label="Pronounce Oxybutynin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M3</p>
+  <p>Blocks M3 receptors of the bladder.</p>
+  <p class="uses"><span class="use">Overactive bladder</span></p>
+  
+  <p class="muted tiny">Listed: SRM, FDA</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Trospium chloride</h4>
+    <button type="button" class="say" @click="say(&#34;Trospium chloride&#34;)" aria-label="Pronounce Trospium chloride"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M3</p>
+  <p>Blocks M3 receptors of the bladder.</p>
+  <p class="uses"><span class="use">Overactive bladder</span></p>
+  
+  <p class="muted tiny">Listed: SRM, FDA</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Darifenacin</h4>
+    <button type="button" class="say" @click="say(&#34;Darifenacin&#34;)" aria-label="Pronounce Darifenacin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M3</p>
+  <p>Blocks M3 receptors of the bladder.</p>
+  <p class="uses"><span class="use">Overactive bladder</span></p>
+  
+  <p class="muted tiny">Listed: SRM, FDA</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Solifenacin</h4>
+    <button type="button" class="say" @click="say(&#34;Solifenacin&#34;)" aria-label="Pronounce Solifenacin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M3</p>
+  <p>Blocks M3 receptors of the bladder.</p>
+  <p class="uses"><span class="use">Overactive bladder</span></p>
+  
+  <p class="muted tiny">Listed: SRM, VEM, FDA</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Fesoterodine</h4>
+    <button type="button" class="say" @click="say(&#34;Fesoterodine&#34;)" aria-label="Pronounce Fesoterodine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M3</p>
+  <p>Blocks M3 receptors of the bladder.</p>
+  <p class="uses"><span class="use">Overactive bladder</span></p>
+  
+  <p class="muted tiny">Listed: SRM, FDA</p>
+</article>
+</div>
+  
+
+
+  <h2 class="section-title anchor" id="g-n-cholinoblockers">N-cholinoblockers</h2>
+  <p class="muted group-summary">Antagonists of nicotinic receptors: ganglioblockers (NN) and neuromuscular junction blockers (NM).</p>
+  
+  
+  <h3 class="group-title">Ganglioblockers (NN)</h3>
+  <p class="muted group-summary">Reduce transmission in both sympathetic and parasympathetic ganglia; strong fall in blood pressure, orthostatic hypotension.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Azamethonium</h4>
+    <button type="button" class="say" @click="say(&#34;Azamethonium&#34;)" aria-label="Pronounce Azamethonium"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">NN</p>
+  <p>Blocks NN receptors in sympathetic and parasympathetic ganglia: strong decrease in blood pressure.</p>
+  <p class="uses"><span class="use">Hypertensive crisis</span><span class="use">Cerebral and pulmonary edema</span><span class="use">Controlled hypotension in anesthesiology</span></p>
+  <p class="muted small">Side effect: orthostatic hypotension (dizziness on standing up).</p>
+  <p class="muted tiny">Listed: SRM</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Hexamethonium</h4>
+    <button type="button" class="say" @click="say(&#34;Hexamethonium&#34;)" aria-label="Pronounce Hexamethonium"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">NN</p>
+  <p>Blocks NN receptors in sympathetic and parasympathetic ganglia: strong decrease in blood pressure.</p>
+  <p class="uses"><span class="use">Hypertensive crisis</span><span class="use">Cerebral and pulmonary edema</span><span class="use">Controlled hypotension in anesthesiology</span></p>
+  <p class="muted small">Side effect: orthostatic hypotension.</p>
+  
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Trimethaphan</h4>
+    <button type="button" class="say" @click="say(&#34;Trimethaphan&#34;)" aria-label="Pronounce Trimethaphan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">NN</p>
+  <p>Blocks NN receptors in sympathetic and parasympathetic ganglia: strong decrease in blood pressure.</p>
+  <p class="uses"><span class="use">Hypertensive crisis</span><span class="use">Cerebral and pulmonary edema</span><span class="use">Controlled hypotension in anesthesiology</span></p>
+  <p class="muted small">Side effect: orthostatic hypotension.</p>
+  
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Mecamylamine</h4>
+    <button type="button" class="say" @click="say(&#34;Mecamylamine&#34;)" aria-label="Pronounce Mecamylamine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">NN</p>
+  <p>Blocks NN receptors in sympathetic and parasympathetic ganglia: strong decrease in blood pressure.</p>
+  <p class="uses"><span class="use">Hypertensive crisis</span><span class="use">Cerebral and pulmonary edema</span><span class="use">Controlled hypotension in anesthesiology</span></p>
+  <p class="muted small">Side effect: orthostatic hypotension.</p>
+  <p class="muted tiny">Listed: FDA</p>
+</article>
+</div>
+  
+
+  <h3 class="group-title">Non-depolarizing neuromuscular blockers (NM)</h3>
+  <p class="muted group-summary">Bind NM receptors and prevent the sodium channel from opening: no depolarization, muscle relaxation.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Mivacurium chloride</h4>
+    <button type="button" class="say" @click="say(&#34;Mivacurium chloride&#34;)" aria-label="Pronounce Mivacurium chloride"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">NM</p>
+  <p>Non-depolarizing block of NM receptors: the sodium channel does not open, no depolarization.</p>
+  <p class="uses"><span class="use">Muscle relaxation during surgery</span><span class="use">Tonic convulsions (tetanus, strychnine poisoning)</span></p>
+  <p class="muted small">Muscles relax from smaller to larger: face, larynx, neck, limbs, trunk, respiratory muscles. Antagonists: neostigmine followed by atropine.</p>
+  <p class="muted tiny">Listed: FDA</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Atracurium</h4>
+    <button type="button" class="say" @click="say(&#34;Atracurium&#34;)" aria-label="Pronounce Atracurium"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">NM</p>
+  <p>Non-depolarizing block of NM receptors: the sodium channel does not open, no depolarization.</p>
+  <p class="uses"><span class="use">Muscle relaxation during surgery</span><span class="use">Tonic convulsions (tetanus, strychnine poisoning)</span></p>
+  <p class="muted small">Antagonists: neostigmine followed by atropine.</p>
+  <p class="muted tiny">Listed: SRM, FDA, WHO</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Pancuronium bromide</h4>
+    <button type="button" class="say" @click="say(&#34;Pancuronium bromide&#34;)" aria-label="Pronounce Pancuronium bromide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">NM</p>
+  <p>Non-depolarizing block of NM receptors: the sodium channel does not open, no depolarization.</p>
+  <p class="uses"><span class="use">Muscle relaxation during surgery</span><span class="use">Tonic convulsions (tetanus, strychnine poisoning)</span></p>
+  <p class="muted small">Antagonists: neostigmine followed by atropine.</p>
+  <p class="muted tiny">Listed: FDA</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Cisatracurium besylate</h4>
+    <button type="button" class="say" @click="say(&#34;Cisatracurium besylate&#34;)" aria-label="Pronounce Cisatracurium besylate"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">NM</p>
+  <p>Non-depolarizing block of NM receptors: the sodium channel does not open, no depolarization.</p>
+  <p class="uses"><span class="use">Muscle relaxation during surgery</span><span class="use">Tonic convulsions (tetanus, strychnine poisoning)</span></p>
+  <p class="muted small">Antagonists: neostigmine followed by atropine.</p>
+  <p class="muted tiny">Listed: SRM, FDA</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Tubocurarine</h4>
+    <button type="button" class="say" @click="say(&#34;Tubocurarine&#34;)" aria-label="Pronounce Tubocurarine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">NM</p>
+  <p>Non-depolarizing block of NM receptors: the sodium channel does not open, no depolarization.</p>
+  <p class="uses"><span class="use">Muscle relaxation during surgery</span><span class="use">Tonic convulsions (tetanus, strychnine poisoning)</span></p>
+  <p class="muted small">The curare alkaloid (Strychnos toxifera), used by South American hunters on arrows.</p>
+  
+</article>
+</div>
+  
+
+  <h3 class="group-title">Depolarizing neuromuscular blockers (NM)</h3>
+  <p class="muted group-summary">Open the sodium channel and cause persistent depolarization, leading to receptor desensitization.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Suxamethonium (succinylcholine)</h4>
+    <button type="button" class="say" @click="say(&#34;Suxamethonium (succinylcholine)&#34;)" aria-label="Pronounce Suxamethonium (succinylcholine)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">NM</p>
+  <p>Depolarizing block: binding to NM receptors opens the sodium channel and causes persistent depolarization, leading to receptor desensitization.</p>
+  <p class="uses"><span class="use">Muscle relaxation during surgery</span></p>
+  <p class="muted small">Known abroad as succinylcholine.</p>
+  <p class="muted tiny">Listed: SRM, VEM, FDA, WHO</p>
+</article>
+</div>
+  
+
+
+</section>
+
+
+
+<section class="section">
+  <h2 class="section-title anchor" id="receptors">Receptors</h2>
+  <div class="drug-grid">
+    
+    <article class="drug">
+      <div class="drug-head"><h4>M1 receptors</h4></div>
+      <p class="tag">Muscarinic (G-protein coupled)</p>
+      <ul class="effects"><li><strong>Enterochromaffin-like cells of the stomach:</strong> release of histamine, which stimulates the parietal cells to secrete hcl</li></ul>
+      <p class="muted small">Like all M subtypes, also present in the CNS.</p>
+    </article>
+    
+    <article class="drug">
+      <div class="drug-head"><h4>M2 receptors</h4></div>
+      <p class="tag">Muscarinic (G-protein coupled)</p>
+      <ul class="effects"><li><strong>Heart:</strong> decrease in heart rate</li></ul>
+      
+    </article>
+    
+    <article class="drug">
+      <div class="drug-head"><h4>M3 receptors</h4></div>
+      <p class="tag">Muscarinic (G-protein coupled)</p>
+      <ul class="effects"><li><strong>Circular muscle of the iris and ciliary muscle (innervated):</strong> pupillary constriction (miosis) and spasm of accommodation (focus for near vision)</li><li><strong>Exocrine glands (innervated):</strong> increased secretion: salivary, lacrimal, sweat, bronchial and digestive glands</li><li><strong>Smooth muscle of the GIT, bladder and uterus, not the sphincters (innervated):</strong> increased tone and motility</li><li><strong>Bronchi (innervated):</strong> bronchoconstriction</li><li><strong>Vascular endothelium (non-innervated, extrasynaptic):</strong> release of nitric oxide (no) and vascular relaxation</li></ul>
+      <p class="muted small">Innervated M3 receptors respond to acetylcholine released by nerves; extrasynaptic M3 receptors on the endothelium respond to circulating cholinomimetics.</p>
+    </article>
+    
+    <article class="drug">
+      <div class="drug-head"><h4>NN receptors</h4></div>
+      <p class="tag">Nicotinic (ligand-gated ion channel)</p>
+      <ul class="effects"><li><strong>Autonomic ganglia (sympathetic and parasympathetic):</strong> excitation of postganglionic neurons</li><li><strong>Chromaffin cells of the adrenal medulla:</strong> release of epinephrine and norepinephrine</li><li><strong>Carotid body:</strong> excitation of the respiratory and vasomotor centers</li></ul>
+      
+    </article>
+    
+    <article class="drug">
+      <div class="drug-head"><h4>NM receptors</h4></div>
+      <p class="tag">Nicotinic (ligand-gated ion channel)</p>
+      <ul class="effects"><li><strong>Skeletal muscle (neuromuscular junction):</strong> contraction of skeletal muscles</li></ul>
+      
+    </article>
+    
+  </div>
+</section>
+
+
+
+<section class="section">
+  <h2 class="section-title anchor" id="mnemonics">Mnemonics</h2>
+  
+  <article class="card">
+    <h3 class="mnemonic-title">DUMBBELLS</h3>
+    <p class="muted">Symptoms of poisoning by cholinomimetics (cholinergic crisis): direct-acting cholinomimetics, reversible and irreversible anticholinesterase agents.</p>
+    <ul class="mnemonic-list">
+      <li><span class="cue">D</span><span><strong>Diarrhea</strong> <span class="muted">— stimulation of M3 receptors in the GIT</span></span></li><li><span class="cue">U</span><span><strong>Urination</strong> <span class="muted">— activation of M3 receptors of the bladder detrusor</span></span></li><li><span class="cue">M</span><span><strong>Miosis / Muscle weakness</strong> <span class="muted">— excitation of M3 receptors of the circular muscle of the iris; excessive stimulation of NM receptors</span></span></li><li><span class="cue">B</span><span><strong>Bronchoconstriction / Bronchorrhea</strong> <span class="muted">— stimulation of bronchial M3 receptors</span></span></li><li><span class="cue">B</span><span><strong>Bradycardia</strong> <span class="muted">— activation of M2 receptors in the heart</span></span></li><li><span class="cue">E</span><span><strong>Emesis</strong> <span class="muted">— stimulation of M3 receptors in the GIT</span></span></li><li><span class="cue">L</span><span><strong>Lacrimation</strong> <span class="muted">— excitation of M3 receptors of the lacrimal glands</span></span></li><li><span class="cue">S</span><span><strong>Salivation / Sweating</strong> <span class="muted">— stimulation of M3 receptors in the salivary and sweat glands</span></span></li>
+    </ul>
+    <p class="small"><strong>Treatment.</strong> Death occurs from suffocation. Treatment: atropine (M-blocker) and oximes (pralidoxime, trimedoxime), which reactivate cholinesterase only in the first few hours.</p>
+  </article>
+  
+  <article class="card">
+    <h3 class="mnemonic-title">Hot as a desert, dry as a bone, blind as a bat, red as a beet, mad as a hatter</h3>
+    <p class="muted">Symptoms of poisoning by cholinoblockers (high doses eliminate the action of the parasympathetic nervous system).</p>
+    <ul class="mnemonic-list">
+      <li><span class="cue">Hot as a desert</span><span><strong>Hyperthermia</strong> <span class="muted">— decreased sweating and impaired thermoregulation: blockade of M3 receptors of the sweat glands</span></span></li><li><span class="cue">Dry as a bone</span><span><strong>Dry mucous membranes (mouth, eyes, nasopharynx) and urinary retention</strong> <span class="muted">— blockade of M3 receptors of the excretory glands and bladder</span></span></li><li><span class="cue">Blind as a bat</span><span><strong>Photophobia, mydriasis and accommodation paralysis</strong> <span class="muted">— blockade of M3 receptors of the circular muscle of the iris</span></span></li><li><span class="cue">Red as a beet</span><span><strong>Skin redness</strong> <span class="muted">— impaired thermoregulation after blockade of M3 receptors of the sweat glands</span></span></li><li><span class="cue">Mad as a hatter</span><span><strong>Hallucinations and delusions</strong> <span class="muted">— blockade of cholinergic receptors in the CNS</span></span></li>
+    </ul>
+    <p class="small"><strong>Treatment.</strong> Also tachycardia, decreased GIT motility, convulsions; death is possible from paralysis of the respiratory center. Treatment: physostigmine or galantamine, anticholinesterase agents that penetrate the CNS.</p>
+  </article>
+  
+</section>
+
+
+
+<section class="section">
+  <h2 class="section-title anchor" id="facts">Key facts</h2>
+  <div class="card">
+    
+    <details class="fold"><summary>How quickly is acetylcholine destroyed by acetylcholinesterase?</summary><p><strong>Within about 30 seconds</strong> <span class="muted">Acetylcholine is destroyed by acetylcholinesterase within 30 seconds, so it is mostly used in experimental pharmacology.</span></p></details>
+    
+    <details class="fold"><summary>Which cholinergic receptors are ligand-gated ion channels?</summary><p><strong>Nicotinic (N) receptors</strong> <span class="muted">M receptors are coupled to G proteins; N receptors are ligand-gated ion channels.</span></p></details>
+    
+    <details class="fold"><summary>Which drug is given for poisoning by organophosphorus compounds, together with oximes?</summary><p><strong>Atropine</strong> <span class="muted">Atropine blocks the M receptors overstimulated by accumulated acetylcholine; oximes (pralidoxime, trimedoxime) reactivate cholinesterase.</span></p></details>
+    
+    <details class="fold"><summary>Cholinesterase reactivators (oximes) restore the enzyme&#39;s activity…</summary><p><strong>Only in the first few hours after poisoning</strong> <span class="muted">Oximes can dephosphorylate cholinesterase only before the enzyme-inhibitor complex &#39;ages&#39;.</span></p></details>
+    
+    <details class="fold"><summary>In a patient with myasthenia gravis, muscle tone decreases after a test dose of neostigmine. This indicates…</summary><p><strong>A cholinergic crisis (overdose of the anticholinesterase drug): the dose must be reduced</strong> <span class="muted">If tone increases after neostigmine, the therapeutic dose is too low and must be increased; if it decreases, there is a cholinergic crisis from overdose.</span></p></details>
+    
+    <details class="fold"><summary>Myasthenia gravis is caused by…</summary><p><strong>Antibodies to nicotinic receptors of skeletal muscle</strong> <span class="muted">It is an autoimmune disease: antibodies to N receptors cause muscle weakness and fatigue.</span></p></details>
+    
+    <details class="fold"><summary>Non-depolarizing neuromuscular blockers relax the muscles in which order?</summary><p><strong>Face, larynx, neck, limbs, trunk, respiratory muscles</strong> <span class="muted">Muscle relaxation proceeds from smaller to larger muscles; the respiratory muscles are the last.</span></p></details>
+    
+    <details class="fold"><summary>Which drugs treat poisoning by cholinoblockers such as atropine?</summary><p><strong>Physostigmine or galantamine</strong> <span class="muted">Physostigmine and galantamine are anticholinesterase agents that penetrate the CNS.</span></p></details>
+    
+    <details class="fold"><summary>In poisoning by organophosphorus compounds, death occurs from…</summary><p><strong>Suffocation (respiratory failure)</strong> <span class="muted">Bronchoconstriction, bronchorrhea and paralysis of the respiratory muscles lead to suffocation.</span></p></details>
+    
+    <details class="fold"><summary>Which M-cholinomimetic is not used as a medicine?</summary><p><strong>Muscarine</strong> <span class="muted">Muscarine is the fly agaric alkaloid that gave its name to muscarinic receptors.</span></p></details>
+    
+    <details class="fold"><summary>Why are the insecticides malathion and parathion less toxic to mammals?</summary><p><strong>Mammals have plasma carboxylesterases that metabolize them to inactive products</strong> <span class="muted">Carboxylesterases in mammalian plasma inactivate these organophosphates.</span></p></details>
+    
+    <details class="fold"><summary>The antagonists of non-depolarizing neuromuscular blockers are…</summary><p><strong>Anticholinesterase agents (neostigmine) followed by atropine</strong> <span class="muted">Accumulated acetylcholine displaces the blocker from NM receptors; atropine prevents the muscarinic effects of neostigmine.</span></p></details>
+    
+  </div>
+</section>
+
+
+<section class="section anchor" id="practice">
+  <h2 class="section-title">Practice this topic</h2>
+  <p class="muted small">Choose a part of the chapter, or the whole chapter. Every session asks different questions; a wrong answer comes back later in the same session.</p>
+  <div class="card practice-box">
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">Whole chapter <span class="muted small">· 86 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=cholinergic-agents&amp;sub=all&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=cholinergic-agents&amp;sub=all&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">Direct-acting cholinomimetics <span class="muted small">· 9 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=cholinergic-agents&amp;sub=cholinomimetics-direct&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=cholinergic-agents&amp;sub=cholinomimetics-direct&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">Reversible anticholinesterase agents <span class="muted small">· 8 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=cholinergic-agents&amp;sub=ache-reversible&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=cholinergic-agents&amp;sub=ache-reversible&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">Irreversible anticholinesterase agents (organophosphates) <span class="muted small">· 7 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=cholinergic-agents&amp;sub=ache-irreversible&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=cholinergic-agents&amp;sub=ache-irreversible&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">Cholinesterase reactivators (oximes) <span class="muted small">· 2 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=cholinergic-agents&amp;sub=reactivators&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=cholinergic-agents&amp;sub=reactivators&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">Non-selective M-cholinoblockers <span class="muted small">· 9 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=cholinergic-agents&amp;sub=m-nonselective&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=cholinergic-agents&amp;sub=m-nonselective&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">M1-selective cholinoblockers <span class="muted small">· 1 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=cholinergic-agents&amp;sub=m1-selective&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=cholinergic-agents&amp;sub=m1-selective&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">M3-selective cholinoblockers <span class="muted small">· 10 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=cholinergic-agents&amp;sub=m3-selective&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=cholinergic-agents&amp;sub=m3-selective&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">N-cholinoblockers <span class="muted small">· 10 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=cholinergic-agents&amp;sub=n-cholinoblockers&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=cholinergic-agents&amp;sub=n-cholinoblockers&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">Receptors <span class="muted small">· 5 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=cholinergic-agents&amp;sub=receptors&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=cholinergic-agents&amp;sub=receptors&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">Key facts and mnemonics <span class="muted small">· 25 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=cholinergic-agents&amp;sub=facts&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=cholinergic-agents&amp;sub=facts&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+  </div>
+</section>
+
+<p class="muted small source">Source: R.R. Kazakova, Pharmacology in pictures (Kazan University Press, 2022), chapter 2; regulatory status as of July 2022.</p>
+
+  </main>
+  
+  <footer class="footer">
+    <p>PharmaTrainer is a free study aid for students of medicine and pharmacy. It is not medical advice and may contain errors: always check official textbooks and your teachers. <a href="./terms.html">Terms of use</a> · <a href="#" class="report-link">Report a mistake</a></p>
+  </footer>
+  
+  <div class="toast" x-data x-cloak x-show="$store.toast.text" x-transition.opacity x-text="$store.toast.text" role="status" aria-live="polite"></div>
+</body>
+</html>

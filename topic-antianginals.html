@@ -1,0 +1,540 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Antianginal drugs · PharmaTrainer</title>
+  <meta name="theme-color" content="#f4f6fa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f141f" media="(prefers-color-scheme: dark)">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="PharmaTrainer">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preload" href="./atkinson-next-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./app.css">
+  <script src="./static.js" defer></script>
+  <script src="./alpine.min.js" defer></script>
+</head>
+<body class="" data-topic="Antianginal drugs">
+  
+  <header class="topbar">
+    <a class="brand" href="./index.html" aria-label="PharmaTrainer, home"><img src="./icon-192.png" alt="" width="34" height="34"><span>Pharma<b>Trainer</b></span></a>
+  </header>
+  
+  <main class="container ">
+    
+<div class="page-head">
+  <a class="back" href="./index.html">‹ Topics</a>
+  <h1>Antianginal drugs</h1>
+  <p class="muted">Drugs that reduce the oxygen demand of the myocardium or increase its oxygen delivery</p>
+</div>
+
+<section class="section"><div class="card prose"><p>Ischemic heart disease (IHD, coronary artery disease) is myocardial damage caused by impaired blood flow through the coronary arteries. Angina pectoris is its symptom: sudden, severe, pressing chest pain that can radiate to the neck, jaw, back and arm. Pain appears when the oxygen demand of the myocardium exceeds its delivery. IHD is acute (myocardial infarction, unstable angina) or chronic: effort-induced (stable, classic, typical) angina, vasospastic (variant, Prinzmetal, rest) angina and microvascular angina. Antianginal drugs reduce the oxygen demand (β-adrenoblockers, ivabradine), reduce the demand and increase the delivery (organic nitrates, calcium channel blockers, potassium channel activators) or increase the delivery (dipyridamole); trimetazidine protects the metabolism of the cardiomyocytes.</p></div></section>
+
+<nav class="contents" aria-label="Contents">
+  <a class="chip" href="#figures">Figures</a>
+  <a class="chip" href="#g-reduce-demand">Agents that reduce myocardial oxygen demand</a><a class="chip" href="#g-demand-delivery">Agents that reduce oxygen demand and increase oxygen delivery</a><a class="chip" href="#g-increase-delivery">Agents that increase oxygen delivery</a><a class="chip" href="#g-cardioprotectors">Cardioprotectors</a>
+  
+  <a class="chip" href="#mnemonics">Mnemonics</a>
+  <a class="chip" href="#facts">Key facts</a>
+  <a class="chip chip-practice" href="#practice">Practice ↓</a>
+</nav>
+
+
+<script type="application/json" id="figures-data">[{"id": "antianginals", "title": "Classification of antianginal drugs", "file": "figure-antianginals.jpg", "blank": "figure-antianginals-blank.jpg", "caption": "Agents that reduce the oxygen demand, agents that reduce the demand and increase the delivery, agents that increase the oxygen delivery to the myocardium.", "legend": "", "credit": ""}, {"id": "angina", "title": "Ischemic heart disease and angina", "file": "figure-angina.jpg", "blank": null, "caption": "Pain appears when the demand of oxygen exceeds its delivery. Acute IHD: myocardial infarction, unstable angina. Chronic IHD: effort-induced, vasospastic and microvascular angina.", "legend": "", "credit": ""}, {"id": "coronary-steal", "title": "Dipyridamole and the coronary steal phenomenon", "file": "figure-coronary-steal.jpg", "blank": null, "caption": "In coronary artery disease the arterioles of the ischemic area are already fully dilated; a myotropic dilator widens the arterioles of the healthy area, which 'steals' the blood from the ischemic one.", "legend": "", "credit": ""}]</script>
+<section class="section" id="figures" x-data="figures(JSON.parse(document.getElementById('figures-data').textContent))">
+  <h2 class="section-title">The whole picture</h2>
+  <p class="muted small">The classification of this topic in the author's figures. Tap a figure to open it full screen, then pinch or press + to enlarge. "Test yourself" hides the names: say them from memory, then show them again.</p>
+  
+  <figure class="card figure">
+    <figcaption>
+      <h3 class="figure-title">Classification of antianginal drugs</h3>
+      <p class="muted small">Agents that reduce the oxygen demand, agents that reduce the demand and increase the delivery, agents that increase the oxygen delivery to the myocardium.</p>
+    </figcaption>
+    <button type="button" class="figure-open" @click="open(0)" aria-label="Enlarge the figure Classification of antianginal drugs">
+      <img src="./figure-antianginals.jpg" :src="src(0)" alt="Classification of antianginal drugs" loading="lazy" @load="loaded(0)" @error="failed(0)">
+      <span class="figure-loading" x-show="busy[0]" x-text="busyText(0)" x-cloak></span>
+    </button>
+    
+    <label class="figure-test"><input type="checkbox" :checked="!!blank[0]" @change="toggle(0, $event.target.checked)"> Test yourself: hide the names</label>
+    
+    
+    
+  </figure>
+  
+  <figure class="card figure">
+    <figcaption>
+      <h3 class="figure-title">Ischemic heart disease and angina</h3>
+      <p class="muted small">Pain appears when the demand of oxygen exceeds its delivery. Acute IHD: myocardial infarction, unstable angina. Chronic IHD: effort-induced, vasospastic and microvascular angina.</p>
+    </figcaption>
+    <button type="button" class="figure-open" @click="open(1)" aria-label="Enlarge the figure Ischemic heart disease and angina">
+      <img src="./figure-angina.jpg" :src="src(1)" alt="Ischemic heart disease and angina" loading="lazy" @load="loaded(1)" @error="failed(1)">
+      <span class="figure-loading" x-show="busy[1]" x-text="busyText(1)" x-cloak></span>
+    </button>
+    
+    
+    
+  </figure>
+  
+  <figure class="card figure">
+    <figcaption>
+      <h3 class="figure-title">Dipyridamole and the coronary steal phenomenon</h3>
+      <p class="muted small">In coronary artery disease the arterioles of the ischemic area are already fully dilated; a myotropic dilator widens the arterioles of the healthy area, which &#39;steals&#39; the blood from the ischemic one.</p>
+    </figcaption>
+    <button type="button" class="figure-open" @click="open(2)" aria-label="Enlarge the figure Dipyridamole and the coronary steal phenomenon">
+      <img src="./figure-coronary-steal.jpg" :src="src(2)" alt="Dipyridamole and the coronary steal phenomenon" loading="lazy" @load="loaded(2)" @error="failed(2)">
+      <span class="figure-loading" x-show="busy[2]" x-text="busyText(2)" x-cloak></span>
+    </button>
+    
+    
+    
+  </figure>
+  
+
+  <div class="lightbox" x-show="current !== null" x-cloak role="dialog" aria-modal="true" aria-label="Figure" @keydown.escape.window="close()">
+    <div class="lightbox-bar">
+      <span class="lightbox-title" x-text="title()"></span>
+      <button type="button" @click="zoomOut()" aria-label="Smaller">−</button>
+      <button type="button" @click="zoomIn()" aria-label="Larger">+</button>
+      <button type="button" @click="close()" aria-label="Close">✕</button>
+    </div>
+    <div class="lightbox-scroll" x-ref="scroll" @dblclick="toggleZoom($event)"><img :src="current === null ? '' : src(current)" :style="'width:' + width + 'px'" alt="" draggable="false" @load="current !== null && loaded(current)" @error="current !== null && failed(current)"></div>
+    <div class="lightbox-foot">
+      <label class="figure-test" x-show="current !== null && figures[current].blank"><input type="checkbox" :checked="current !== null && !!blank[current]" @change="toggle(current, $event.target.checked)"> Hide the names</label>
+      <span class="muted small" x-show="!(current !== null && busy[current])">Pinch, double-tap or press + to enlarge; drag to move around.</span>
+      <span class="small figure-busy" x-show="current !== null && busy[current]" x-text="current === null ? '' : busyText(current)"></span>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+<section class="section">
+  
+  <h2 class="section-title anchor" id="g-reduce-demand">Agents that reduce myocardial oxygen demand</h2>
+  <p class="muted group-summary">Lower heart rate and contractility: the heart works less and needs less oxygen.</p>
+  
+  
+  <h3 class="group-title">β-adrenoblockers</h3>
+  <p class="muted group-summary">β1 blockade lowers the heart rate and contractility (less oxygen demand); β2 blockade constricts the coronary vessels not affected by atherosclerosis, so blood is redistributed to the ischemic sites. Contraindicated in vasospastic angina and asthma.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Atenolol</h4>
+    <button type="button" class="say" @click="say(&#34;Atenolol&#34;)" aria-label="Pronounce Atenolol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">β1</p>
+  <p>β1 blockade: lower heart rate and negative inotropic effect, so the oxygen demand falls. Side effects: lower AV conductivity, hypotension, withdrawal symptoms.</p>
+  <p class="uses"><span class="use">Effort-induced (stable) angina</span></p>
+  <p class="muted small">Contraindicated in vasospastic angina and asthma.</p>
+  
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Metoprolol</h4>
+    <button type="button" class="say" @click="say(&#34;Metoprolol&#34;)" aria-label="Pronounce Metoprolol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">β1</p>
+  <p>β1 blockade: lower heart rate and negative inotropic effect, so the oxygen demand falls. Side effects: lower AV conductivity, hypotension, withdrawal symptoms.</p>
+  <p class="uses"><span class="use">Effort-induced (stable) angina</span></p>
+  <p class="muted small">Contraindicated in vasospastic angina and asthma.</p>
+  
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Bisoprolol</h4>
+    <button type="button" class="say" @click="say(&#34;Bisoprolol&#34;)" aria-label="Pronounce Bisoprolol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">β1</p>
+  <p>β1 blockade: lower heart rate and negative inotropic effect, so the oxygen demand falls. Side effects: lower AV conductivity, hypotension, withdrawal symptoms.</p>
+  <p class="uses"><span class="use">Effort-induced (stable) angina</span></p>
+  <p class="muted small">Contraindicated in vasospastic angina and asthma.</p>
+  
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Nebivolol</h4>
+    <button type="button" class="say" @click="say(&#34;Nebivolol&#34;)" aria-label="Pronounce Nebivolol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">β1</p>
+  <p>β1 blockade: lower heart rate and negative inotropic effect, so the oxygen demand falls; also releases NO (vasodilation).</p>
+  <p class="uses"><span class="use">Effort-induced (stable) angina</span></p>
+  <p class="muted small">Contraindicated in vasospastic angina and asthma.</p>
+  
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Talinolol</h4>
+    <button type="button" class="say" @click="say(&#34;Talinolol&#34;)" aria-label="Pronounce Talinolol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">β1</p>
+  <p>β1 blockade: lower heart rate and negative inotropic effect, so the oxygen demand falls.</p>
+  <p class="uses"><span class="use">Effort-induced (stable) angina</span></p>
+  <p class="muted small">Contraindicated in vasospastic angina and asthma.</p>
+  
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Propranolol</h4>
+    <button type="button" class="say" @click="say(&#34;Propranolol&#34;)" aria-label="Pronounce Propranolol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">β1, β2</p>
+  <p>Non-selective β blockade: lower heart rate and contractility (less oxygen demand); β2 blockade constricts the coronary vessels not affected by atherosclerosis and redistributes blood to the ischemic sites. Side effects: lower AV conductivity, hypotension, bronchospasm, peripheral vasospasm, withdrawal symptoms.</p>
+  <p class="uses"><span class="use">Effort-induced (stable) angina</span></p>
+  <p class="muted small">Contraindicated in vasospastic angina and asthma.</p>
+  
+</article>
+</div>
+  
+
+  <h3 class="group-title">Bradycardic agents</h3>
+  <p class="muted group-summary">Lower the automatism of the sinoatrial node: the heart rate and the oxygen demand fall, without an effect on contractility.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Ivabradine</h4>
+    <button type="button" class="say" @click="say(&#34;Ivabradine&#34;)" aria-label="Pronounce Ivabradine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">If channels of the SA node</p>
+  <p>Lowers the automatism of the sinoatrial node: the heart rate and the oxygen demand fall, contractility is not changed.</p>
+  <p class="uses"><span class="use">Effort-induced (stable) angina</span></p>
+  <p class="muted small">Side effect: photopsia, changes in light perception with flashes of light in the field of vision.</p>
+  
+</article>
+</div>
+  
+
+
+  <h2 class="section-title anchor" id="g-demand-delivery">Agents that reduce oxygen demand and increase oxygen delivery</h2>
+  <p class="muted group-summary">Vasodilators: they unload the heart and widen the coronary vessels.</p>
+  
+  
+  <h3 class="group-title">Organic nitrates</h3>
+  <p class="muted group-summary">Donors of nitric oxide (NO): venous and arterial dilation lowers preload and afterload, the work of the heart and its oxygen demand; coronary dilation and less compression of the subendocardial vessels raise the oxygen delivery. Sublingual use for attacks.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Nitroglycerin</h4>
+    <button type="button" class="say" @click="say(&#34;Nitroglycerin&#34;)" aria-label="Pronounce Nitroglycerin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">Guanylyl cyclase (NO donor)</p>
+  <p>Donor of NO: lower preload and afterload, less work of the heart, lower oxygen demand; dilation of the coronary vessels and less compression of the subendocardial vessels, higher oxygen delivery. Side effects: hypotension with reflex tachycardia, headache at the first intakes, facial redness and sensation of heat, tolerance, withdrawal symptoms.</p>
+  <p class="uses"><span class="use">Attack of angina (sublingually)</span><span class="use">Prevention of attacks (long-acting forms)</span></p>
+  <p class="muted small">To avoid tolerance a break of 10–12 hours is needed every day.</p>
+  
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Isosorbide dinitrate</h4>
+    <button type="button" class="say" @click="say(&#34;Isosorbide dinitrate&#34;)" aria-label="Pronounce Isosorbide dinitrate"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">Guanylyl cyclase (NO donor)</p>
+  <p>Donor of NO: lower preload and afterload, less work of the heart and lower oxygen demand; coronary dilation. Side effects: hypotension with reflex tachycardia, headache, facial redness, tolerance.</p>
+  <p class="uses"><span class="use">Prevention of attacks of angina</span><span class="use">Attack of angina (sublingually)</span></p>
+  
+  
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Isosorbide mononitrate</h4>
+    <button type="button" class="say" @click="say(&#34;Isosorbide mononitrate&#34;)" aria-label="Pronounce Isosorbide mononitrate"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">Guanylyl cyclase (NO donor)</p>
+  <p>Donor of NO: lower preload and afterload, less work of the heart and lower oxygen demand; coronary dilation. Side effects: hypotension with reflex tachycardia, headache, facial redness, tolerance.</p>
+  <p class="uses"><span class="use">Prevention of attacks of angina</span></p>
+  <p class="muted small">Active metabolite of isosorbide dinitrate; long acting.</p>
+  
+</article>
+</div>
+  
+
+  <h3 class="group-title">Calcium channel blockers</h3>
+  <p class="muted group-summary">Block the L-type calcium channels of the heart (class I, phenylalkylamines), of the resistance arterioles and coronary vessels (class II, dihydropyridines) or of both (class III, benzothiazepines).</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Verapamil</h4>
+    <button type="button" class="say" @click="say(&#34;Verapamil&#34;)" aria-label="Pronounce Verapamil"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">Ca²⁺ channels (L-type)</p>
+  <p>Class I calcium channel blocker (phenylalkylamine): acts on the heart (lower heart rate and contractility: lower oxygen demand), on the resistance arterioles (lower afterload) and on the coronary vessels (vasodilation: higher oxygen delivery). Side effects: hypotension, lower AV conductivity.</p>
+  <p class="uses"><span class="use">Effort-induced (stable) angina</span><span class="use">Vasospastic angina</span></p>
+  <p class="muted small">Also an antiarrhythmic (class IV) and antihypertensive drug.</p>
+  
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Nifedipine</h4>
+    <button type="button" class="say" @click="say(&#34;Nifedipine&#34;)" aria-label="Pronounce Nifedipine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">Ca²⁺ channels (L-type)</p>
+  <p>Class II calcium channel blocker (dihydropyridine): acts on the resistance arterioles (lower afterload) and the coronary vessels (vasodilation), not on the heart. Side effects: hypotension with reflex tachycardia, edema.</p>
+  <p class="uses"><span class="use">Vasospastic angina</span><span class="use">Effort-induced (stable) angina</span></p>
+  
+  
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Amlodipine</h4>
+    <button type="button" class="say" @click="say(&#34;Amlodipine&#34;)" aria-label="Pronounce Amlodipine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">Ca²⁺ channels (L-type)</p>
+  <p>Class II calcium channel blocker (dihydropyridine): dilates the resistance arterioles (lower afterload) and the coronary vessels; long acting. Side effects: hypotension with reflex tachycardia, edema.</p>
+  <p class="uses"><span class="use">Vasospastic angina</span><span class="use">Effort-induced (stable) angina</span></p>
+  
+  
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Diltiazem</h4>
+    <button type="button" class="say" @click="say(&#34;Diltiazem&#34;)" aria-label="Pronounce Diltiazem"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">Ca²⁺ channels (L-type)</p>
+  <p>Class III calcium channel blocker (benzothiazepine): acts on both the heart and the vessels. Side effects: hypotension, edema, lower AV conductivity.</p>
+  <p class="uses"><span class="use">Effort-induced (stable) angina</span><span class="use">Vasospastic angina</span></p>
+  
+  
+</article>
+</div>
+  
+
+  <h3 class="group-title">Potassium channel activators</h3>
+  <p class="muted group-summary">Open K⁺ channels of vascular smooth muscle: hyperpolarization and vasodilation.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Nicorandil</h4>
+    <button type="button" class="say" @click="say(&#34;Nicorandil&#34;)" aria-label="Pronounce Nicorandil"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">K⁺ channels (and NO donor)</p>
+  <p>Opens K⁺ channels of vascular smooth muscle (hyperpolarization, vasodilation) and donates NO like the nitrates: lower preload and afterload, coronary dilation.</p>
+  <p class="uses"><span class="use">Effort-induced (stable) angina</span><span class="use">Vasospastic angina</span></p>
+  
+  
+</article>
+</div>
+  
+
+
+  <h2 class="section-title anchor" id="g-increase-delivery">Agents that increase oxygen delivery</h2>
+  <p class="muted group-summary">Dilate the coronary vessels directly.</p>
+  
+  
+  <h3 class="group-title">Coronary dilating agents of myotropic action</h3>
+  <p class="muted group-summary">Myotropic coronary dilators; in atherosclerosis they can cause the coronary steal phenomenon, so they suit vasospastic angina.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Dipyridamole</h4>
+    <button type="button" class="say" @click="say(&#34;Dipyridamole&#34;)" aria-label="Pronounce Dipyridamole"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  
+  <p>Raises the level of adenosine (inhibits its uptake): myotropic vasodilation of the coronary vessels. Also an antiaggregant. In coronary atherosclerosis it causes the coronary steal phenomenon: the healthy arterioles dilate and take the blood from the ischemic area, whose arterioles are already fully dilated.</p>
+  <p class="uses"><span class="use">Vasospastic angina</span><span class="use">Prevention of thrombosis (antiaggregant)</span></p>
+  <p class="muted small">Not for effort-induced angina with atherosclerosis (coronary steal).</p>
+  
+</article>
+</div>
+  
+
+
+  <h2 class="section-title anchor" id="g-cardioprotectors">Cardioprotectors</h2>
+  <p class="muted group-summary">Metabolic agents: they shift the energy metabolism of the ischemic myocardium from fatty acids to glucose.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Trimetazidine</h4>
+    <button type="button" class="say" @click="say(&#34;Trimetazidine&#34;)" aria-label="Pronounce Trimetazidine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  
+  <p>Inhibits the fatty acid oxidation pathway in the myocardium: ATP synthesis from glucose improves, the ion flows normalize and contractility improves.</p>
+  <p class="uses"><span class="use">Effort-induced (stable) angina (addition to the main treatment)</span></p>
+  <p class="muted small">No effect on heart rate or blood pressure.</p>
+  
+</article>
+</div>
+  
+
+</section>
+
+
+
+
+
+<section class="section">
+  <h2 class="section-title anchor" id="mnemonics">Mnemonics</h2>
+  
+  <article class="card">
+    <h3 class="mnemonic-title">Three classes of calcium channel blockers: heart, vessels, both</h3>
+    <p class="muted">Where the three chemical classes of calcium channel blockers act.</p>
+    <ul class="mnemonic-list">
+      <li><span class="cue">Class I, phenylalkylamine</span><span><strong>Verapamil: heart (and vessels)</strong> <span class="muted">— lower heart rate and contractility, lower afterload, coronary dilation</span></span></li><li><span class="cue">Class II, dihydropyridines</span><span><strong>Nifedipine, amlodipine: vessels</strong> <span class="muted">— resistance arterioles and coronary vessels; reflex tachycardia and edema</span></span></li><li><span class="cue">Class III, benzothiazepine</span><span><strong>Diltiazem: heart + vessels</strong> <span class="muted">— in between verapamil and the dihydropyridines</span></span></li>
+    </ul>
+    
+  </article>
+  
+  <article class="card">
+    <h3 class="mnemonic-title">Demand down, delivery up: the four groups of antianginal drugs</h3>
+    <p class="muted">How the classification of antianginal drugs follows the balance between oxygen demand and oxygen delivery.</p>
+    <ul class="mnemonic-list">
+      <li><span class="cue">Demand down</span><span><strong>β-adrenoblockers and ivabradine: lower heart rate (and contractility)</strong> <span class="muted">— the heart works less and needs less oxygen</span></span></li><li><span class="cue">Demand down, delivery up</span><span><strong>Organic nitrates, calcium channel blockers, potassium channel activators: vasodilators</strong> <span class="muted">— less preload and afterload, wider coronary vessels</span></span></li><li><span class="cue">Delivery up</span><span><strong>Dipyridamole: myotropic coronary dilator (vasospastic angina)</strong> <span class="muted">— more adenosine; coronary steal in atherosclerosis</span></span></li><li><span class="cue">Metabolism</span><span><strong>Trimetazidine: cardioprotector</strong> <span class="muted">— less fatty acid oxidation, more ATP from glucose</span></span></li>
+    </ul>
+    
+  </article>
+  
+</section>
+
+
+
+<section class="section">
+  <h2 class="section-title anchor" id="facts">Key facts</h2>
+  <div class="card">
+    
+    <details class="fold"><summary>When does the pain of angina pectoris appear?</summary><p><strong>When the oxygen demand of the myocardium exceeds its delivery</strong> <span class="muted">Antianginal drugs restore the balance: they reduce the demand, increase the delivery, or both.</span></p></details>
+    
+    <details class="fold"><summary>Which forms of chronic ischemic heart disease are distinguished?</summary><p><strong>Effort-induced (stable) angina, vasospastic (variant, Prinzmetal) angina and microvascular angina</strong> <span class="muted">Myocardial infarction and unstable angina are the acute forms.</span></p></details>
+    
+    <details class="fold"><summary>How do β-adrenoblockers reduce the oxygen demand of the myocardium?</summary><p><strong>β1 blockade lowers the heart rate and contractility</strong> <span class="muted">Less work means less oxygen needed; β2 blockade also redistributes blood from healthy to ischemic sites.</span></p></details>
+    
+    <details class="fold"><summary>What is the effect of β2 blockade on the coronary vessels in a patient with angina?</summary><p><strong>Constriction of the vessels not affected by atherosclerosis, so blood is redistributed to the ischemic sites</strong> <span class="muted">The sclerotic vessels cannot constrict, so the blood supply to the ischemic area improves.</span></p></details>
+    
+    <details class="fold"><summary>In which conditions are β-adrenoblockers contraindicated as antianginal drugs?</summary><p><strong>Vasospastic angina and bronchial asthma</strong> <span class="muted">β2 blockade favors vasospasm and bronchospasm; other side effects are lower AV conductivity, hypotension, peripheral vasospasm and withdrawal symptoms.</span></p></details>
+    
+    <details class="fold"><summary>What is the mechanism of action of ivabradine?</summary><p><strong>It lowers the automatism of the sinoatrial node: lower heart rate and oxygen demand</strong> <span class="muted">A bradycardic agent that does not lower contractility or blood pressure; its typical side effect is photopsia.</span></p></details>
+    
+    <details class="fold"><summary>A patient taking ivabradine sees flashes of light. What is this?</summary><p><strong>Photopsia, a change in light perception typical of ivabradine</strong> <span class="muted">Photopsia: flashes of light in the field of vision.</span></p></details>
+    
+    <details class="fold"><summary>How do organic nitrates reduce the oxygen demand of the myocardium?</summary><p><strong>As donors of NO they dilate the veins and arteries: preload and afterload fall, so the work of the heart decreases</strong> <span class="muted">They also increase the oxygen delivery: coronary dilation and less compression of the subendocardial vessels.</span></p></details>
+    
+    <details class="fold"><summary>How do organic nitrates increase the oxygen delivery to the myocardium?</summary><p><strong>Dilation of the coronary vessels and less compression of the subendocardial vessels</strong> <span class="muted">Lower ventricular pressure (preload) relieves the subendocardial vessels, which are compressed most.</span></p></details>
+    
+    <details class="fold"><summary>Which side effects are typical of organic nitrates?</summary><p><strong>Hypotension with reflex tachycardia, headache at the first intakes, facial redness and sensation of heat, tolerance, withdrawal symptoms</strong> <span class="muted">The headache and the redness come from the dilation of the vessels of the head.</span></p></details>
+    
+    <details class="fold"><summary>How is tolerance to nitrates avoided?</summary><p><strong>A nitrate-free break of 10–12 hours every day</strong> <span class="muted">Continuous exposure exhausts the mechanisms that release NO; the break restores the effect.</span></p></details>
+    
+    <details class="fold"><summary>How is nitroglycerin given to stop an attack of angina?</summary><p><strong>Sublingually</strong> <span class="muted">The sublingual route avoids the first pass through the liver and acts within minutes.</span></p></details>
+    
+    <details class="fold"><summary>To which chemical classes do verapamil, nifedipine and diltiazem belong?</summary><p><strong>Verapamil: phenylalkylamine (class I); nifedipine: dihydropyridine (class II); diltiazem: benzothiazepine (class III)</strong> <span class="muted">Class I acts mainly on the heart, class II on the vessels, class III on both.</span></p></details>
+    
+    <details class="fold"><summary>Which calcium channel blocker lowers the heart rate and contractility, and which acts on the vessels only?</summary><p><strong>Verapamil acts on the heart (and vessels); nifedipine and amlodipine act on the resistance arterioles and coronary vessels</strong> <span class="muted">Dihydropyridines cause reflex tachycardia because they lower the blood pressure without slowing the heart.</span></p></details>
+    
+    <details class="fold"><summary>Which side effects are typical of calcium channel blockers?</summary><p><strong>Hypotension with reflex tachycardia (dihydropyridines) and edema</strong> <span class="muted">Verapamil and diltiazem can also lower AV conductivity and contractility.</span></p></details>
+    
+    <details class="fold"><summary>What is the mechanism of the coronary dilating action of dipyridamole?</summary><p><strong>It raises the level of adenosine, a myotropic vasodilator</strong> <span class="muted">Dipyridamole inhibits the uptake of adenosine; it is also an antiaggregant.</span></p></details>
+    
+    <details class="fold"><summary>What is the coronary steal phenomenon?</summary><p><strong>A myotropic dilator widens the arterioles of the healthy myocardium, which take the blood from the ischemic area whose arterioles are already fully dilated</strong> <span class="muted">That is why dipyridamole is used in vasospastic angina, not in effort-induced angina with atherosclerosis.</span></p></details>
+    
+    <details class="fold"><summary>What is the mechanism of action of trimetazidine?</summary><p><strong>It inhibits the fatty acid oxidation pathway in the myocardium: ATP synthesis and the ion flows normalize, contractility improves</strong> <span class="muted">A cardioprotector: it does not change the heart rate or the blood pressure.</span></p></details>
+    
+    <details class="fold"><summary>What is the mechanism of action of nicorandil?</summary><p><strong>It opens K⁺ channels of vascular smooth muscle and donates NO: vasodilation</strong> <span class="muted">Hyperpolarization of the smooth muscle cells closes the calcium channels and relaxes the vessels.</span></p></details>
+    
+    <details class="fold"><summary>Which drugs are suitable for vasospastic (Prinzmetal) angina?</summary><p><strong>Calcium channel blockers and nitrates (also dipyridamole); β-adrenoblockers are contraindicated</strong> <span class="muted">Vasospasm is relieved by vasodilators; β2 blockade can worsen it.</span></p></details>
+    
+  </div>
+</section>
+
+
+<section class="section anchor" id="practice">
+  <h2 class="section-title">Practice this topic</h2>
+  <p class="muted small">Choose a part of the chapter, or the whole chapter. Every session asks different questions; a wrong answer comes back later in the same session.</p>
+  <div class="card practice-box">
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">Whole chapter <span class="muted small">· 44 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=antianginals&amp;sub=all&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=antianginals&amp;sub=all&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">Agents that reduce myocardial oxygen demand <span class="muted small">· 7 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=antianginals&amp;sub=reduce-demand&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=antianginals&amp;sub=reduce-demand&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">Agents that reduce oxygen demand and increase oxygen delivery <span class="muted small">· 8 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=antianginals&amp;sub=demand-delivery&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=antianginals&amp;sub=demand-delivery&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">Agents that increase oxygen delivery <span class="muted small">· 1 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=antianginals&amp;sub=increase-delivery&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=antianginals&amp;sub=increase-delivery&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">Cardioprotectors <span class="muted small">· 1 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=antianginals&amp;sub=cardioprotectors&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=antianginals&amp;sub=cardioprotectors&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">Key facts and mnemonics <span class="muted small">· 27 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=antianginals&amp;sub=facts&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=antianginals&amp;sub=facts&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+  </div>
+</section>
+
+<p class="muted small source">Source: R.R. Kazakova, Lecture 8: Antianginal drugs. Drugs for hyperlipidemia (Kazan Federal University, 2026).</p>
+
+  </main>
+  
+  <footer class="footer">
+    <p>PharmaTrainer is a free study aid for students of medicine and pharmacy. It is not medical advice and may contain errors: always check official textbooks and your teachers. <a href="./terms.html">Terms of use</a> · <a href="#" class="report-link">Report a mistake</a></p>
+  </footer>
+  
+  <div class="toast" x-data x-cloak x-show="$store.toast.text" x-transition.opacity x-text="$store.toast.text" role="status" aria-live="polite"></div>
+</body>
+</html>

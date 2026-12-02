@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Practice · PharmaTrainer</title>
+  <meta name="theme-color" content="#f4f6fa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f141f" media="(prefers-color-scheme: dark)">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="PharmaTrainer">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preload" href="./atkinson-next-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./app.css">
+  <script src="./static.js" defer></script>
+  <script src="./alpine.min.js" defer></script>
+</head>
+<body class="practice-body" data-topic="">
+  
+  <main class="container practice-main">
+    
+<div x-data="practice" class="practice" @keydown.window="key($event)">
+  <header class="practice-bar">
+    <a class="close" :href="'./topic-' + slug + '.html#practice'" aria-label="Leave the session">✕</a>
+    <div class="bar" role="progressbar" :aria-valuenow="done" aria-valuemin="0" :aria-valuemax="total"><span class="bar-fill" :style="'width:' + percent + '%'"></span></div>
+    <span class="xp-badge" x-text="firstTry + ' ✓'">0 ✓</span>
+    <p class="practice-count muted small" x-text="countText()"></p>
+  </header>
+
+  <template x-if="phase === 'loading'"><div class="centered"><p class="muted">Preparing your session…</p></div></template>
+  <template x-if="phase === 'error'"><div class="centered card"><p x-text="error"></p><a class="btn" href="./index.html">Back to the topics</a></div></template>
+
+  <template x-if="step && (phase === 'question' || phase === 'feedback')">
+    <section class="question" :class="'kind-' + step.kind">
+      <div>
+        <p class="eyebrow" x-text="(step.review ? 'Once more · ' : '') + step.title"></p>
+        <h2 class="prompt" x-text="step.prompt"></h2>
+        <p class="muted hint" x-show="step.hint" x-text="step.hint"></p>
+
+        <template x-if="step.options">
+          <div class="options">
+            <template x-for="(o, i) in step.options" :key="i">
+              <button type="button" class="option" :class="optionClass(i)" :disabled="phase === 'feedback'" @click="selected = i">
+                <span class="option-key" x-text="i + 1"></span><span x-text="o"></span>
+              </button>
+            </template>
+          </div>
+        </template>
+
+        <template x-if="step.kind === 'spell'">
+          <div class="spell">
+            <div class="slots" :class="phase === 'feedback' ? (result.correct ? 'good' : 'bad') : ''">
+              <template x-for="t in picked" :key="'p' + t"><button type="button" class="tile placed" :disabled="phase === 'feedback'" @click="unpick(t)" x-text="tile(t)"></button></template>
+              <template x-for="n in freeSlots()"><span class="tile empty"></span></template>
+            </div>
+            <div class="tiles">
+              <template x-for="(t, i) in step.tiles" :key="'t' + i"><button type="button" class="tile" :class="{ used: picked.includes(i) }" :disabled="picked.includes(i) || phase === 'feedback'" @click="pick(i)" x-text="t"></button></template>
+            </div>
+            <button type="button" class="btn btn-small btn-quiet" x-show="picked.length && phase === 'question'" @click="picked = []">Clear</button>
+          </div>
+        </template>
+
+        <template x-if="step.kind === 'match'">
+          <div>
+            <p class="muted small match-hint" x-text="matchHint()"></p>
+            <div class="match">
+              <div class="match-col">
+                <template x-for="(l, i) in step.left" :key="'l' + i">
+                  <button type="button" class="option" :class="matchClass('left', i)" :disabled="phase === 'feedback'" @click="tapLeft(i)">
+                    <span class="pair-text" x-text="l"></span>
+                    <span class="pair-no" x-show="pairNo('left', i) > 0" x-text="pairNo('left', i)"></span>
+                  </button>
+                </template>
+              </div>
+              <div class="match-col">
+                <template x-for="(r, j) in step.right" :key="'r' + j">
+                  <button type="button" class="option" :class="matchClass('right', j)" :disabled="phase === 'feedback'" @click="tapRight(j)">
+                    <span class="pair-text" x-text="r"></span>
+                    <span class="pair-no" x-show="pairNo('right', j) > 0" x-text="pairNo('right', j)"></span>
+                  </button>
+                </template>
+              </div>
+            </div>
+          </div>
+        </template>
+
+        <template x-if="step.kind === 'tree'">
+          <div class="tree">
+            <div class="tree-cols">
+              <template x-for="(c, ci) in step.columns" :key="ci">
+                <div class="tree-col" :class="{ target: pickId !== null }" @click="dropInto(ci)">
+                  <p class="tree-col-title" x-text="c.group"></p>
+                  <template x-for="id in placedIn(ci)" :key="id">
+                    <button type="button" class="chip-drug placed" :class="treeChipClass(id, ci)" :disabled="phase === 'feedback'" @click.stop="unplace(id)" x-text="nameOf(id)"></button>
+                  </template>
+                  <template x-for="n in Math.max(0, c.slots - placedIn(ci).length)"><span class="chip-drug empty">…</span></template>
+                </div>
+              </template>
+            </div>
+            <div class="bank">
+              <template x-for="b in step.bank" :key="b.id">
+                <button type="button" class="chip-drug" :class="{ picked: pickId === b.id }" x-show="placed[b.id] === undefined" :disabled="phase === 'feedback'" @click="pickId = (pickId === b.id ? null : b.id)" x-text="b.name"></button>
+              </template>
+            </div>
+          </div>
+        </template>
+
+        <div class="check-row" x-show="phase === 'question'">
+          <button type="button" class="btn btn-primary btn-block" :disabled="!canCheck()" @click="check()">Check</button>
+        </div>
+      </div>
+    </section>
+  </template>
+
+  <div class="feedback" x-cloak x-show="phase === 'feedback'" :class="result && result.correct ? 'good' : 'bad'" x-transition.opacity.duration.150ms>
+    <div class="feedback-inner">
+      <p class="feedback-title" x-text="result && result.correct ? 'Correct!' : 'Not quite.'"></p>
+      <p class="feedback-answer" x-show="result && !result.correct && answerText()"><strong>Answer:</strong> <span x-text="answerText()"></span></p>
+      <p class="feedback-expl" x-text="step && step.explanation"></p>
+      <p class="muted small" x-show="result && !result.correct && step && !step.review">This question will come back later in the session.</p>
+      <button type="button" class="btn btn-block" :class="result && result.correct ? 'btn-good' : 'btn-bad'" @click="next()">Continue</button>
+    </div>
+  </div>
+
+  <template x-if="phase === 'done'">
+    <section class="centered">
+      <div class="card done">
+        <p class="eyebrow">Session complete</p>
+        <h2 x-text="summary.accuracy >= 90 ? 'Excellent work!' : (summary.accuracy >= 70 ? 'Good session.' : 'Keep practising!')"></h2>
+        <div class="stats-row">
+          <div class="stat"><span class="stat-value" x-text="summary.accuracy + '%'"></span><span class="stat-label">right first time</span></div>
+          <div class="stat"><span class="stat-value" x-text="summary.correct + '/' + summary.questions"></span><span class="stat-label">questions</span></div>
+        </div>
+        <p class="advice"><strong x-text="summary.advice"></strong></p>
+        <p class="muted small" x-text="'Unit: ' + unitName"></p>
+        <div class="actions">
+          <button type="button" class="btn btn-primary" @click="restart()">Practise again</button>
+          <a class="btn" :href="'./topic-' + slug + '.html#practice'">Back to the topic</a>
+        </div>
+      </div>
+    </section>
+  </template>
+</div>
+
+  </main>
+  
+  <div class="toast" x-data x-cloak x-show="$store.toast.text" x-transition.opacity x-text="$store.toast.text" role="status" aria-live="polite"></div>
+</body>
+</html>

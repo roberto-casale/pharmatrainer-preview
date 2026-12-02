@@ -1,0 +1,1054 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Adrenergic agents · PharmaTrainer</title>
+  <meta name="theme-color" content="#f4f6fa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f141f" media="(prefers-color-scheme: dark)">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="PharmaTrainer">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preload" href="./atkinson-next-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./app.css">
+  <script src="./static.js" defer></script>
+  <script src="./alpine.min.js" defer></script>
+</head>
+<body class="" data-topic="Adrenergic agents">
+  
+  <header class="topbar">
+    <a class="brand" href="./index.html" aria-label="PharmaTrainer, home"><img src="./icon-192.png" alt="" width="34" height="34"><span>Pharma<b>Trainer</b></span></a>
+  </header>
+  
+  <main class="container ">
+    
+<div class="page-head">
+  <a class="back" href="./index.html">‹ Topics</a>
+  <h1>Adrenergic agents</h1>
+  <p class="muted">Adrenergic agonists, adrenoceptor blockers and sympatholytics</p>
+</div>
+
+<section class="section"><div class="card prose"><p>Adrenoreceptors are α (α1 postsynaptic; α2 presynaptic and non-innervated) and β (β1, β2, β3). Adrenergic agonists act directly (non-selective or selective) or by releasing norepinephrine (mixed action). Antagonists block adrenoreceptors (non-selective, α or β blockers) or reduce the release of norepinephrine (sympatholytics).</p></div></section>
+
+<nav class="contents" aria-label="Contents">
+  <a class="chip" href="#figures">Figures</a>
+  <a class="chip" href="#g-adrenomimetics">Adrenergic agonists (adrenomimetics)</a><a class="chip" href="#g-adrenoblockers">Adrenergic antagonists (adrenoblockers)</a>
+  <a class="chip" href="#receptors">Receptors</a>
+  
+  <a class="chip" href="#facts">Key facts</a>
+  <a class="chip chip-practice" href="#practice">Practice ↓</a>
+</nav>
+
+
+<script type="application/json" id="figures-data">[{"id": "adrenoreceptors", "title": "Adrenoreceptors", "file": "figure-adrenoreceptors.jpg", "blank": "figure-adrenoreceptors-blank.jpg", "caption": "α1, α2, β1, β2 and β3 receptors with their organs and effects.", "legend": "", "credit": ""}, {"id": "adrenergic-agonists", "title": "Adrenergic agonists", "file": "figure-adrenergic-agonists.jpg", "blank": "figure-adrenergic-agonists-blank.jpg", "caption": "Direct-acting nonselective and selective agonists, and mixed-acting agents.", "legend": "", "credit": ""}, {"id": "adrenoceptor-antagonists", "title": "Adrenoceptor antagonists", "file": "figure-adrenoceptor-antagonists.jpg", "blank": "figure-adrenoceptor-antagonists-blank.jpg", "caption": "Direct-acting nonselective and selective blockers, and sympatholytics.", "legend": "", "credit": ""}, {"id": "norepinephrine-vs-epinephrine", "title": "Norepinephrine versus epinephrine", "file": "figure-norepinephrine-vs-epinephrine.jpg", "blank": "figure-norepinephrine-vs-epinephrine-blank.jpg", "caption": "Heart rate, blood pressure and peripheral resistance over time after norepinephrine (the mediator) and epinephrine (the hormone).", "legend": "", "credit": ""}]</script>
+<section class="section" id="figures" x-data="figures(JSON.parse(document.getElementById('figures-data').textContent))">
+  <h2 class="section-title">The whole picture</h2>
+  <p class="muted small">The classification of this topic in the author's figures. Tap a figure to open it full screen, then pinch or press + to enlarge. "Test yourself" hides the names: say them from memory, then show them again.</p>
+  
+  <figure class="card figure">
+    <figcaption>
+      <h3 class="figure-title">Adrenoreceptors</h3>
+      <p class="muted small">α1, α2, β1, β2 and β3 receptors with their organs and effects.</p>
+    </figcaption>
+    <button type="button" class="figure-open" @click="open(0)" aria-label="Enlarge the figure Adrenoreceptors">
+      <img src="./figure-adrenoreceptors.jpg" :src="src(0)" alt="Adrenoreceptors" loading="lazy" @load="loaded(0)" @error="failed(0)">
+      <span class="figure-loading" x-show="busy[0]" x-text="busyText(0)" x-cloak></span>
+    </button>
+    
+    <label class="figure-test"><input type="checkbox" :checked="!!blank[0]" @change="toggle(0, $event.target.checked)"> Test yourself: hide the names</label>
+    
+    
+    
+  </figure>
+  
+  <figure class="card figure">
+    <figcaption>
+      <h3 class="figure-title">Adrenergic agonists</h3>
+      <p class="muted small">Direct-acting nonselective and selective agonists, and mixed-acting agents.</p>
+    </figcaption>
+    <button type="button" class="figure-open" @click="open(1)" aria-label="Enlarge the figure Adrenergic agonists">
+      <img src="./figure-adrenergic-agonists.jpg" :src="src(1)" alt="Adrenergic agonists" loading="lazy" @load="loaded(1)" @error="failed(1)">
+      <span class="figure-loading" x-show="busy[1]" x-text="busyText(1)" x-cloak></span>
+    </button>
+    
+    <label class="figure-test"><input type="checkbox" :checked="!!blank[1]" @change="toggle(1, $event.target.checked)"> Test yourself: hide the names</label>
+    
+    
+    
+  </figure>
+  
+  <figure class="card figure">
+    <figcaption>
+      <h3 class="figure-title">Adrenoceptor antagonists</h3>
+      <p class="muted small">Direct-acting nonselective and selective blockers, and sympatholytics.</p>
+    </figcaption>
+    <button type="button" class="figure-open" @click="open(2)" aria-label="Enlarge the figure Adrenoceptor antagonists">
+      <img src="./figure-adrenoceptor-antagonists.jpg" :src="src(2)" alt="Adrenoceptor antagonists" loading="lazy" @load="loaded(2)" @error="failed(2)">
+      <span class="figure-loading" x-show="busy[2]" x-text="busyText(2)" x-cloak></span>
+    </button>
+    
+    <label class="figure-test"><input type="checkbox" :checked="!!blank[2]" @change="toggle(2, $event.target.checked)"> Test yourself: hide the names</label>
+    
+    
+    
+  </figure>
+  
+  <figure class="card figure">
+    <figcaption>
+      <h3 class="figure-title">Norepinephrine versus epinephrine</h3>
+      <p class="muted small">Heart rate, blood pressure and peripheral resistance over time after norepinephrine (the mediator) and epinephrine (the hormone).</p>
+    </figcaption>
+    <button type="button" class="figure-open" @click="open(3)" aria-label="Enlarge the figure Norepinephrine versus epinephrine">
+      <img src="./figure-norepinephrine-vs-epinephrine.jpg" :src="src(3)" alt="Norepinephrine versus epinephrine" loading="lazy" @load="loaded(3)" @error="failed(3)">
+      <span class="figure-loading" x-show="busy[3]" x-text="busyText(3)" x-cloak></span>
+    </button>
+    
+    <label class="figure-test"><input type="checkbox" :checked="!!blank[3]" @change="toggle(3, $event.target.checked)"> Test yourself: hide the names</label>
+    
+    
+    
+  </figure>
+  
+
+  <div class="lightbox" x-show="current !== null" x-cloak role="dialog" aria-modal="true" aria-label="Figure" @keydown.escape.window="close()">
+    <div class="lightbox-bar">
+      <span class="lightbox-title" x-text="title()"></span>
+      <button type="button" @click="zoomOut()" aria-label="Smaller">−</button>
+      <button type="button" @click="zoomIn()" aria-label="Larger">+</button>
+      <button type="button" @click="close()" aria-label="Close">✕</button>
+    </div>
+    <div class="lightbox-scroll" x-ref="scroll" @dblclick="toggleZoom($event)"><img :src="current === null ? '' : src(current)" :style="'width:' + width + 'px'" alt="" draggable="false" @load="current !== null && loaded(current)" @error="current !== null && failed(current)"></div>
+    <div class="lightbox-foot">
+      <label class="figure-test" x-show="current !== null && figures[current].blank"><input type="checkbox" :checked="current !== null && !!blank[current]" @change="toggle(current, $event.target.checked)"> Hide the names</label>
+      <span class="muted small" x-show="!(current !== null && busy[current])">Pinch, double-tap or press + to enlarge; drag to move around.</span>
+      <span class="small figure-busy" x-show="current !== null && busy[current]" x-text="current === null ? '' : busyText(current)"></span>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+<section class="section">
+  
+  <h2 class="section-title anchor" id="g-adrenomimetics">Adrenergic agonists (adrenomimetics)</h2>
+  <p class="muted group-summary">Drugs that stimulate adrenoreceptors, directly or by releasing norepinephrine.</p>
+  
+  
+  <h3 class="group-title">Non-selective direct-acting adrenomimetics</h3>
+  <p class="muted group-summary">The catecholamines epinephrine and norepinephrine: act on α and β receptors.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Epinephrine</h4>
+    <button type="button" class="say" @click="say(&#34;Epinephrine&#34;)" aria-label="Pronounce Epinephrine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">α1, α2, β1, β2</p>
+  <p>Hormone of the adrenal medulla. Low doses: β effects prevail (vasodilation); high doses: α effects (vasoconstriction). β1: positive chronotropic and inotropic effect, increased cardiac output; systolic BP rises, diastolic BP falls (β2 of skeletal muscle vessels); β2: bronchodilation.</p>
+  <p class="uses"><span class="use">Anaphylactic shock</span><span class="use">Prolongation of local anesthesia (added to local anesthetics)</span><span class="use">Maintaining mydriasis during eye operations</span></p>
+  <p class="muted small">Given subcutaneously, intramuscularly, by intravenous drip or topically: thanks to its β2 action it does not cause necrosis at the injection site.</p>
+  <p class="muted tiny">Listed: SRM, VEM, FDA, WHO</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Norepinephrine</h4>
+    <button type="button" class="say" @click="say(&#34;Norepinephrine&#34;)" aria-label="Pronounce Norepinephrine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">α1, α2, β1 (weak)</p>
+  <p>Vasoconstriction (α1, α2): increase in peripheral resistance and in systolic and diastolic BP; reflex bradycardia through the baroreceptors of the aortic arch (prevented by atropine); positive inotropic effect without an increase in cardiac output; almost no effect on β2.</p>
+  <p class="uses"><span class="use">Shock (intravenous)</span></p>
+  <p class="muted small">Used only intravenously: elsewhere its vasoconstriction causes necrosis.</p>
+  <p class="muted tiny">Listed: SRM, VEM, FDA</p>
+</article>
+</div>
+  
+
+  <h3 class="group-title">α1-adrenomimetics</h3>
+  <p class="muted group-summary">Vasoconstriction and mydriasis without accommodation paralysis.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Phenylephrine</h4>
+    <button type="button" class="say" @click="say(&#34;Phenylephrine&#34;)" aria-label="Pronounce Phenylephrine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">α1</p>
+  <p>Vasoconstriction, increased blood pressure and reflex bradycardia; mydriasis without accommodation paralysis; improves the outflow of intraocular fluid.</p>
+  <p class="uses"><span class="use">Arterial hypotension (especially with tachycardia)</span><span class="use">Nasal congestion (topical decongestant)</span><span class="use">Mydriasis without accommodation paralysis</span><span class="use">Open-angle glaucoma</span></p>
+  
+  <p class="muted tiny">Listed: SRM, VEM, FDA</p>
+</article>
+</div>
+  
+
+  <h3 class="group-title">α2-adrenomimetics</h3>
+  <p class="muted group-summary">Central α2 stimulation lowers sympathetic outflow (hypertension); spinal α2 stimulation relaxes muscles; ocular α2 stimulation lowers intraocular pressure.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Methyldopa</h4>
+    <button type="button" class="say" @click="say(&#34;Methyldopa&#34;)" aria-label="Pronounce Methyldopa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">α2 (central)</p>
+  <p>Stimulates presynaptic α2 receptors in the medulla oblongata: fewer sympathetic impulses to the vessels, decrease in blood pressure.</p>
+  <p class="uses"><span class="use">Arterial hypertension</span></p>
+  
+  <p class="muted tiny">Listed: SRM, VEM, FDA, WHO</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Clonidine</h4>
+    <button type="button" class="say" @click="say(&#34;Clonidine&#34;)" aria-label="Pronounce Clonidine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">α2 (central)</p>
+  <p>Stimulates presynaptic α2 receptors in the medulla oblongata: fewer sympathetic impulses to the vessels, decrease in blood pressure.</p>
+  <p class="uses"><span class="use">Arterial hypertension</span></p>
+  
+  <p class="muted tiny">Listed: SRM, VEM, FDA</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Guanfacine</h4>
+    <button type="button" class="say" @click="say(&#34;Guanfacine&#34;)" aria-label="Pronounce Guanfacine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">α2 (central)</p>
+  <p>Stimulates presynaptic α2 receptors in the medulla oblongata: fewer sympathetic impulses to the vessels, decrease in blood pressure.</p>
+  <p class="uses"><span class="use">Arterial hypertension</span></p>
+  
+  <p class="muted tiny">Listed: SRM, FDA</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Tizanidine</h4>
+    <button type="button" class="say" @click="say(&#34;Tizanidine&#34;)" aria-label="Pronounce Tizanidine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">α2 (spinal cord)</p>
+  <p>Acts on pre- and postsynaptic α2 receptors of the spinal cord and causes muscle weakness.</p>
+  <p class="uses"><span class="use">Muscle spasms (spasticity)</span></p>
+  
+  <p class="muted tiny">Listed: SRM, VEM, FDA</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Brimonidine</h4>
+    <button type="button" class="say" @click="say(&#34;Brimonidine&#34;)" aria-label="Pronounce Brimonidine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">α2</p>
+  <p>Highly selective α2 agonist: decreases intraocular pressure.</p>
+  <p class="uses"><span class="use">Open-angle glaucoma</span></p>
+  
+  <p class="muted tiny">Listed: SRM, FDA</p>
+</article>
+</div>
+  
+
+  <h3 class="group-title">α1, α2-adrenomimetics (decongestants)</h3>
+  <p class="muted group-summary">Constrict the vessels of the nasal mucosa.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Naphazoline</h4>
+    <button type="button" class="say" @click="say(&#34;Naphazoline&#34;)" aria-label="Pronounce Naphazoline"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">α1, α2</p>
+  <p>Activates α1 and non-innervated α2 receptors: vasoconstriction of the nasal mucosa.</p>
+  <p class="uses"><span class="use">Nasal congestion (topical decongestant)</span></p>
+  
+  <p class="muted tiny">Listed: SRM, FDA</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Oxymetazoline</h4>
+    <button type="button" class="say" @click="say(&#34;Oxymetazoline&#34;)" aria-label="Pronounce Oxymetazoline"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">α1, α2</p>
+  <p>Activates α1 and non-innervated α2 receptors: vasoconstriction of the nasal mucosa.</p>
+  <p class="uses"><span class="use">Nasal congestion (topical decongestant)</span></p>
+  
+  <p class="muted tiny">Listed: SRM, FDA</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Xylometazoline</h4>
+    <button type="button" class="say" @click="say(&#34;Xylometazoline&#34;)" aria-label="Pronounce Xylometazoline"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">α1, α2</p>
+  <p>Activates α1 and non-innervated α2 receptors: vasoconstriction of the nasal mucosa.</p>
+  <p class="uses"><span class="use">Nasal congestion (topical decongestant)</span></p>
+  
+  <p class="muted tiny">Listed: SRM, VEM, WHO</p>
+</article>
+</div>
+  
+
+  <h3 class="group-title">β1-adrenomimetics</h3>
+  <p class="muted group-summary">Stimulate the heart.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Dobutamine</h4>
+    <button type="button" class="say" @click="say(&#34;Dobutamine&#34;)" aria-label="Pronounce Dobutamine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">β1</p>
+  <p>Positive inotropic and chronotropic effect, increased atrioventricular conduction.</p>
+  <p class="uses"><span class="use">Chronic heart failure</span></p>
+  
+  <p class="muted tiny">Listed: SRM, VEM, FDA</p>
+</article>
+</div>
+  
+
+  <h3 class="group-title">Short-acting β2-adrenomimetics</h3>
+  <p class="muted group-summary">Bronchodilators for asthma attacks and COPD.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Fenoterol</h4>
+    <button type="button" class="say" @click="say(&#34;Fenoterol&#34;)" aria-label="Pronounce Fenoterol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">β2</p>
+  <p>Stimulates β2 receptors of the small and medium bronchi and reduces their tone.</p>
+  <p class="uses"><span class="use">Bronchial asthma and COPD (short-acting bronchodilator)</span></p>
+  
+  <p class="muted tiny">Listed: SRM, VEM</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Salbutamol (albuterol)</h4>
+    <button type="button" class="say" @click="say(&#34;Salbutamol (albuterol)&#34;)" aria-label="Pronounce Salbutamol (albuterol)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">β2</p>
+  <p>Stimulates β2 receptors of the small and medium bronchi and reduces their tone.</p>
+  <p class="uses"><span class="use">Bronchial asthma and COPD (short-acting bronchodilator)</span></p>
+  <p class="muted small">Albuterol is the name used in the USA.</p>
+  <p class="muted tiny">Listed: SRM, VEM, FDA, WHO</p>
+</article>
+</div>
+  
+
+  <h3 class="group-title">Long-acting β2-adrenomimetics</h3>
+  <p class="muted group-summary">Bronchodilators for maintenance treatment of asthma and COPD.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Salmeterol</h4>
+    <button type="button" class="say" @click="say(&#34;Salmeterol&#34;)" aria-label="Pronounce Salmeterol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">β2</p>
+  <p>Stimulates β2 receptors of the small and medium bronchi and reduces their tone.</p>
+  <p class="uses"><span class="use">Bronchial asthma and COPD (long-acting bronchodilator)</span></p>
+  
+  <p class="muted tiny">Listed: SRM, VEM, FDA, WHO</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Formoterol</h4>
+    <button type="button" class="say" @click="say(&#34;Formoterol&#34;)" aria-label="Pronounce Formoterol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">β2</p>
+  <p>Stimulates β2 receptors of the small and medium bronchi and reduces their tone.</p>
+  <p class="uses"><span class="use">Bronchial asthma and COPD (long-acting bronchodilator)</span></p>
+  
+  <p class="muted tiny">Listed: SRM, VEM, FDA, WHO</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Indacaterol</h4>
+    <button type="button" class="say" @click="say(&#34;Indacaterol&#34;)" aria-label="Pronounce Indacaterol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">β2</p>
+  <p>Stimulates β2 receptors of the small and medium bronchi and reduces their tone.</p>
+  <p class="uses"><span class="use">Bronchial asthma and COPD (long-acting bronchodilator)</span></p>
+  
+  <p class="muted tiny">Listed: SRM, VEM</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Clenbuterol</h4>
+    <button type="button" class="say" @click="say(&#34;Clenbuterol&#34;)" aria-label="Pronounce Clenbuterol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">β2</p>
+  <p>Stimulates β2 receptors of the small and medium bronchi and reduces their tone.</p>
+  <p class="uses"><span class="use">Bronchial asthma and COPD (long-acting bronchodilator)</span></p>
+  
+  <p class="muted tiny">Listed: SRM</p>
+</article>
+</div>
+  
+
+  <h3 class="group-title">Mixed (indirect) sympathomimetics</h3>
+  <p class="muted group-summary">Release norepinephrine from presynaptic endings and, to a lesser extent, stimulate adrenoreceptors directly.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Ephedrine</h4>
+    <button type="button" class="say" @click="say(&#34;Ephedrine&#34;)" aria-label="Pronounce Ephedrine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">α, β (indirectly, via norepinephrine release)</p>
+  <p>Stimulates the release of norepinephrine from presynaptic endings and, to a lesser extent, adrenoreceptors directly; effects similar to epinephrine but weaker.</p>
+  <p class="uses"><span class="use">Arterial hypotension</span><span class="use">Bronchial asthma</span><span class="use">Nasal congestion</span><span class="use">Narcolepsy</span><span class="use">Enuresis</span></p>
+  
+  <p class="muted tiny">Listed: SRM, FDA, WHO</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Pseudoephedrine</h4>
+    <button type="button" class="say" @click="say(&#34;Pseudoephedrine&#34;)" aria-label="Pronounce Pseudoephedrine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">α, β (indirectly, via norepinephrine release)</p>
+  <p>Less active than ephedrine.</p>
+  <p class="uses"><span class="use">Nasal congestion (nasal drops)</span></p>
+  
+  <p class="muted tiny">Listed: SRM, FDA</p>
+</article>
+</div>
+  
+
+
+  <h2 class="section-title anchor" id="g-adrenoblockers">Adrenergic antagonists (adrenoblockers)</h2>
+  <p class="muted group-summary">Drugs that block adrenoreceptors or reduce the release of norepinephrine.</p>
+  
+  
+  <h3 class="group-title">Non-selective α, β-adrenoblockers</h3>
+  <p class="muted group-summary">Block β receptors to a greater extent and α1 receptors to a lesser extent.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Carvedilol</h4>
+    <button type="button" class="say" @click="say(&#34;Carvedilol&#34;)" aria-label="Pronounce Carvedilol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">β1, β2, α1</p>
+  <p>Blocks β receptors to a greater extent (decrease in heart force and rate) and α1 receptors of vessels to a lesser extent (decrease in peripheral resistance).</p>
+  <p class="uses"><span class="use">Arterial hypertension</span><span class="use">Angina pectoris</span></p>
+  
+  <p class="muted tiny">Listed: SRM, VEM, FDA, WHO</p>
+</article>
+</div>
+  
+
+  <h3 class="group-title">α1-adrenoblockers</h3>
+  <p class="muted group-summary">α1B blockers lower blood pressure; α1A blockers relieve urination disorders in prostatic hyperplasia.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Prazosin</h4>
+    <button type="button" class="say" @click="say(&#34;Prazosin&#34;)" aria-label="Pronounce Prazosin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">α1 (α1B)</p>
+  <p>Selective blockade of α1B receptors of vascular smooth muscle eliminates the vasoconstrictor effect of epinephrine and norepinephrine: decrease in peripheral resistance and blood pressure.</p>
+  <p class="uses"><span class="use">Arterial hypertension</span><span class="use">Urination disorders in prostatic hyperplasia</span></p>
+  <p class="muted small">Reflex tachycardia; orthostatic hypotension at the first dose.</p>
+  <p class="muted tiny">Listed: SRM, FDA</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Terazosin</h4>
+    <button type="button" class="say" @click="say(&#34;Terazosin&#34;)" aria-label="Pronounce Terazosin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">α1 (α1B)</p>
+  <p>Selective blockade of α1B receptors of vascular smooth muscle: decrease in peripheral resistance and blood pressure.</p>
+  <p class="uses"><span class="use">Arterial hypertension</span><span class="use">Urination disorders in prostatic hyperplasia</span></p>
+  <p class="muted small">Reflex tachycardia; orthostatic hypotension at the first dose.</p>
+  <p class="muted tiny">Listed: SRM, FDA</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Doxazosin</h4>
+    <button type="button" class="say" @click="say(&#34;Doxazosin&#34;)" aria-label="Pronounce Doxazosin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">α1 (α1B)</p>
+  <p>Selective blockade of α1B receptors of vascular smooth muscle: decrease in peripheral resistance and blood pressure.</p>
+  <p class="uses"><span class="use">Arterial hypertension</span><span class="use">Urination disorders in prostatic hyperplasia</span></p>
+  <p class="muted small">Reflex tachycardia; orthostatic hypotension at the first dose.</p>
+  <p class="muted tiny">Listed: SRM, VEM, FDA</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Tamsulosin</h4>
+    <button type="button" class="say" @click="say(&#34;Tamsulosin&#34;)" aria-label="Pronounce Tamsulosin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">α1 (α1A)</p>
+  <p>Blocks α1A receptors of the smooth muscle of the prostate, urethra and bladder neck: better outflow of urine.</p>
+  <p class="uses"><span class="use">Urination disorders in prostatic hyperplasia</span></p>
+  
+  <p class="muted tiny">Listed: SRM, VEM, FDA</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Alfuzosin</h4>
+    <button type="button" class="say" @click="say(&#34;Alfuzosin&#34;)" aria-label="Pronounce Alfuzosin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">α1 (α1A)</p>
+  <p>Blocks α1A receptors of the smooth muscle of the prostate, urethra and bladder neck: better outflow of urine.</p>
+  <p class="uses"><span class="use">Urination disorders in prostatic hyperplasia</span></p>
+  
+  <p class="muted tiny">Listed: SRM, FDA</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Silodosin</h4>
+    <button type="button" class="say" @click="say(&#34;Silodosin&#34;)" aria-label="Pronounce Silodosin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">α1 (α1A)</p>
+  <p>Blocks α1A receptors of the smooth muscle of the prostate, urethra and bladder neck: better outflow of urine.</p>
+  <p class="uses"><span class="use">Urination disorders in prostatic hyperplasia</span></p>
+  
+  <p class="muted tiny">Listed: SRM, FDA</p>
+</article>
+</div>
+  
+
+  <h3 class="group-title">α2-adrenoblockers</h3>
+  <p class="muted group-summary">Block central and presynaptic α2 receptors.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Yohimbine</h4>
+    <button type="button" class="say" @click="say(&#34;Yohimbine&#34;)" aria-label="Pronounce Yohimbine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">α2</p>
+  <p>Blocks central and presynaptic α2 receptors.</p>
+  <p class="uses"><span class="use">Erectile dysfunction</span></p>
+  
+  <p class="muted tiny">Listed: SRM</p>
+</article>
+</div>
+  
+
+  <h3 class="group-title">α1, α2-adrenoblockers</h3>
+  <p class="muted group-summary">Vasodilation and a decrease in blood pressure; used in pheochromocytoma.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Ergotamine</h4>
+    <button type="button" class="say" @click="say(&#34;Ergotamine&#34;)" aria-label="Pronounce Ergotamine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">α (also a 5-HT1 agonist)</p>
+  <p>Besides blocking α receptors, it activates 5-HT1 (serotonin) receptors to a greater extent: vasoconstriction of the brain vessels and contraction of the uterus.</p>
+  <p class="uses"><span class="use">Migraine</span><span class="use">Uterine contraction in obstetrics</span></p>
+  
+  <p class="muted tiny">Listed: SRM, FDA</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Phentolamine</h4>
+    <button type="button" class="say" @click="say(&#34;Phentolamine&#34;)" aria-label="Pronounce Phentolamine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">α1, α2</p>
+  <p>Blocks α1 and α2 receptors: vasodilation and a decrease in blood pressure.</p>
+  <p class="uses"><span class="use">Pheochromocytoma (operations)</span></p>
+  <p class="muted small">Pheochromocytoma is a tumor of the adrenal medulla that releases large amounts of epinephrine and norepinephrine.</p>
+  <p class="muted tiny">Listed: FDA</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Phenoxybenzamine</h4>
+    <button type="button" class="say" @click="say(&#34;Phenoxybenzamine&#34;)" aria-label="Pronounce Phenoxybenzamine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">α1, α2</p>
+  <p>Blocks α1 and α2 receptors: vasodilation and a decrease in blood pressure.</p>
+  <p class="uses"><span class="use">Pheochromocytoma (operations)</span></p>
+  
+  <p class="muted tiny">Listed: FDA</p>
+</article>
+</div>
+  
+
+  <h3 class="group-title">Selective β1-adrenoblockers</h3>
+  <p class="muted group-summary">Block mainly the β1 receptors of the heart: antihypertensive, antianginal, antiarrhythmic action.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Atenolol</h4>
+    <button type="button" class="say" @click="say(&#34;Atenolol&#34;)" aria-label="Pronounce Atenolol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">β1</p>
+  <p>Blocks mainly the β1 receptors of the heart: negative chrono-, dromo-, bathmo- and inotropic effects; decreased renin secretion (juxtaglomerular β1 receptors).</p>
+  <p class="uses"><span class="use">Arterial hypertension</span><span class="use">Angina pectoris</span><span class="use">Arrhythmias</span></p>
+  
+  <p class="muted tiny">Listed: SRM, VEM, FDA, WHO</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Metoprolol</h4>
+    <button type="button" class="say" @click="say(&#34;Metoprolol&#34;)" aria-label="Pronounce Metoprolol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">β1</p>
+  <p>Blocks mainly the β1 receptors of the heart: negative chrono-, dromo-, bathmo- and inotropic effects; decreased renin secretion.</p>
+  <p class="uses"><span class="use">Arterial hypertension</span><span class="use">Angina pectoris</span><span class="use">Arrhythmias</span></p>
+  
+  <p class="muted tiny">Listed: SRM, VEM, FDA, WHO</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Bisoprolol</h4>
+    <button type="button" class="say" @click="say(&#34;Bisoprolol&#34;)" aria-label="Pronounce Bisoprolol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">β1</p>
+  <p>Blocks mainly the β1 receptors of the heart: negative chrono-, dromo-, bathmo- and inotropic effects; decreased renin secretion.</p>
+  <p class="uses"><span class="use">Arterial hypertension</span><span class="use">Angina pectoris</span><span class="use">Arrhythmias</span></p>
+  
+  <p class="muted tiny">Listed: SRM, VEM, FDA, WHO</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Nebivolol</h4>
+    <button type="button" class="say" @click="say(&#34;Nebivolol&#34;)" aria-label="Pronounce Nebivolol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">β1</p>
+  <p>Blocks mainly the β1 receptors of the heart; in addition, it modulates the release of the vasodilating factor nitric oxide (NO).</p>
+  <p class="uses"><span class="use">Arterial hypertension</span><span class="use">Angina pectoris</span><span class="use">Arrhythmias</span></p>
+  
+  <p class="muted tiny">Listed: SRM, FDA</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Esmolol</h4>
+    <button type="button" class="say" @click="say(&#34;Esmolol&#34;)" aria-label="Pronounce Esmolol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">β1</p>
+  <p>Blocks mainly the β1 receptors of the heart: negative chrono-, dromo-, bathmo- and inotropic effects.</p>
+  <p class="uses"><span class="use">Arterial hypertension</span><span class="use">Angina pectoris</span><span class="use">Arrhythmias</span></p>
+  
+  <p class="muted tiny">Listed: SRM, FDA</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Betaxolol</h4>
+    <button type="button" class="say" @click="say(&#34;Betaxolol&#34;)" aria-label="Pronounce Betaxolol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">β1</p>
+  <p>Blocks mainly the β1 receptors of the heart; in the eye it reduces the production of intraocular fluid.</p>
+  <p class="uses"><span class="use">Arterial hypertension</span><span class="use">Angina pectoris</span><span class="use">Arrhythmias</span><span class="use">Glaucoma (decrease in intraocular pressure)</span></p>
+  
+  <p class="muted tiny">Listed: SRM, FDA</p>
+</article>
+</div>
+  
+
+  <h3 class="group-title">Non-selective β1, β2-adrenoblockers</h3>
+  <p class="muted group-summary">Also block β2 receptors: increased bronchial tone (contraindicated in asthma and COPD), decreased insulin secretion and glycogenolysis.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Propranolol</h4>
+    <button type="button" class="say" @click="say(&#34;Propranolol&#34;)" aria-label="Pronounce Propranolol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">β1, β2</p>
+  <p>Blocks β1 (heart, kidney) and β2 receptors (increased bronchial tone, increased uterine contractility, decreased insulin secretion and glycogenolysis); penetrates the CNS and constricts brain vessels.</p>
+  <p class="uses"><span class="use">Arterial hypertension</span><span class="use">Angina pectoris</span><span class="use">Arrhythmias</span><span class="use">Migraine prevention</span></p>
+  <p class="muted small">Contraindicated in bronchial asthma and COPD. Side effects: withdrawal syndrome, sedation, bronchospasm, sexual dysfunction, arrhythmias.</p>
+  <p class="muted tiny">Listed: SRM, VEM, FDA, WHO</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Timolol</h4>
+    <button type="button" class="say" @click="say(&#34;Timolol&#34;)" aria-label="Pronounce Timolol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">β1, β2</p>
+  <p>Blocks β1 and β2 receptors; in the eye it reduces the production of intraocular fluid.</p>
+  <p class="uses"><span class="use">Arterial hypertension</span><span class="use">Angina pectoris</span><span class="use">Arrhythmias</span><span class="use">Glaucoma (decrease in intraocular pressure)</span></p>
+  <p class="muted small">Contraindicated in bronchial asthma and COPD.</p>
+  <p class="muted tiny">Listed: SRM, VEM, FDA, WHO</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Nadolol</h4>
+    <button type="button" class="say" @click="say(&#34;Nadolol&#34;)" aria-label="Pronounce Nadolol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">β1, β2</p>
+  <p>Blocks β1 and β2 receptors.</p>
+  <p class="uses"><span class="use">Arterial hypertension</span><span class="use">Angina pectoris</span><span class="use">Arrhythmias</span></p>
+  <p class="muted small">Contraindicated in bronchial asthma and COPD.</p>
+  <p class="muted tiny">Listed: FDA</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Pindolol</h4>
+    <button type="button" class="say" @click="say(&#34;Pindolol&#34;)" aria-label="Pronounce Pindolol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">β1, β2</p>
+  <p>Blocks β1 and β2 receptors.</p>
+  <p class="uses"><span class="use">Arterial hypertension</span><span class="use">Angina pectoris</span><span class="use">Arrhythmias</span></p>
+  <p class="muted small">Contraindicated in bronchial asthma and COPD.</p>
+  <p class="muted tiny">Listed: FDA</p>
+</article>
+</div>
+  
+
+  <h3 class="group-title">Sympatholytics</h3>
+  <p class="muted group-summary">Reduce the release of norepinephrine from nerve endings.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Reserpine</h4>
+    <button type="button" class="say" @click="say(&#34;Reserpine&#34;)" aria-label="Pronounce Reserpine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  
+  <p>Interferes with the uptake of biogenic amines into the vesicles: less norepinephrine is released.</p>
+  <p class="uses"><span class="use">Arterial hypertension (historical)</span></p>
+  
+  <p class="muted tiny">Listed: SRM</p>
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Guanethidine</h4>
+    <button type="button" class="say" @click="say(&#34;Guanethidine&#34;)" aria-label="Pronounce Guanethidine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  
+  <p>Prevents the reverse transport of norepinephrine into the vesicles: less norepinephrine is released.</p>
+  <p class="uses"><span class="use">Arterial hypertension (historical)</span></p>
+  
+  
+</article>
+</div>
+  
+
+
+</section>
+
+
+
+<section class="section">
+  <h2 class="section-title anchor" id="receptors">Receptors</h2>
+  <div class="drug-grid">
+    
+    <article class="drug">
+      <div class="drug-head"><h4>α1 receptors</h4></div>
+      <p class="tag">α-adrenergic, postsynaptic</p>
+      <ul class="effects"><li><strong>Radial muscle of the iris:</strong> mydriasis</li><li><strong>Smooth muscle of vessels:</strong> vasoconstriction: increase in peripheral resistance and blood pressure</li><li><strong>Smooth muscle of the prostate and sphincter of the bladder:</strong> urinary retention</li><li><strong>Sphincters of the GIT:</strong> reduced movement of the git contents</li><li><strong>Uterus:</strong> contraction of the myometrium</li></ul>
+      
+    </article>
+    
+    <article class="drug">
+      <div class="drug-head"><h4>α2 receptors</h4></div>
+      <p class="tag">α-adrenergic, presynaptic and non-innervated</p>
+      <ul class="effects"><li><strong>Presynaptic nerve endings:</strong> decreased release of norepinephrine and acetylcholine (negative feedback)</li><li><strong>Smooth muscle of vessels (non-innervated):</strong> vasoconstriction</li><li><strong>Adipocytes (non-innervated):</strong> inhibition of lipolysis</li><li><strong>Pancreatic β-cells (non-innervated):</strong> reduced insulin secretion</li><li><strong>Platelets (non-innervated):</strong> stimulation of aggregation</li></ul>
+      <p class="muted small">Non-innervated α2 receptors interact with epinephrine circulating in the blood.</p>
+    </article>
+    
+    <article class="drug">
+      <div class="drug-head"><h4>β1 receptors</h4></div>
+      <p class="tag">β-adrenergic, postsynaptic</p>
+      <ul class="effects"><li><strong>Heart:</strong> increase in heart force, rate and atrioventricular conduction</li><li><strong>Juxtaglomerular cells of the kidney:</strong> renin secretion</li></ul>
+      
+    </article>
+    
+    <article class="drug">
+      <div class="drug-head"><h4>β2 receptors</h4></div>
+      <p class="tag">β-adrenergic, non-innervated</p>
+      <ul class="effects"><li><strong>Vessels of skeletal muscles:</strong> vasodilation</li><li><strong>Liver and pancreatic β-cells:</strong> glycogenolysis and insulin release</li><li><strong>Smooth muscle of the bronchi:</strong> bronchodilation</li><li><strong>Detrusor of the bladder:</strong> relaxation (urinary retention)</li><li><strong>Uterus:</strong> relaxation</li></ul>
+      
+    </article>
+    
+    <article class="drug">
+      <div class="drug-head"><h4>β3 receptors</h4></div>
+      <p class="tag">β-adrenergic</p>
+      <ul class="effects"><li><strong>Adipocytes:</strong> stimulation of lipolysis</li></ul>
+      
+    </article>
+    
+  </div>
+</section>
+
+
+
+
+
+<section class="section">
+  <h2 class="section-title anchor" id="facts">Key facts</h2>
+  <div class="card">
+    
+    <details class="fold"><summary>Reflex bradycardia caused by norepinephrine can be prevented by…</summary><p><strong>Atropine</strong> <span class="muted">The rise in blood pressure stimulates the baroreceptors of the aortic arch; atropine blocks the parasympathetic reflex on the heart.</span></p></details>
+    
+    <details class="fold"><summary>Why does epinephrine decrease diastolic blood pressure?</summary><p><strong>β2 receptors of skeletal muscle vessels cause vasodilation</strong> <span class="muted">Systolic pressure rises (β1 cardiostimulation, α vasoconstriction) while diastolic pressure falls (β2 vasodilation in skeletal muscle).</span></p></details>
+    
+    <details class="fold"><summary>Why is norepinephrine used only intravenously?</summary><p><strong>Its vasoconstriction causes necrosis at other injection sites</strong> <span class="muted">Epinephrine, thanks to its β2 action, does not have this side effect and can be given subcutaneously, intramuscularly and topically.</span></p></details>
+    
+    <details class="fold"><summary>Epinephrine treats anaphylactic shock thanks to…</summary><p><strong>Cardiostimulation (β1) and bronchodilation (β2)</strong> <span class="muted">Epinephrine combines a cardiostimulatory β1 action with a bronchodilatory β2 action.</span></p></details>
+    
+    <details class="fold"><summary>Pheochromocytoma is…</summary><p><strong>A tumor of the adrenal medulla that releases large amounts of epinephrine and norepinephrine</strong> <span class="muted">It leads to an increase in blood pressure and tachycardia; phentolamine and phenoxybenzamine are used during its operations.</span></p></details>
+    
+    <details class="fold"><summary>Why are non-selective β-blockers contraindicated in bronchial asthma and COPD?</summary><p><strong>Blockade of β2 receptors increases bronchial tone</strong> <span class="muted">β2 receptors of the bronchi mediate bronchodilation; their blockade causes bronchospasm.</span></p></details>
+    
+    <details class="fold"><summary>Hypoglycemia as a side effect of β-blockers is due to…</summary><p><strong>Blockade of β2 receptors in the liver, which decreases glycogenolysis</strong> <span class="muted">β2 receptors of the liver and pancreatic β-cells stimulate glycogenolysis and insulin release.</span></p></details>
+    
+    <details class="fold"><summary>The hypotensive effect of β1-blockers also involves the kidney through…</summary><p><strong>A decrease in renin secretion by the juxtaglomerular cells</strong> <span class="muted">Less renin means less activity of the renin-angiotensin-aldosterone system.</span></p></details>
+    
+    <details class="fold"><summary>Orthostatic hypotension at the first dose is typical of…</summary><p><strong>α1-blockers such as prazosin</strong> <span class="muted">Vasodilation at the first dose of prazosin, terazosin or doxazosin causes orthostatic hypotension; the fall in blood pressure also causes reflex tachycardia.</span></p></details>
+    
+    <details class="fold"><summary>Which set of symptoms is typical of poisoning by α-blockers?</summary><p><strong>Hypotension, dizziness, nasal congestion, reflex tachycardia, increased diuresis</strong> <span class="muted">Blockade of α receptors of vessels causes vasodilation (hypotension, orthostatic hypotension, drowsiness, nasal congestion); the fall in BP causes reflex tachycardia; blockade of the bladder sphincter increases diuresis.</span></p></details>
+    
+    <details class="fold"><summary>Which set of symptoms is typical of poisoning by β-blockers?</summary><p><strong>Bronchospasm, atrioventricular block, heart failure, hypoglycemia, vivid dreams</strong> <span class="muted">β2 blockade: bronchospasm and hypoglycemia; β1 blockade: AV block and heart failure; central effects: weakness, confusion, vivid dreams, hallucinations, tremor.</span></p></details>
+    
+    <details class="fold"><summary>Which set of symptoms is typical of poisoning by adrenergic agonists?</summary><p><strong>Mydriasis, increased blood pressure, tachycardia, anxiety, tremor, anuria</strong> <span class="muted">α1: mydriasis and vasoconstriction; β1: tachycardia; central effects: anxiety, insomnia, tremor; α1 (sphincter) and β2 (detrusor): anuria.</span></p></details>
+    
+    <details class="fold"><summary>Anuria in poisoning by adrenomimetics is caused by…</summary><p><strong>Stimulation of α1 receptors of the bladder sphincter and β2 receptors of the detrusor</strong> <span class="muted">α1 stimulation contracts the sphincter, β2 stimulation relaxes the detrusor.</span></p></details>
+    
+    <details class="fold"><summary>Timolol and betaxolol reduce intraocular pressure by…</summary><p><strong>Reducing the production of intraocular fluid</strong> <span class="muted">Unlike pilocarpine (miosis) or phenylephrine (outflow), these β-blockers lower the production of aqueous humor.</span></p></details>
+    
+    <details class="fold"><summary>Which β1-blocker additionally modulates the release of nitric oxide?</summary><p><strong>Nebivolol</strong> <span class="muted">Nebivolol modulates the release of the vasodilating factor NO.</span></p></details>
+    
+    <details class="fold"><summary>Reserpine and guanethidine lower blood pressure by…</summary><p><strong>Reducing the release of norepinephrine from nerve endings</strong> <span class="muted">Reserpine interferes with the uptake of amines into vesicles; guanethidine prevents the reverse transport of norepinephrine into vesicles.</span></p></details>
+    
+    <details class="fold"><summary>Why is epinephrine added to solutions of local anesthetics?</summary><p><strong>Its vasoconstriction slows the absorption of the anesthetic and prolongs its action</strong> <span class="muted">Vasoconstriction at the site of application decreases absorption of the anesthetic.</span></p></details>
+    
+    <details class="fold"><summary>Which β-blocker is effective for the prevention of migraine?</summary><p><strong>Propranolol</strong> <span class="muted">Propranolol penetrates the CNS and causes vasoconstriction.</span></p></details>
+    
+  </div>
+</section>
+
+
+<section class="section anchor" id="practice">
+  <h2 class="section-title">Practice this topic</h2>
+  <p class="muted small">Choose a part of the chapter, or the whole chapter. Every session asks different questions; a wrong answer comes back later in the same session.</p>
+  <div class="card practice-box">
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">Whole chapter <span class="muted small">· 66 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=all&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=all&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">Non-selective direct-acting adrenomimetics <span class="muted small">· 2 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=adreno-nonselective&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=adreno-nonselective&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">α1-adrenomimetics <span class="muted small">· 1 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=alpha1-agonists&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=alpha1-agonists&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">α2-adrenomimetics <span class="muted small">· 5 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=alpha2-agonists&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=alpha2-agonists&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">α1, α2-adrenomimetics (decongestants) <span class="muted small">· 3 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=decongestants&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=decongestants&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">β1-adrenomimetics <span class="muted small">· 1 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=beta1-agonists&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=beta1-agonists&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">Short-acting β2-adrenomimetics <span class="muted small">· 2 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=beta2-short&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=beta2-short&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">Long-acting β2-adrenomimetics <span class="muted small">· 4 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=beta2-long&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=beta2-long&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">Mixed (indirect) sympathomimetics <span class="muted small">· 2 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=mixed&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=mixed&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">Non-selective α, β-adrenoblockers <span class="muted small">· 1 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=ab-nonselective&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=ab-nonselective&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">α1-adrenoblockers <span class="muted small">· 6 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=alpha1-blockers&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=alpha1-blockers&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">α2-adrenoblockers <span class="muted small">· 1 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=alpha2-blockers&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=alpha2-blockers&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">α1, α2-adrenoblockers <span class="muted small">· 3 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=alpha12-blockers&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=alpha12-blockers&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">Selective β1-adrenoblockers <span class="muted small">· 6 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=beta1-blockers&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=beta1-blockers&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">Non-selective β1, β2-adrenoblockers <span class="muted small">· 4 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=beta-nonselective&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=beta-nonselective&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">Sympatholytics <span class="muted small">· 2 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=sympatholytics&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=sympatholytics&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">Receptors <span class="muted small">· 5 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=receptors&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=receptors&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">Key facts and mnemonics <span class="muted small">· 18 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=facts&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=adrenergic-agents&amp;sub=facts&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+  </div>
+</section>
+
+<p class="muted small source">Source: R.R. Kazakova, Pharmacology in pictures (Kazan University Press, 2022), chapter 3; regulatory status as of July 2022.</p>
+
+  </main>
+  
+  <footer class="footer">
+    <p>PharmaTrainer is a free study aid for students of medicine and pharmacy. It is not medical advice and may contain errors: always check official textbooks and your teachers. <a href="./terms.html">Terms of use</a> · <a href="#" class="report-link">Report a mistake</a></p>
+  </footer>
+  
+  <div class="toast" x-data x-cloak x-show="$store.toast.text" x-transition.opacity x-text="$store.toast.text" role="status" aria-live="polite"></div>
+</body>
+</html>

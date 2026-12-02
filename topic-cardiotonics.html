@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cardiotonic agents · PharmaTrainer</title>
+  <meta name="theme-color" content="#f4f6fa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f141f" media="(prefers-color-scheme: dark)">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="PharmaTrainer">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preload" href="./atkinson-next-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./app.css">
+  <script src="./static.js" defer></script>
+  <script src="./alpine.min.js" defer></script>
+</head>
+<body class="" data-topic="Cardiotonic agents">
+  
+  <header class="topbar">
+    <a class="brand" href="./index.html" aria-label="PharmaTrainer, home"><img src="./icon-192.png" alt="" width="34" height="34"><span>Pharma<b>Trainer</b></span></a>
+  </header>
+  
+  <main class="container ">
+    
+<div class="page-head">
+  <a class="back" href="./index.html">‹ Topics</a>
+  <h1>Cardiotonic agents</h1>
+  <p class="muted">Cardiac glycosides and non-glycoside cardiotonics for heart failure</p>
+</div>
+
+<section class="section"><div class="card prose"><p>Contractility is the main function of the working cardiomyocytes; heart failure is a reduction of the pumping function of the heart. Cardiotonic agents stimulate contractility. Cardiac glycosides (plant origin) block the Na⁺/K⁺-ATPase of cardiomyocytes, so more Ca²⁺ is available for contraction; non-glycoside cardiotonics (β-adrenomimetics, phosphodiesterase III inhibitors, calcium sensitizers) are used in acute heart failure.</p></div></section>
+
+<nav class="contents" aria-label="Contents">
+  <a class="chip" href="#figures">Figures</a>
+  <a class="chip" href="#g-cardiac-glycosides">Cardiac glycosides</a><a class="chip" href="#g-non-glycosides">Non-glycoside cardiotonics (acute heart failure)</a><a class="chip" href="#g-glycoside-antidotes">Treatment of cardiac glycoside intoxication</a>
+  
+  <a class="chip" href="#mnemonics">Mnemonics</a>
+  <a class="chip" href="#facts">Key facts</a>
+  <a class="chip chip-practice" href="#practice">Practice ↓</a>
+</nav>
+
+
+<script type="application/json" id="figures-data">[{"id": "cardiotonics", "title": "Cardiotonic agents", "file": "figure-cardiotonics.jpg", "blank": "figure-cardiotonics-blank.jpg", "caption": "Cardiac glycosides and non-glycoside cardiotonics: β-adrenomimetics, phosphodiesterase III inhibitors and calcium sensitizers.", "legend": "AHF = acute heart failure; TPR = total peripheral resistance.", "credit": ""}, {"id": "cardiac-glycosides", "title": "Cardiac glycosides by indication", "file": "figure-cardiac-glycosides.jpg", "blank": "figure-cardiac-glycosides-blank.jpg", "caption": "Glycosides for acute heart failure (AHF), for acute and chronic heart failure (AHF/CHF) and for chronic heart failure (CHF).", "legend": "", "credit": ""}, {"id": "cardiotonics-mechanism", "title": "Mechanism of action of cardiotonic agents", "file": "figure-cardiotonics-mechanism.jpg", "blank": null, "caption": "Digoxin blocks the Na⁺/K⁺-ATPase; the Na⁺/Ca²⁺ exchanger (NCX) removes less calcium, so more Ca²⁺ is stored in the sarcoplasmic reticulum and released for contraction. Sites of action of the β1-adrenomimetics, of the phosphodiesterase III inhibitors and of the Ca²⁺ sensitizers are also shown.", "legend": "NCX = Na⁺/Ca²⁺ exchanger; SERCA = sarcoplasmic reticulum Ca²⁺-ATPase; CalS = calsequestrin; RyR2 = ryanodine receptor; PDE3 = phosphodiesterase III; PKA = protein kinase A.", "credit": ""}]</script>
+<section class="section" id="figures" x-data="figures(JSON.parse(document.getElementById('figures-data').textContent))">
+  <h2 class="section-title">The whole picture</h2>
+  <p class="muted small">The classification of this topic in the author's figures. Tap a figure to open it full screen, then pinch or press + to enlarge. "Test yourself" hides the names: say them from memory, then show them again.</p>
+  
+  <figure class="card figure">
+    <figcaption>
+      <h3 class="figure-title">Cardiotonic agents</h3>
+      <p class="muted small">Cardiac glycosides and non-glycoside cardiotonics: β-adrenomimetics, phosphodiesterase III inhibitors and calcium sensitizers.</p>
+    </figcaption>
+    <button type="button" class="figure-open" @click="open(0)" aria-label="Enlarge the figure Cardiotonic agents">
+      <img src="./figure-cardiotonics.jpg" :src="src(0)" alt="Cardiotonic agents" loading="lazy" @load="loaded(0)" @error="failed(0)">
+      <span class="figure-loading" x-show="busy[0]" x-text="busyText(0)" x-cloak></span>
+    </button>
+    
+    <label class="figure-test"><input type="checkbox" :checked="!!blank[0]" @change="toggle(0, $event.target.checked)"> Test yourself: hide the names</label>
+    
+    <p class="small figure-legend">AHF = acute heart failure; TPR = total peripheral resistance.</p>
+    
+  </figure>
+  
+  <figure class="card figure">
+    <figcaption>
+      <h3 class="figure-title">Cardiac glycosides by indication</h3>
+      <p class="muted small">Glycosides for acute heart failure (AHF), for acute and chronic heart failure (AHF/CHF) and for chronic heart failure (CHF).</p>
+    </figcaption>
+    <button type="button" class="figure-open" @click="open(1)" aria-label="Enlarge the figure Cardiac glycosides by indication">
+      <img src="./figure-cardiac-glycosides.jpg" :src="src(1)" alt="Cardiac glycosides by indication" loading="lazy" @load="loaded(1)" @error="failed(1)">
+      <span class="figure-loading" x-show="busy[1]" x-text="busyText(1)" x-cloak></span>
+    </button>
+    
+    <label class="figure-test"><input type="checkbox" :checked="!!blank[1]" @change="toggle(1, $event.target.checked)"> Test yourself: hide the names</label>
+    
+    
+    
+  </figure>
+  
+  <figure class="card figure">
+    <figcaption>
+      <h3 class="figure-title">Mechanism of action of cardiotonic agents</h3>
+      <p class="muted small">Digoxin blocks the Na⁺/K⁺-ATPase; the Na⁺/Ca²⁺ exchanger (NCX) removes less calcium, so more Ca²⁺ is stored in the sarcoplasmic reticulum and released for contraction. Sites of action of the β1-adrenomimetics, of the phosphodiesterase III inhibitors and of the Ca²⁺ sensitizers are also shown.</p>
+    </figcaption>
+    <button type="button" class="figure-open" @click="open(2)" aria-label="Enlarge the figure Mechanism of action of cardiotonic agents">
+      <img src="./figure-cardiotonics-mechanism.jpg" :src="src(2)" alt="Mechanism of action of cardiotonic agents" loading="lazy" @load="loaded(2)" @error="failed(2)">
+      <span class="figure-loading" x-show="busy[2]" x-text="busyText(2)" x-cloak></span>
+    </button>
+    
+    <p class="small figure-legend">NCX = Na⁺/Ca²⁺ exchanger; SERCA = sarcoplasmic reticulum Ca²⁺-ATPase; CalS = calsequestrin; RyR2 = ryanodine receptor; PDE3 = phosphodiesterase III; PKA = protein kinase A.</p>
+    
+  </figure>
+  
+
+  <div class="lightbox" x-show="current !== null" x-cloak role="dialog" aria-modal="true" aria-label="Figure" @keydown.escape.window="close()">
+    <div class="lightbox-bar">
+      <span class="lightbox-title" x-text="title()"></span>
+      <button type="button" @click="zoomOut()" aria-label="Smaller">−</button>
+      <button type="button" @click="zoomIn()" aria-label="Larger">+</button>
+      <button type="button" @click="close()" aria-label="Close">✕</button>
+    </div>
+    <div class="lightbox-scroll" x-ref="scroll" @dblclick="toggleZoom($event)"><img :src="current === null ? '' : src(current)" :style="'width:' + width + 'px'" alt="" draggable="false" @load="current !== null && loaded(current)" @error="current !== null && failed(current)"></div>
+    <div class="lightbox-foot">
+      <label class="figure-test" x-show="current !== null && figures[current].blank"><input type="checkbox" :checked="current !== null && !!blank[current]" @change="toggle(current, $event.target.checked)"> Hide the names</label>
+      <span class="muted small" x-show="!(current !== null && busy[current])">Pinch, double-tap or press + to enlarge; drag to move around.</span>
+      <span class="small figure-busy" x-show="current !== null && busy[current]" x-text="current === null ? '' : busyText(current)"></span>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+<section class="section">
+  
+  <h2 class="section-title anchor" id="g-cardiac-glycosides">Cardiac glycosides</h2>
+  <p class="muted group-summary">Agents of plant origin with a marked cardiotonic effect: they block the Na⁺/K⁺-ATPase of cardiomyocytes. The aglycone (genin) gives the cardiotonic effect, the sugar part (glycone) the pharmacokinetic properties.</p>
+  
+  
+  <h3 class="group-title">Glycosides for acute heart failure (AHF)</h3>
+  <p class="muted group-summary">Polar glycosides given intravenously: fast onset, short action, little accumulation.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Strophanthin G (ouabain)</h4>
+    <button type="button" class="say" @click="say(&#34;Strophanthin G (ouabain)&#34;)" aria-label="Pronounce Strophanthin G (ouabain)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">Na⁺/K⁺-ATPase</p>
+  <p>Blocks the Na⁺/K⁺-ATPase of cardiomyocytes: intracellular Na⁺ rises, the Na⁺/Ca²⁺ exchanger removes less Ca²⁺, more Ca²⁺ is stored in the sarcoplasmic reticulum and released during systole, so the contractions become stronger and shorter.</p>
+  <p class="uses"><span class="use">Acute heart failure</span></p>
+  <p class="muted small">From the seeds of Strophanthus. Polar, poorly absorbed from the GIT: given intravenously, fast onset and short action, no accumulation. 1 g of strophanthin K contains 44000–56000 frog action units.</p>
+  
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Corglycon</h4>
+    <button type="button" class="say" @click="say(&#34;Corglycon&#34;)" aria-label="Pronounce Corglycon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">Na⁺/K⁺-ATPase</p>
+  <p>Blocks the Na⁺/K⁺-ATPase of cardiomyocytes: positive inotropic effect.</p>
+  <p class="uses"><span class="use">Acute heart failure</span></p>
+  <p class="muted small">Purified glycosides of the lily of the valley (Convallaria majalis). Intravenous, fast and short acting.</p>
+  
+</article>
+</div>
+  
+
+  <h3 class="group-title">Glycosides for acute and chronic heart failure (AHF/CHF)</h3>
+  <p class="muted group-summary">Glycosides of Digitalis lanata, given intravenously or orally.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Lanatoside C</h4>
+    <button type="button" class="say" @click="say(&#34;Lanatoside C&#34;)" aria-label="Pronounce Lanatoside C"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">Na⁺/K⁺-ATPase</p>
+  <p>Blocks the Na⁺/K⁺-ATPase of cardiomyocytes: positive inotropic effect, bradycardia, slower AV conduction.</p>
+  <p class="uses"><span class="use">Acute heart failure (intravenously)</span><span class="use">Chronic heart failure (orally)</span></p>
+  <p class="muted small">From Digitalis lanata (woolly foxglove).</p>
+  
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Digoxin</h4>
+    <button type="button" class="say" @click="say(&#34;Digoxin&#34;)" aria-label="Pronounce Digoxin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">Na⁺/K⁺-ATPase</p>
+  <p>Blocks the Na⁺/K⁺-ATPase of cardiomyocytes: positive inotropic effect; through the vagus (cardio-cardiac and baroreceptor reflexes) negative chronotropic and dromotropic effects, so the heart works in the most economic regimen.</p>
+  <p class="uses"><span class="use">Acute heart failure (intravenously)</span><span class="use">Chronic heart failure (orally)</span><span class="use">Atrial fibrillation and flutter: slows the ventricles (AV block)</span></p>
+  <p class="muted small">From Digitalis lanata; the most used cardiac glycoside. β-Acetyldigoxin is its derivative. Signs of intoxication: nausea, vomiting, xanthopsia (yellow-green vision), AV block, ventricular extrasystoles.</p>
+  
+</article>
+</div>
+  
+
+  <h3 class="group-title">Glycosides for chronic heart failure (CHF)</h3>
+  <p class="muted group-summary">Lipophilic, well absorbed, long acting and strongly accumulating: oral use only.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Digitoxin</h4>
+    <button type="button" class="say" @click="say(&#34;Digitoxin&#34;)" aria-label="Pronounce Digitoxin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">Na⁺/K⁺-ATPase</p>
+  <p>Blocks the Na⁺/K⁺-ATPase of cardiomyocytes: positive inotropic effect.</p>
+  <p class="uses"><span class="use">Chronic heart failure (orally)</span></p>
+  <p class="muted small">From Digitalis purpurea (purple foxglove), the plant studied by W. Withering (1741–1799). Lipophilic: well absorbed, long acting, strongly accumulating. 1 g of digitoxin contains 8000–10000 frog action units, 1 g of digitalis leaves only 50–66.</p>
+  
+</article>
+</div>
+  
+
+
+  <h2 class="section-title anchor" id="g-non-glycosides">Non-glycoside cardiotonics (acute heart failure)</h2>
+  <p class="muted group-summary">Synthetic drugs used in acute heart failure: they raise cAMP or the sensitivity of the contractile proteins to calcium.</p>
+  
+  
+  <h3 class="group-title">β-adrenomimetics</h3>
+  <p class="muted group-summary">Stimulate β1 receptors of the heart: cAMP rises, more Ca²⁺ enters the cardiomyocytes and contractility increases.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Dobutamine</h4>
+    <button type="button" class="say" @click="say(&#34;Dobutamine&#34;)" aria-label="Pronounce Dobutamine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">β1</p>
+  <p>Selective β1-adrenomimetic: cAMP rises in the cardiomyocytes, more Ca²⁺ enters the cell, contractility increases.</p>
+  <p class="uses"><span class="use">Acute heart failure</span></p>
+  <p class="muted small">Intravenous infusion.</p>
+  
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Dopamine</h4>
+    <button type="button" class="say" @click="say(&#34;Dopamine&#34;)" aria-label="Pronounce Dopamine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">D, β1, α1</p>
+  <p>Dopaminomimetic: stimulates dopamine (D) receptors and β1 receptors of the heart (positive inotropic effect); in high doses stimulates α1-adrenoceptors (pressor action).</p>
+  <p class="uses"><span class="use">Acute heart failure</span><span class="use">Shock (pressor action in high doses)</span></p>
+  <p class="muted small">Intravenous infusion.</p>
+  
+</article>
+</div>
+  
+
+  <h3 class="group-title">Phosphodiesterase III inhibitors</h3>
+  <p class="muted group-summary">Block the breakdown of cAMP in the heart (inotropic effect) and in the vessels (vasodilation: total peripheral resistance and afterload fall).</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Milrinone</h4>
+    <button type="button" class="say" @click="say(&#34;Milrinone&#34;)" aria-label="Pronounce Milrinone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">Phosphodiesterase III</p>
+  <p>Inhibits phosphodiesterase III: cAMP accumulates in the cardiomyocytes (positive inotropic effect) and in vascular smooth muscle (vasodilation). Non-selective action: total peripheral resistance and afterload decrease.</p>
+  <p class="uses"><span class="use">Acute heart failure</span></p>
+  
+  
+</article>
+</div>
+  
+
+  <h3 class="group-title">Calcium sensitizers</h3>
+  <p class="muted group-summary">Increase the sensitivity of troponin C to Ca²⁺ without raising intracellular calcium.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Levosimendan</h4>
+    <button type="button" class="say" @click="say(&#34;Levosimendan&#34;)" aria-label="Pronounce Levosimendan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">Troponin C</p>
+  <p>Binds troponin C and increases the sensitivity of the contractile proteins to Ca²⁺ without raising intracellular calcium; also inhibits phosphodiesterase (vasodilation).</p>
+  <p class="uses"><span class="use">Acute heart failure</span></p>
+  
+  
+</article>
+</div>
+  
+
+
+  <h2 class="section-title anchor" id="g-glycoside-antidotes">Treatment of cardiac glycoside intoxication</h2>
+  <p class="muted group-summary">Drug withdrawal; sodium channel blockers for ventricular extrasystoles, atropine for atrioventricular block, potassium and magnesium, unithiol.</p>
+  <div class="drug-grid">
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Phenytoin</h4>
+    <button type="button" class="say" @click="say(&#34;Phenytoin&#34;)" aria-label="Pronounce Phenytoin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">Na⁺ channels</p>
+  <p>Blocks sodium channels of cardiomyocytes: suppresses the ventricular extrasystoles caused by cardiac glycosides.</p>
+  <p class="uses"><span class="use">Ventricular extrasystoles in cardiac glycoside intoxication</span></p>
+  <p class="muted small">Also an antiepileptic drug.</p>
+  
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Lidocaine</h4>
+    <button type="button" class="say" @click="say(&#34;Lidocaine&#34;)" aria-label="Pronounce Lidocaine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">Na⁺ channels</p>
+  <p>Blocks sodium channels of cardiomyocytes: suppresses the ventricular extrasystoles caused by cardiac glycosides.</p>
+  <p class="uses"><span class="use">Ventricular extrasystoles in cardiac glycoside intoxication</span></p>
+  <p class="muted small">Also a local anesthetic and a class IB antiarrhythmic.</p>
+  
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Atropine</h4>
+    <button type="button" class="say" @click="say(&#34;Atropine&#34;)" aria-label="Pronounce Atropine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">M2</p>
+  <p>Blocks M2 receptors of the heart: removes the vagal slowing of atrioventricular conduction.</p>
+  <p class="uses"><span class="use">Atrioventricular block in cardiac glycoside intoxication</span></p>
+  
+  
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Potassium and magnesium preparations (panangin)</h4>
+    <button type="button" class="say" @click="say(&#34;Potassium and magnesium preparations (panangin)&#34;)" aria-label="Pronounce Potassium and magnesium preparations (panangin)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">Na⁺/K⁺-ATPase</p>
+  <p>Potassium and magnesium activate the Na⁺/K⁺-ATPase.</p>
+  <p class="uses"><span class="use">Cardiac glycoside intoxication</span></p>
+  
+  
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Potassium chloride</h4>
+    <button type="button" class="say" @click="say(&#34;Potassium chloride&#34;)" aria-label="Pronounce Potassium chloride"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">Na⁺/K⁺-ATPase</p>
+  <p>Potassium competes with digoxin for the Na⁺/K⁺-ATPase.</p>
+  <p class="uses"><span class="use">Cardiac glycoside intoxication</span></p>
+  
+  
+</article>
+
+<article class="drug" x-data>
+  <div class="drug-head">
+    <h4>Unithiol</h4>
+    <button type="button" class="say" @click="say(&#34;Unithiol&#34;)" aria-label="Pronounce Unithiol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="tag">Na⁺/K⁺-ATPase</p>
+  <p>Donor of sulfhydryl (SH) groups: reactivates the Na⁺/K⁺-ATPase blocked by cardiac glycosides.</p>
+  <p class="uses"><span class="use">Cardiac glycoside intoxication</span></p>
+  
+  
+</article>
+</div>
+  
+
+</section>
+
+
+
+
+
+<section class="section">
+  <h2 class="section-title anchor" id="mnemonics">Mnemonics</h2>
+  
+  <article class="card">
+    <h3 class="mnemonic-title">Plus, minus, minus, plus: the four effects of cardiac glycosides</h3>
+    <p class="muted">The main effects of cardiac glycosides on the heart, in therapeutic doses.</p>
+    <ul class="mnemonic-list">
+      <li><span class="cue">+ inotropic</span><span><strong>Stronger contractions (systole amplification and shortening): the cardiotonic action</strong> <span class="muted">— block of the Na⁺/K⁺-ATPase, more Ca²⁺ for the contractile proteins</span></span></li><li><span class="cue">− chronotropic</span><span><strong>Bradycardia: lower heart rate, longer diastole</strong> <span class="muted">— the cardioinhibitory center (vagus) is activated by the baroreceptor and cardio-cardiac reflexes</span></span></li><li><span class="cue">− dromotropic</span><span><strong>Slower conduction in the atrioventricular node</strong> <span class="muted">— vagal action on the AV node</span></span></li><li><span class="cue">+ bathmotropic</span><span><strong>Higher excitability of the myocardium (in low doses)</strong> <span class="muted">— the Na⁺/K⁺-ATPase block changes the ion balance of the cardiomyocytes</span></span></li>
+    </ul>
+    <p class="small"><strong>Treatment.</strong> Together these give the most economic regimen of cardiac work. Two more effects: higher ventricular automatism (low K⁺, high Ca²⁺) and more diuresis, because the Na⁺/K⁺-ATPase of the kidney is also blocked and less sodium is reabsorbed.</p>
+  </article>
+  
+</section>
+
+
+
+<section class="section">
+  <h2 class="section-title anchor" id="facts">Key facts</h2>
+  <div class="card">
+    
+    <details class="fold"><summary>What is the best-documented mechanism of the cardiotonic action of cardiac glycosides?</summary><p><strong>Block of the Na⁺/K⁺-ATPase: intracellular Na⁺ rises, the Na⁺/Ca²⁺ exchanger removes less Ca²⁺ and systolic cytoplasmic calcium increases</strong> <span class="muted">Cardiac glycosides inhibit the Na⁺/K⁺-ATPase; the altered Na⁺/Ca²⁺ exchange raises the calcium available for contraction.</span></p></details>
+    
+    <details class="fold"><summary>Which part of a cardiac glycoside molecule is responsible for the cardiotonic effect?</summary><p><strong>The aglycone (genin): a steroid with a lactone ring</strong> <span class="muted">The aglycone gives the pharmacodynamic (cardiotonic) properties; the glycone (D-digitoxose, D-glucose, D-cimarose) determines absorption, accumulation and excretion.</span></p></details>
+    
+    <details class="fold"><summary>Why do cardiac glycosides cause bradycardia?</summary><p><strong>They activate the cardioinhibitory center (vagus) through the baroreceptor and cardio-cardiac reflexes</strong> <span class="muted">The negative chronotropic effect is vagal: the heart rate falls and the diastole lengthens.</span></p></details>
+    
+    <details class="fold"><summary>Why does diuresis increase during treatment with cardiac glycosides?</summary><p><strong>The Na⁺/K⁺-ATPase of the kidney is also blocked, so less sodium is reabsorbed</strong> <span class="muted">Less Na⁺ reabsorption means more water in the urine; the improved cardiac output also helps.</span></p></details>
+    
+    <details class="fold"><summary>Which cardiac glycosides are used in acute heart failure?</summary><p><strong>Strophanthin and corglycon, intravenously</strong> <span class="muted">Polar glycosides given intravenously act fast and briefly and do not accumulate. Lanatoside C and digoxin are used both in acute (intravenously) and chronic (orally) heart failure; digitoxin only in chronic heart failure.</span></p></details>
+    
+    <details class="fold"><summary>Which cardiac glycoside is used only in chronic heart failure?</summary><p><strong>Digitoxin</strong> <span class="muted">Digitoxin is lipophilic: well absorbed, long acting and strongly accumulating, so it is given orally for chronic treatment.</span></p></details>
+    
+    <details class="fold"><summary>Who introduced the foxglove (Digitalis purpurea) into medicine?</summary><p><strong>William Withering (1741–1799)</strong> <span class="muted">Withering described the use of digitalis leaves for dropsy (edema of heart failure).</span></p></details>
+    
+    <details class="fold"><summary>What is a frog action unit (FAU)?</summary><p><strong>The minimum dose of a standard cardiac glycoside that causes systolic cardiac arrest in the majority of experimental frogs</strong> <span class="muted">Cat (CAU) and dove (DAU) action units were also used for biological standardization: 1 g of digitalis leaves contains 50–66 FAU, 1 g of digitoxin 8000–10000 FAU.</span></p></details>
+    
+    <details class="fold"><summary>A patient taking digoxin sees everything in yellow and green. What is this?</summary><p><strong>Xanthopsia, a sign of digoxin toxicity</strong> <span class="muted">Visual disturbance (xanthopsia) is a typical sign of cardiac glycoside intoxication; the yellow of Van Gogh&#39;s Sunflowers is often used to remember it.</span></p></details>
+    
+    <details class="fold"><summary>What is the most common cause of death in cardiac glycoside intoxication?</summary><p><strong>Ventricular fibrillation</strong> <span class="muted">Ventricular extrasystoles (low K⁺, high Ca²⁺) progress to ventricular fibrillation.</span></p></details>
+    
+    <details class="fold"><summary>Why do cardiac glycosides cause nausea, vomiting, diarrhea and abdominal pain?</summary><p><strong>Increased tone of the parasympathetic nervous system</strong> <span class="muted">The vagal activation that slows the heart also stimulates the GIT.</span></p></details>
+    
+    <details class="fold"><summary>Which electrolyte changes favor ventricular extrasystoles during treatment with cardiac glycosides?</summary><p><strong>Low potassium and high calcium</strong> <span class="muted">Hypokalemia and hypercalcemia increase ventricular automatism; that is why potassium and magnesium preparations are part of the treatment of intoxication.</span></p></details>
+    
+    <details class="fold"><summary>Which drug treats the atrioventricular block caused by cardiac glycosides?</summary><p><strong>Atropine</strong> <span class="muted">Atropine blocks the M2 receptors of the heart and removes the vagal slowing of AV conduction.</span></p></details>
+    
+    <details class="fold"><summary>Which drugs treat the ventricular extrasystoles caused by cardiac glycosides?</summary><p><strong>Phenytoin or lidocaine, which block Na⁺ channels</strong> <span class="muted">Sodium channel blockers suppress the ectopic ventricular activity; atropine is for AV block.</span></p></details>
+    
+    <details class="fold"><summary>How does unithiol help in cardiac glycoside intoxication?</summary><p><strong>It donates sulfhydryl groups and reactivates the Na⁺/K⁺-ATPase</strong> <span class="muted">Potassium competes with digoxin for the enzyme; unithiol restores the enzyme itself.</span></p></details>
+    
+    <details class="fold"><summary>How does milrinone increase contractility?</summary><p><strong>It inhibits phosphodiesterase III, so cAMP accumulates in the cardiomyocytes</strong> <span class="muted">Its action is non-selective: cAMP also rises in the vessels, with vasodilation, lower total peripheral resistance and lower afterload.</span></p></details>
+    
+    <details class="fold"><summary>What is the mechanism of action of levosimendan?</summary><p><strong>It binds troponin C and increases the sensitivity of the contractile proteins to calcium; it also inhibits phosphodiesterase</strong> <span class="muted">Levosimendan is a calcium sensitizer: contractility rises without an increase in intracellular calcium.</span></p></details>
+    
+    <details class="fold"><summary>What happens when dopamine is given in high doses?</summary><p><strong>It stimulates α1-adrenoceptors: pressor action</strong> <span class="muted">Dopamine acts on D receptors, β1 receptors (inotropic effect) and, in high doses, α1 receptors.</span></p></details>
+    
+    <details class="fold"><summary>On which receptors does dobutamine act?</summary><p><strong>β1-adrenoceptors of the heart</strong> <span class="muted">Dobutamine is a selective β1-adrenomimetic used in acute heart failure.</span></p></details>
+    
+  </div>
+</section>
+
+
+<section class="section anchor" id="practice">
+  <h2 class="section-title">Practice this topic</h2>
+  <p class="muted small">Choose a part of the chapter, or the whole chapter. Every session asks different questions; a wrong answer comes back later in the same session.</p>
+  <div class="card practice-box">
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">Whole chapter <span class="muted small">· 38 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=cardiotonics&amp;sub=all&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=cardiotonics&amp;sub=all&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">Cardiac glycosides <span class="muted small">· 5 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=cardiotonics&amp;sub=cardiac-glycosides&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=cardiotonics&amp;sub=cardiac-glycosides&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">Non-glycoside cardiotonics (acute heart failure) <span class="muted small">· 4 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=cardiotonics&amp;sub=non-glycosides&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=cardiotonics&amp;sub=non-glycosides&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">Treatment of cardiac glycoside intoxication <span class="muted small">· 6 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=cardiotonics&amp;sub=glycoside-antidotes&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=cardiotonics&amp;sub=glycoside-antidotes&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">Key facts and mnemonics <span class="muted small">· 23 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=cardiotonics&amp;sub=facts&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=cardiotonics&amp;sub=facts&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+  </div>
+</section>
+
+<p class="muted small source">Source: R.R. Kazakova, Lecture 7: Cardiotonic and antiarrhythmic drugs (Kazan Federal University, 2026).</p>
+
+  </main>
+  
+  <footer class="footer">
+    <p>PharmaTrainer is a free study aid for students of medicine and pharmacy. It is not medical advice and may contain errors: always check official textbooks and your teachers. <a href="./terms.html">Terms of use</a> · <a href="#" class="report-link">Report a mistake</a></p>
+  </footer>
+  
+  <div class="toast" x-data x-cloak x-show="$store.toast.text" x-transition.opacity x-text="$store.toast.text" role="status" aria-live="polite"></div>
+</body>
+</html>

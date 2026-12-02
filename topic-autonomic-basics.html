@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Autonomic nervous system: basics · PharmaTrainer</title>
+  <meta name="theme-color" content="#f4f6fa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f141f" media="(prefers-color-scheme: dark)">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="PharmaTrainer">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preload" href="./atkinson-next-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./app.css">
+  <script src="./static.js" defer></script>
+  <script src="./alpine.min.js" defer></script>
+</head>
+<body class="" data-topic="Autonomic nervous system: basics">
+  
+  <header class="topbar">
+    <a class="brand" href="./index.html" aria-label="PharmaTrainer, home"><img src="./icon-192.png" alt="" width="34" height="34"><span>Pharma<b>Trainer</b></span></a>
+  </header>
+  
+  <main class="container ">
+    
+<div class="page-head">
+  <a class="back" href="./index.html">‹ Topics</a>
+  <h1>Autonomic nervous system: basics</h1>
+  <p class="muted">Mediators, receptors, sympathetic and parasympathetic effects</p>
+</div>
+
+<section class="section"><div class="card prose"><p>The peripheral nervous system has afferent (sensory) and efferent (motor) fibers. The efferent part is somatic (one motor neuron to skeletal muscles) and autonomic (two neurons: preganglionic, myelinated, and postganglionic). The autonomic system is sympathetic (fight-or-flight) and parasympathetic (rest-and-digest). Acetylcholine is the most common mediator; norepinephrine transmits in postganglionic sympathetic neurons.</p></div></section>
+
+<nav class="contents" aria-label="Contents">
+  <a class="chip" href="#figures">Figures</a>
+  
+  
+  
+  <a class="chip" href="#facts">Key facts</a>
+  <a class="chip chip-practice" href="#practice">Practice ↓</a>
+</nav>
+
+
+<script type="application/json" id="figures-data">[{"id": "nervous-system", "title": "Divisions of the nervous system", "file": "figure-nervous-system.jpg", "blank": null, "caption": "Central and peripheral nervous system; the efferent division splits into the somatic and the autonomic (sympathetic and parasympathetic) parts.", "legend": "", "credit": ""}, {"id": "autonomic-organs", "title": "Sympathetic and parasympathetic innervation of the organs", "file": "figure-autonomic-organs.jpg", "blank": null, "caption": "Red: sympathetic nervous system; green: parasympathetic nervous system.", "legend": "", "credit": ""}, {"id": "neurotransmitters", "title": "Neurotransmitters and receptors of the efferent pathways", "file": "figure-neurotransmitters.jpg", "blank": "figure-neurotransmitters-blank.jpg", "caption": "Acetylcholine, norepinephrine, dopamine and epinephrine at the ganglia, the effector organs, the adrenal medulla and the neuromuscular junction.", "legend": "", "credit": ""}]</script>
+<section class="section" id="figures" x-data="figures(JSON.parse(document.getElementById('figures-data').textContent))">
+  <h2 class="section-title">The whole picture</h2>
+  <p class="muted small">The classification of this topic in the author's figures. Tap a figure to open it full screen, then pinch or press + to enlarge. "Test yourself" hides the names: say them from memory, then show them again.</p>
+  
+  <figure class="card figure">
+    <figcaption>
+      <h3 class="figure-title">Divisions of the nervous system</h3>
+      <p class="muted small">Central and peripheral nervous system; the efferent division splits into the somatic and the autonomic (sympathetic and parasympathetic) parts.</p>
+    </figcaption>
+    <button type="button" class="figure-open" @click="open(0)" aria-label="Enlarge the figure Divisions of the nervous system">
+      <img src="./figure-nervous-system.jpg" :src="src(0)" alt="Divisions of the nervous system" loading="lazy" @load="loaded(0)" @error="failed(0)">
+      <span class="figure-loading" x-show="busy[0]" x-text="busyText(0)" x-cloak></span>
+    </button>
+    
+    
+    
+  </figure>
+  
+  <figure class="card figure">
+    <figcaption>
+      <h3 class="figure-title">Sympathetic and parasympathetic innervation of the organs</h3>
+      <p class="muted small">Red: sympathetic nervous system; green: parasympathetic nervous system.</p>
+    </figcaption>
+    <button type="button" class="figure-open" @click="open(1)" aria-label="Enlarge the figure Sympathetic and parasympathetic innervation of the organs">
+      <img src="./figure-autonomic-organs.jpg" :src="src(1)" alt="Sympathetic and parasympathetic innervation of the organs" loading="lazy" @load="loaded(1)" @error="failed(1)">
+      <span class="figure-loading" x-show="busy[1]" x-text="busyText(1)" x-cloak></span>
+    </button>
+    
+    
+    
+  </figure>
+  
+  <figure class="card figure">
+    <figcaption>
+      <h3 class="figure-title">Neurotransmitters and receptors of the efferent pathways</h3>
+      <p class="muted small">Acetylcholine, norepinephrine, dopamine and epinephrine at the ganglia, the effector organs, the adrenal medulla and the neuromuscular junction.</p>
+    </figcaption>
+    <button type="button" class="figure-open" @click="open(2)" aria-label="Enlarge the figure Neurotransmitters and receptors of the efferent pathways">
+      <img src="./figure-neurotransmitters.jpg" :src="src(2)" alt="Neurotransmitters and receptors of the efferent pathways" loading="lazy" @load="loaded(2)" @error="failed(2)">
+      <span class="figure-loading" x-show="busy[2]" x-text="busyText(2)" x-cloak></span>
+    </button>
+    
+    <label class="figure-test"><input type="checkbox" :checked="!!blank[2]" @change="toggle(2, $event.target.checked)"> Test yourself: hide the names</label>
+    
+    
+    
+  </figure>
+  
+
+  <div class="lightbox" x-show="current !== null" x-cloak role="dialog" aria-modal="true" aria-label="Figure" @keydown.escape.window="close()">
+    <div class="lightbox-bar">
+      <span class="lightbox-title" x-text="title()"></span>
+      <button type="button" @click="zoomOut()" aria-label="Smaller">−</button>
+      <button type="button" @click="zoomIn()" aria-label="Larger">+</button>
+      <button type="button" @click="close()" aria-label="Close">✕</button>
+    </div>
+    <div class="lightbox-scroll" x-ref="scroll" @dblclick="toggleZoom($event)"><img :src="current === null ? '' : src(current)" :style="'width:' + width + 'px'" alt="" draggable="false" @load="current !== null && loaded(current)" @error="current !== null && failed(current)"></div>
+    <div class="lightbox-foot">
+      <label class="figure-test" x-show="current !== null && figures[current].blank"><input type="checkbox" :checked="current !== null && !!blank[current]" @change="toggle(current, $event.target.checked)"> Hide the names</label>
+      <span class="muted small" x-show="!(current !== null && busy[current])">Pinch, double-tap or press + to enlarge; drag to move around.</span>
+      <span class="small figure-busy" x-show="current !== null && busy[current]" x-text="current === null ? '' : busyText(current)"></span>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="section">
+  <h2 class="section-title anchor" id="facts">Key facts</h2>
+  <div class="card">
+    
+    <details class="fold"><summary>Which mediator is released in the autonomic ganglia of both the sympathetic and the parasympathetic nervous system?</summary><p><strong>Acetylcholine</strong> <span class="muted">Acetylcholine transmits the signal from neuron to neuron in all autonomic ganglia, acting on NN receptors.</span></p></details>
+    
+    <details class="fold"><summary>Which receptors transmit the signal in the autonomic ganglia?</summary><p><strong>NN receptors</strong> <span class="muted">Nicotinic NN receptors are located in the ganglia of both the sympathetic and the parasympathetic nervous system.</span></p></details>
+    
+    <details class="fold"><summary>Motor neurons innervating skeletal muscles release…</summary><p><strong>Acetylcholine, acting on NM receptors</strong> <span class="muted">Even somatic motor neurons secrete acetylcholine; the receptors of skeletal muscle are nicotinic NM.</span></p></details>
+    
+    <details class="fold"><summary>Postganglionic parasympathetic neurons act on their target organs through…</summary><p><strong>M receptors</strong> <span class="muted">Acetylcholine released by postganglionic parasympathetic neurons acts on muscarinic receptors of smooth muscle, cardiac muscle and glands.</span></p></details>
+    
+    <details class="fold"><summary>The sympathetic nerves innervating the sweat glands release…</summary><p><strong>Acetylcholine (acting on M receptors)</strong> <span class="muted">Sweat glands are an exception: sympathetic, but cholinergic.</span></p></details>
+    
+    <details class="fold"><summary>Norepinephrine, released by postganglionic sympathetic neurons, acts on…</summary><p><strong>α and β adrenergic receptors</strong> <span class="muted">α and β receptors are located on smooth muscles, cardiac muscle, glands and nerve terminals.</span></p></details>
+    
+    <details class="fold"><summary>Dopamine released in the smooth muscles of the renal vessels binds to…</summary><p><strong>D1 receptors</strong> <span class="muted">Dopamine is released from postganglionic sympathetic neurons in the renal vessels.</span></p></details>
+    
+    <details class="fold"><summary>The chromaffin cells of the adrenal medulla are innervated by nerve endings that release…</summary><p><strong>Acetylcholine</strong> <span class="muted">Acetylcholine acts on NN receptors of the chromaffin cells, which then release epinephrine and norepinephrine.</span></p></details>
+    
+    <details class="fold"><summary>Where are the bodies of the preganglionic sympathetic neurons located?</summary><p><strong>In the thoracic and lumbar regions of the spinal cord</strong> <span class="muted">Sympathetic: thoracolumbar; parasympathetic: craniosacral.</span></p></details>
+    
+    <details class="fold"><summary>Where are the bodies of the preganglionic parasympathetic neurons located?</summary><p><strong>In the midbrain, the medulla and the sacral region of the spinal cord</strong> <span class="muted">Parasympathetic: craniosacral; sympathetic: thoracolumbar.</span></p></details>
+    
+    <details class="fold"><summary>The ganglia of the sympathetic nervous system are located…</summary><p><strong>On both sides of the spine, outside the innervated organs</strong> <span class="muted">Hence the preganglionic sympathetic neuron is short and the postganglionic neuron is long.</span></p></details>
+    
+    <details class="fold"><summary>The preganglionic neuron is longer in…</summary><p><strong>The parasympathetic nervous system</strong> <span class="muted">Parasympathetic ganglia lie near or inside the organs, so the preganglionic fiber is long and the postganglionic fiber is short.</span></p></details>
+    
+    <details class="fold"><summary>Which set of effects belongs to the fight-or-flight response?</summary><p><strong>Pupil dilation, bronchodilation, increased heart rate and force, glucose release from the liver, thick saliva</strong> <span class="muted">The sympathetic system also causes epinephrine release, piloerection, sweating, ejaculation, and decreased motility of the GIT and bladder with increased sphincter tone.</span></p></details>
+    
+    <details class="fold"><summary>Which set of effects belongs to the rest-and-digest response?</summary><p><strong>Pupil constriction, bronchoconstriction, decreased heart rate, liquid saliva, increased tone of the GIT and bladder</strong> <span class="muted">The parasympathetic system also relaxes the sphincters (defecation, urination), increases gland secretion and causes erection.</span></p></details>
+    
+    <details class="fold"><summary>How many neurons form the efferent pathway of the somatic nervous system?</summary><p><strong>One motor neuron</strong> <span class="muted">The autonomic pathway has two consecutive neurons, the first covered with a myelin sheath.</span></p></details>
+    
+    <details class="fold"><summary>Afferent (sensory) neurons carry impulses…</summary><p><strong>From the periphery to the CNS</strong> <span class="muted">Efferent (motor) fibers carry the impulse back from the CNS to organs and tissues.</span></p></details>
+    
+    <details class="fold"><summary>Under sympathetic stimulation, the tone of the sphincters of the GIT and bladder…</summary><p><strong>Increases, while motility and tone of the smooth muscle walls decrease</strong> <span class="muted">The parasympathetic system does the opposite: increased wall tone and relaxed sphincters.</span></p></details>
+    
+  </div>
+</section>
+
+
+<section class="section anchor" id="practice">
+  <h2 class="section-title">Practice this topic</h2>
+  <p class="muted small">Choose a part of the chapter, or the whole chapter. Every session asks different questions; a wrong answer comes back later in the same session.</p>
+  <div class="card practice-box">
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">Whole chapter <span class="muted small">· 17 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=autonomic-basics&amp;sub=all&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=autonomic-basics&amp;sub=all&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+    <div class="practice-unit">
+      <p class="practice-unit-name">Key facts and mnemonics <span class="muted small">· 17 items</span></p>
+      <div class="actions">
+        
+        <a class="btn btn-primary btn-small" href="./practice.html?topic=autonomic-basics&amp;sub=facts&amp;size=10">10 questions</a>
+        
+        <a class="btn  btn-small" href="./practice.html?topic=autonomic-basics&amp;sub=facts&amp;size=20">20 questions</a>
+        
+      </div>
+    </div>
+    
+  </div>
+</section>
+
+<p class="muted small source">Source: R.R. Kazakova, Pharmacology in pictures (Kazan University Press, 2022), chapter 1.</p>
+
+  </main>
+  
+  <footer class="footer">
+    <p>PharmaTrainer is a free study aid for students of medicine and pharmacy. It is not medical advice and may contain errors: always check official textbooks and your teachers. <a href="./terms.html">Terms of use</a> · <a href="#" class="report-link">Report a mistake</a></p>
+  </footer>
+  
+  <div class="toast" x-data x-cloak x-show="$store.toast.text" x-transition.opacity x-text="$store.toast.text" role="status" aria-live="polite"></div>
+</body>
+</html>
