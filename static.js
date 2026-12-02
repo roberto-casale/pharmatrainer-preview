@@ -139,7 +139,21 @@ function advice(accuracy) {
   return "Repeat this unit in a week, and again in 2–3 weeks.";
 }
 
+const ACCEPTED = "pt.accepted";   // the only thing ever written on the device: a mark in sessionStorage, gone when the tab closes
+function hasAccepted() { try { return sessionStorage.getItem(ACCEPTED) === "1"; } catch (e) { return false; } }
+
 document.addEventListener("alpine:init", () => {
+  // The first screen: the terms must be accepted before anything else, once per visit.
+  Alpine.data("gate", () => ({
+    accepted: hasAccepted(),
+    init() { if (!this.accepted) document.body.classList.add("no-scroll"); },
+    accept() {
+      try { sessionStorage.setItem(ACCEPTED, "1"); } catch (e) { /* private mode: the gate shows again on the next page */ }
+      this.accepted = true;
+      document.body.classList.remove("no-scroll");
+    },
+  }));
+
   Alpine.store("toast", {
     text: "", _timer: null,
     show(text) { this.text = text; clearTimeout(this._timer); this._timer = setTimeout(() => { this.text = ""; }, 4000); },

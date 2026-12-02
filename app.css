@@ -481,3 +481,10 @@ select.field { -webkit-appearance: none; appearance: none; background-image: lin
 .practice-unit .actions { margin: 0; }
 .advice { margin: 14px 0 4px; font-size: 1.1rem; }
 .terms h2 { font-size: 1.1rem; margin: 18px 0 6px; }
+
+/* the terms gate of the static app: a full-screen card that must be accepted once per visit */
+.gate-overlay { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; padding: 20px; background: rgba(15, 20, 31, .55); }
+.gate-card { width: 100%; max-width: 520px; padding: 28px 24px; }
+.gate-card h2 { margin: 6px 0 12px; font-size: 1.4rem; }
+.gate-card p { margin: 0 0 12px; }
+.gate-card .btn { margin-top: 8px; }

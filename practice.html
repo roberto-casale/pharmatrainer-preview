@@ -22,6 +22,18 @@
 </head>
 <body class="practice-body" data-topic="">
   
+  
+  <div class="gate-overlay" x-data="gate" x-show="!accepted" x-cloak role="dialog" aria-modal="true" aria-labelledby="gate-title">
+    <div class="card gate-card">
+      <p class="eyebrow">Before you start</p>
+      <h2 id="gate-title">PharmaTrainer is a study aid for students</h2>
+      <p>It is not medical advice and must never guide a clinical decision. The content may contain errors: always check official textbooks and your teachers.</p>
+      <p><strong>This app itself uses no cookies and no tracking and collects no data.</strong> It has no accounts and sends nothing anywhere. It is delivered by a hosting provider under that provider's own rules (see the Terms of use).</p>
+      <p class="small"><a href="./terms.html">Read the Terms of use</a></p>
+      <button type="button" class="btn btn-primary btn-block" @click="accept()">I accept and continue</button>
+    </div>
+  </div>
+  
   <main class="container practice-main">
     
 <div x-data="practice" class="practice" @keydown.window="key($event)">
