@@ -599,55 +599,150 @@
 
 
 
-<section class="section">
-  <h2 class="section-title anchor" id="facts">Key facts</h2>
-  <div class="card">
+<section class="section" x-data="{ hide: false, shown: {} }">
+  <div class="section-head">
+    <h2 class="section-title anchor" id="facts">Key facts</h2>
+    <label class="figure-test"><input type="checkbox" x-model="hide" @change="shown = {}"> Test yourself: hide the answers</label>
+  </div>
+  <div class="facts">
     
-    <details class="fold"><summary>What are the rates of the pacemakers of the conduction system?</summary><p><strong>Sinoatrial node 70–80, atrioventricular node 40–60, His bundle and Purkinje fibers 20–30 impulses per minute</strong> <span class="muted">The fastest pacemaker, the SA node, drives the heart; the lower centers take over only when it fails.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[0] }" @click="if (hide) shown[0] = !shown[0]">
+      <p class="fact-q">What are the rates of the pacemakers of the conduction system?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[0] ? 'Tap to reveal the answer' : &#34;Sinoatrial node 70\u201380, atrioventricular node 40\u201360, His bundle and Purkinje fibers 20\u201330 impulses per minute&#34;">Sinoatrial node 70–80, atrioventricular node 40–60, His bundle and Purkinje fibers 20–30 impulses per minute</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[0])">The fastest pacemaker, the SA node, drives the heart; the lower centers take over only when it fails.</p>
+    </article>
     
-    <details class="fold"><summary>Which ion current gives phase 0 (fast depolarization) of the action potential in Purkinje fibers?</summary><p><strong>Fast Na⁺ current into the cell</strong> <span class="muted">Phase 0 is the fast Na⁺ depolarization (conductivity); phase 2 (plateau) depends on Ca²⁺ entry and phase 3 (repolarization) on K⁺ exit.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[1] }" @click="if (hide) shown[1] = !shown[1]">
+      <p class="fact-q">Which ion current gives phase 0 (fast depolarization) of the action potential in Purkinje fibers?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[1] ? 'Tap to reveal the answer' : &#34;Fast Na\u207a current into the cell&#34;">Fast Na⁺ current into the cell</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[1])">Phase 0 is the fast Na⁺ depolarization (conductivity); phase 2 (plateau) depends on Ca²⁺ entry and phase 3 (repolarization) on K⁺ exit.</p>
+    </article>
     
-    <details class="fold"><summary>Which ion current gives phase 0 of the action potential in the sinoatrial node?</summary><p><strong>Slow Ca²⁺ current into the cell</strong> <span class="muted">The nodes have no fast Na⁺ channels: that is why calcium channel blockers (class IV) act on the SA and AV nodes.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[2] }" @click="if (hide) shown[2] = !shown[2]">
+      <p class="fact-q">Which ion current gives phase 0 of the action potential in the sinoatrial node?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[2] ? 'Tap to reveal the answer' : &#34;Slow Ca\u00b2\u207a current into the cell&#34;">Slow Ca²⁺ current into the cell</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[2])">The nodes have no fast Na⁺ channels: that is why calcium channel blockers (class IV) act on the SA and AV nodes.</p>
+    </article>
     
-    <details class="fold"><summary>What is phase 4 of the action potential of a pacemaker cell?</summary><p><strong>Spontaneous slow diastolic depolarization: automatism</strong> <span class="muted">During phase 4 the membrane potential drifts to the threshold and a new impulse starts; drugs that slow phase 4 reduce automatism.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[3] }" @click="if (hide) shown[3] = !shown[3]">
+      <p class="fact-q">What is phase 4 of the action potential of a pacemaker cell?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[3] ? 'Tap to reveal the answer' : &#34;Spontaneous slow diastolic depolarization: automatism&#34;">Spontaneous slow diastolic depolarization: automatism</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[3])">During phase 4 the membrane potential drifts to the threshold and a new impulse starts; drugs that slow phase 4 reduce automatism.</p>
+    </article>
     
-    <details class="fold"><summary>What is the effective refractory period?</summary><p><strong>The time after depolarization during which the cell cannot be excited</strong> <span class="muted">Classes IA and III lengthen the action potential and the refractory period, which interrupts reentry.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[4] }" @click="if (hide) shown[4] = !shown[4]">
+      <p class="fact-q">What is the effective refractory period?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[4] ? 'Tap to reveal the answer' : &#34;The time after depolarization during which the cell cannot be excited&#34;">The time after depolarization during which the cell cannot be excited</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[4])">Classes IA and III lengthen the action potential and the refractory period, which interrupts reentry.</p>
+    </article>
     
-    <details class="fold"><summary>Which factors must be eliminated before starting treatment with antiarrhythmic drugs?</summary><p><strong>Hypoxia, hypokalemia, hypomagnesemia, arrhythmogenic drugs, hyperthyroidism and other concomitant diseases</strong> <span class="muted">Arrhythmogenic factors: hypoxia; low K⁺ and Mg²⁺; cardiac glycosides, antiarrhythmics, erythromycin in high doses, tricyclic antidepressants, antipsychotics, terfenadine and astemizole (torsades de pointes); myocarditis, neurogenic rhythm disorders, hyperthyroidism.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[5] }" @click="if (hide) shown[5] = !shown[5]">
+      <p class="fact-q">Which factors must be eliminated before starting treatment with antiarrhythmic drugs?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[5] ? 'Tap to reveal the answer' : &#34;Hypoxia, hypokalemia, hypomagnesemia, arrhythmogenic drugs, hyperthyroidism and other concomitant diseases&#34;">Hypoxia, hypokalemia, hypomagnesemia, arrhythmogenic drugs, hyperthyroidism and other concomitant diseases</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[5])">Arrhythmogenic factors: hypoxia; low K⁺ and Mg²⁺; cardiac glycosides, antiarrhythmics, erythromycin in high doses, tricyclic antidepressants, antipsychotics, terfenadine and astemizole (torsades de pointes); myocarditis, neurogenic rhythm disorders, hyperthyroidism.</p>
+    </article>
     
-    <details class="fold"><summary>Which drugs can cause the &#39;torsades de pointes&#39; syndrome?</summary><p><strong>Erythromycin in high doses, tricyclic antidepressants, antipsychotics, the &#39;non-sedating&#39; antihistamines terfenadine and astemizole</strong> <span class="muted">These drugs lengthen the QT interval; class IA and III antiarrhythmics can do the same.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[6] }" @click="if (hide) shown[6] = !shown[6]">
+      <p class="fact-q">Which drugs can cause the &#39;torsades de pointes&#39; syndrome?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[6] ? 'Tap to reveal the answer' : &#34;Erythromycin in high doses, tricyclic antidepressants, antipsychotics, the \u0027non-sedating\u0027 antihistamines terfenadine and astemizole&#34;">Erythromycin in high doses, tricyclic antidepressants, antipsychotics, the &#39;non-sedating&#39; antihistamines terfenadine and astemizole</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[6])">These drugs lengthen the QT interval; class IA and III antiarrhythmics can do the same.</p>
+    </article>
     
-    <details class="fold"><summary>How was the antiarrhythmic action of quinine discovered?</summary><p><strong>In 1918–1921 K. Wenckebach noticed that sinus rhythm returned in two patients with atrial fibrillation who took quinine against malaria</strong> <span class="muted">Quinidine, an isomer of quinine from cinchona bark, became the first class IA antiarrhythmic.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[7] }" @click="if (hide) shown[7] = !shown[7]">
+      <p class="fact-q">How was the antiarrhythmic action of quinine discovered?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[7] ? 'Tap to reveal the answer' : &#34;In 1918\u20131921 K. Wenckebach noticed that sinus rhythm returned in two patients with atrial fibrillation who took quinine against malaria&#34;">In 1918–1921 K. Wenckebach noticed that sinus rhythm returned in two patients with atrial fibrillation who took quinine against malaria</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[7])">Quinidine, an isomer of quinine from cinchona bark, became the first class IA antiarrhythmic.</p>
+    </article>
     
-    <details class="fold"><summary>Who recorded one of the first electrocardiograms in Russia, at Kazan University?</summary><p><strong>Alexander Filippovich Samoylov (1876–1930)</strong> <span class="muted">The recording from the beginning of the 20th century is kept in the Museum of the History of Kazan University.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[8] }" @click="if (hide) shown[8] = !shown[8]">
+      <p class="fact-q">Who recorded one of the first electrocardiograms in Russia, at Kazan University?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[8] ? 'Tap to reveal the answer' : &#34;Alexander Filippovich Samoylov (1876\u20131930)&#34;">Alexander Filippovich Samoylov (1876–1930)</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[8])">The recording from the beginning of the 20th century is kept in the Museum of the History of Kazan University.</p>
+    </article>
     
-    <details class="fold"><summary>How do class IA drugs (quinidine, procainamide) change the action potential?</summary><p><strong>They lengthen it: besides Na⁺ channels they block K⁺ channels, so repolarization and the refractory period are longer</strong> <span class="muted">Class IB shortens the action potential, class IC leaves it almost unchanged, class IA lengthens it.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[9] }" @click="if (hide) shown[9] = !shown[9]">
+      <p class="fact-q">How do class IA drugs (quinidine, procainamide) change the action potential?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[9] ? 'Tap to reveal the answer' : &#34;They lengthen it: besides Na\u207a channels they block K\u207a channels, so repolarization and the refractory period are longer&#34;">They lengthen it: besides Na⁺ channels they block K⁺ channels, so repolarization and the refractory period are longer</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[9])">Class IB shortens the action potential, class IC leaves it almost unchanged, class IA lengthens it.</p>
+    </article>
     
-    <details class="fold"><summary>How do class IB drugs (lidocaine, phenytoin, mexiletine) change the action potential?</summary><p><strong>They shorten it and lower automatism and conductivity in the Purkinje fibers</strong> <span class="muted">Class IB drugs bind and leave the Na⁺ channel rapidly and act mainly on ventricular tissue: ventricular arrhythmias.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[10] }" @click="if (hide) shown[10] = !shown[10]">
+      <p class="fact-q">How do class IB drugs (lidocaine, phenytoin, mexiletine) change the action potential?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[10] ? 'Tap to reveal the answer' : &#34;They shorten it and lower automatism and conductivity in the Purkinje fibers&#34;">They shorten it and lower automatism and conductivity in the Purkinje fibers</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[10])">Class IB drugs bind and leave the Na⁺ channel rapidly and act mainly on ventricular tissue: ventricular arrhythmias.</p>
+    </article>
     
-    <details class="fold"><summary>Which class I subclass dissociates from the Na⁺ channel most slowly?</summary><p><strong>Class IC (propafenone, flecainide)</strong> <span class="muted">Association/dissociation rate: IB rapid, IA intermediate, IC slow, which gives IC the strongest block of conduction.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[11] }" @click="if (hide) shown[11] = !shown[11]">
+      <p class="fact-q">Which class I subclass dissociates from the Na⁺ channel most slowly?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[11] ? 'Tap to reveal the answer' : &#34;Class IC (propafenone, flecainide)&#34;">Class IC (propafenone, flecainide)</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[11])">Association/dissociation rate: IB rapid, IA intermediate, IC slow, which gives IC the strongest block of conduction.</p>
+    </article>
     
-    <details class="fold"><summary>Which class of antiarrhythmics is used for both atrial and ventricular arrhythmias by lowering the automatism and conductivity of the SA and AV nodes and contractility?</summary><p><strong>Class II: β-adrenoblockers</strong> <span class="muted">Class IV (verapamil, diltiazem) acts on the nodes too but is used for atrial arrhythmias; class IB only for ventricular ones.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[12] }" @click="if (hide) shown[12] = !shown[12]">
+      <p class="fact-q">Which class of antiarrhythmics is used for both atrial and ventricular arrhythmias by lowering the automatism and conductivity of the SA and AV nodes and contractility?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[12] ? 'Tap to reveal the answer' : &#34;Class II: \u03b2-adrenoblockers&#34;">Class II: β-adrenoblockers</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[12])">Class IV (verapamil, diltiazem) acts on the nodes too but is used for atrial arrhythmias; class IB only for ventricular ones.</p>
+    </article>
     
-    <details class="fold"><summary>What is the mechanism of action of class III drugs (amiodarone, sotalol)?</summary><p><strong>Block of K⁺ channels: repolarization, the action potential and the effective refractory period lengthen</strong> <span class="muted">A longer refractory period stops the circulating impulse of reentry.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[13] }" @click="if (hide) shown[13] = !shown[13]">
+      <p class="fact-q">What is the mechanism of action of class III drugs (amiodarone, sotalol)?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[13] ? 'Tap to reveal the answer' : &#34;Block of K\u207a channels: repolarization, the action potential and the effective refractory period lengthen&#34;">Block of K⁺ channels: repolarization, the action potential and the effective refractory period lengthen</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[13])">A longer refractory period stops the circulating impulse of reentry.</p>
+    </article>
     
-    <details class="fold"><summary>Which side effects are typical of amiodarone?</summary><p><strong>Hypo- or hyperthyroidism, skin deposits, corneal microdeposits; bradycardia, AV block, negative inotropic effect, hypotension</strong> <span class="muted">Amiodarone contains iodine (thyroid effects) and accumulates in tissues: its half-life is 10–50 days.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[14] }" @click="if (hide) shown[14] = !shown[14]">
+      <p class="fact-q">Which side effects are typical of amiodarone?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[14] ? 'Tap to reveal the answer' : &#34;Hypo- or hyperthyroidism, skin deposits, corneal microdeposits; bradycardia, AV block, negative inotropic effect, hypotension&#34;">Hypo- or hyperthyroidism, skin deposits, corneal microdeposits; bradycardia, AV block, negative inotropic effect, hypotension</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[14])">Amiodarone contains iodine (thyroid effects) and accumulates in tissues: its half-life is 10–50 days.</p>
+    </article>
     
-    <details class="fold"><summary>What is the half-life of amiodarone?</summary><p><strong>10–50 days</strong> <span class="muted">The drug accumulates in tissues; side effects can persist for weeks after withdrawal.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[15] }" @click="if (hide) shown[15] = !shown[15]">
+      <p class="fact-q">What is the half-life of amiodarone?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[15] ? 'Tap to reveal the answer' : &#34;10\u201350 days&#34;">10–50 days</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[15])">The drug accumulates in tissues; side effects can persist for weeks after withdrawal.</p>
+    </article>
     
-    <details class="fold"><summary>Where do class IV drugs (verapamil, diltiazem) act, and why?</summary><p><strong>On the SA and AV nodes, where phase 0 depends on Ca²⁺ channels</strong> <span class="muted">Block of the slow Ca²⁺ channels lowers automatism and conductivity of the nodes: atrial arrhythmias (paroxysmal supraventricular tachycardia).</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[16] }" @click="if (hide) shown[16] = !shown[16]">
+      <p class="fact-q">Where do class IV drugs (verapamil, diltiazem) act, and why?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[16] ? 'Tap to reveal the answer' : &#34;On the SA and AV nodes, where phase 0 depends on Ca\u00b2\u207a channels&#34;">On the SA and AV nodes, where phase 0 depends on Ca²⁺ channels</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[16])">Block of the slow Ca²⁺ channels lowers automatism and conductivity of the nodes: atrial arrhythmias (paroxysmal supraventricular tachycardia).</p>
+    </article>
     
-    <details class="fold"><summary>Which drugs treat atrial tachyarrhythmias by causing an AV block?</summary><p><strong>Adenosine and cardiac glycosides (digoxin)</strong> <span class="muted">The AV block protects the ventricles from the fast atrial impulses.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[17] }" @click="if (hide) shown[17] = !shown[17]">
+      <p class="fact-q">Which drugs treat atrial tachyarrhythmias by causing an AV block?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[17] ? 'Tap to reveal the answer' : &#34;Adenosine and cardiac glycosides (digoxin)&#34;">Adenosine and cardiac glycosides (digoxin)</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[17])">The AV block protects the ventricles from the fast atrial impulses.</p>
+    </article>
     
-    <details class="fold"><summary>Which drugs are used for torsades de pointes?</summary><p><strong>Magnesium and potassium preparations</strong> <span class="muted">Classes IA and III, which lengthen the QT interval, can cause torsades; magnesium and potassium correct it.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[18] }" @click="if (hide) shown[18] = !shown[18]">
+      <p class="fact-q">Which drugs are used for torsades de pointes?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[18] ? 'Tap to reveal the answer' : &#34;Magnesium and potassium preparations&#34;">Magnesium and potassium preparations</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[18])">Classes IA and III, which lengthen the QT interval, can cause torsades; magnesium and potassium correct it.</p>
+    </article>
     
-    <details class="fold"><summary>How does a reentry arrhythmia arise?</summary><p><strong>A premature impulse is blocked in the fast path with a long refractory period, travels along the slow path and re-enters the fast path from behind, circulating as an abnormal pacemaker</strong> <span class="muted">Drugs that slow conduction (IA, IC, II, III, IV) or lengthen the refractory period (IA, III) interrupt the circuit.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[19] }" @click="if (hide) shown[19] = !shown[19]">
+      <p class="fact-q">How does a reentry arrhythmia arise?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[19] ? 'Tap to reveal the answer' : &#34;A premature impulse is blocked in the fast path with a long refractory period, travels along the slow path and re-enters the fast path from behind, circulating as an abnormal pacemaker&#34;">A premature impulse is blocked in the fast path with a long refractory period, travels along the slow path and re-enters the fast path from behind, circulating as an abnormal pacemaker</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[19])">Drugs that slow conduction (IA, IC, II, III, IV) or lengthen the refractory period (IA, III) interrupt the circuit.</p>
+    </article>
     
-    <details class="fold"><summary>Which drug groups are used for bradyarrhythmias and heart blocks?</summary><p><strong>M-cholinoblockers (atropine) and β-adrenomimetics (dopamine)</strong> <span class="muted">Atropine removes the vagal brake on the SA and AV nodes; β-adrenomimetics stimulate automatism and conductivity.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[20] }" @click="if (hide) shown[20] = !shown[20]">
+      <p class="fact-q">Which drug groups are used for bradyarrhythmias and heart blocks?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[20] ? 'Tap to reveal the answer' : &#34;M-cholinoblockers (atropine) and \u03b2-adrenomimetics (dopamine)&#34;">M-cholinoblockers (atropine) and β-adrenomimetics (dopamine)</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[20])">Atropine removes the vagal brake on the SA and AV nodes; β-adrenomimetics stimulate automatism and conductivity.</p>
+    </article>
     
-    <details class="fold"><summary>By which features are arrhythmias classified?</summary><p><strong>Location (sinus, atrial, ventricular), rate (bradycardia, tachycardia, fibrillation) and mechanism (heart block, extrasystole, reentry)</strong> <span class="muted">Fibrillation is uncoordinated, repetitive excitation; reentry is a conduction disturbance.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[21] }" @click="if (hide) shown[21] = !shown[21]">
+      <p class="fact-q">By which features are arrhythmias classified?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[21] ? 'Tap to reveal the answer' : &#34;Location (sinus, atrial, ventricular), rate (bradycardia, tachycardia, fibrillation) and mechanism (heart block, extrasystole, reentry)&#34;">Location (sinus, atrial, ventricular), rate (bradycardia, tachycardia, fibrillation) and mechanism (heart block, extrasystole, reentry)</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[21])">Fibrillation is uncoordinated, repetitive excitation; reentry is a conduction disturbance.</p>
+    </article>
     
-    <details class="fold"><summary>Following the ions of the action potential, which channels do Vaughan-Williams classes I, III and IV block?</summary><p><strong>Class I: Na⁺ channels; class III: K⁺ channels; class IV: Ca²⁺ channels</strong> <span class="muted">Na⁺ comes first in the action potential (phase 0 of the Purkinje fibers), then K⁺ (repolarization) and Ca²⁺ (plateau; phase 0 of the nodes): I = Na⁺, III = K⁺, IV = Ca²⁺. Class II, the β-adrenoblockers, does not block a channel: it acts on the β1 receptors of the nodes.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[22] }" @click="if (hide) shown[22] = !shown[22]">
+      <p class="fact-q">Following the ions of the action potential, which channels do Vaughan-Williams classes I, III and IV block?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[22] ? 'Tap to reveal the answer' : &#34;Class I: Na\u207a channels; class III: K\u207a channels; class IV: Ca\u00b2\u207a channels&#34;">Class I: Na⁺ channels; class III: K⁺ channels; class IV: Ca²⁺ channels</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[22])">Na⁺ comes first in the action potential (phase 0 of the Purkinje fibers), then K⁺ (repolarization) and Ca²⁺ (plateau; phase 0 of the nodes): I = Na⁺, III = K⁺, IV = Ca²⁺. Class II, the β-adrenoblockers, does not block a channel: it acts on the β1 receptors of the nodes.</p>
+    </article>
     
   </div>
 </section>

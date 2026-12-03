@@ -488,3 +488,15 @@ select.field { -webkit-appearance: none; appearance: none; background-image: lin
 .gate-card h2 { margin: 6px 0 12px; font-size: 1.4rem; }
 .gate-card p { margin: 0 0 12px; }
 .gate-card .btn { margin-top: 8px; }
+
+/* key facts as cards: the answer stands out; "hide the answers" turns them into flashcards (3/12/2026) */
+.section-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; margin-bottom: 12px; }
+.section-head .section-title { margin: 0; }
+.facts { display: grid; gap: 12px; }
+.fact { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 16px 18px; }
+.fact-q { margin: 0 0 10px; font-weight: 700; }
+.fact-a { margin: 0 0 8px; }
+.answer-chip { display: inline-block; padding: 6px 14px; border-radius: 10px; background: var(--accent-soft); color: var(--accent); font-weight: 800; font-size: 1.05rem; }
+.fact.hidden { cursor: pointer; }
+.fact.hidden .answer-chip { background: var(--bg); color: var(--muted); font-weight: 600; }
+.fact-why { margin: 0; }

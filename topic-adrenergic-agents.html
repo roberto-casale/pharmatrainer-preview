@@ -803,45 +803,120 @@
 
 
 
-<section class="section">
-  <h2 class="section-title anchor" id="facts">Key facts</h2>
-  <div class="card">
+<section class="section" x-data="{ hide: false, shown: {} }">
+  <div class="section-head">
+    <h2 class="section-title anchor" id="facts">Key facts</h2>
+    <label class="figure-test"><input type="checkbox" x-model="hide" @change="shown = {}"> Test yourself: hide the answers</label>
+  </div>
+  <div class="facts">
     
-    <details class="fold"><summary>Reflex bradycardia caused by norepinephrine can be prevented by…</summary><p><strong>Atropine</strong> <span class="muted">The rise in blood pressure stimulates the baroreceptors of the aortic arch; atropine blocks the parasympathetic reflex on the heart.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[0] }" @click="if (hide) shown[0] = !shown[0]">
+      <p class="fact-q">Reflex bradycardia caused by norepinephrine can be prevented by…</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[0] ? 'Tap to reveal the answer' : &#34;Atropine&#34;">Atropine</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[0])">The rise in blood pressure stimulates the baroreceptors of the aortic arch; atropine blocks the parasympathetic reflex on the heart.</p>
+    </article>
     
-    <details class="fold"><summary>Why does epinephrine decrease diastolic blood pressure?</summary><p><strong>β2 receptors of skeletal muscle vessels cause vasodilation</strong> <span class="muted">Systolic pressure rises (β1 cardiostimulation, α vasoconstriction) while diastolic pressure falls (β2 vasodilation in skeletal muscle).</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[1] }" @click="if (hide) shown[1] = !shown[1]">
+      <p class="fact-q">Why does epinephrine decrease diastolic blood pressure?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[1] ? 'Tap to reveal the answer' : &#34;\u03b22 receptors of skeletal muscle vessels cause vasodilation&#34;">β2 receptors of skeletal muscle vessels cause vasodilation</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[1])">Systolic pressure rises (β1 cardiostimulation, α vasoconstriction) while diastolic pressure falls (β2 vasodilation in skeletal muscle).</p>
+    </article>
     
-    <details class="fold"><summary>Why is norepinephrine used only intravenously?</summary><p><strong>Its vasoconstriction causes necrosis at other injection sites</strong> <span class="muted">Epinephrine, thanks to its β2 action, does not have this side effect and can be given subcutaneously, intramuscularly and topically.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[2] }" @click="if (hide) shown[2] = !shown[2]">
+      <p class="fact-q">Why is norepinephrine used only intravenously?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[2] ? 'Tap to reveal the answer' : &#34;Its vasoconstriction causes necrosis at other injection sites&#34;">Its vasoconstriction causes necrosis at other injection sites</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[2])">Epinephrine, thanks to its β2 action, does not have this side effect and can be given subcutaneously, intramuscularly and topically.</p>
+    </article>
     
-    <details class="fold"><summary>Epinephrine treats anaphylactic shock thanks to…</summary><p><strong>Cardiostimulation (β1) and bronchodilation (β2)</strong> <span class="muted">Epinephrine combines a cardiostimulatory β1 action with a bronchodilatory β2 action.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[3] }" @click="if (hide) shown[3] = !shown[3]">
+      <p class="fact-q">Epinephrine treats anaphylactic shock thanks to…</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[3] ? 'Tap to reveal the answer' : &#34;Cardiostimulation (\u03b21) and bronchodilation (\u03b22)&#34;">Cardiostimulation (β1) and bronchodilation (β2)</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[3])">Epinephrine combines a cardiostimulatory β1 action with a bronchodilatory β2 action.</p>
+    </article>
     
-    <details class="fold"><summary>Pheochromocytoma is…</summary><p><strong>A tumor of the adrenal medulla that releases large amounts of epinephrine and norepinephrine</strong> <span class="muted">It leads to an increase in blood pressure and tachycardia; phentolamine and phenoxybenzamine are used during its operations.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[4] }" @click="if (hide) shown[4] = !shown[4]">
+      <p class="fact-q">Pheochromocytoma is…</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[4] ? 'Tap to reveal the answer' : &#34;A tumor of the adrenal medulla that releases large amounts of epinephrine and norepinephrine&#34;">A tumor of the adrenal medulla that releases large amounts of epinephrine and norepinephrine</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[4])">It leads to an increase in blood pressure and tachycardia; phentolamine and phenoxybenzamine are used during its operations.</p>
+    </article>
     
-    <details class="fold"><summary>Why are non-selective β-blockers contraindicated in bronchial asthma and COPD?</summary><p><strong>Blockade of β2 receptors increases bronchial tone</strong> <span class="muted">β2 receptors of the bronchi mediate bronchodilation; their blockade causes bronchospasm.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[5] }" @click="if (hide) shown[5] = !shown[5]">
+      <p class="fact-q">Why are non-selective β-blockers contraindicated in bronchial asthma and COPD?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[5] ? 'Tap to reveal the answer' : &#34;Blockade of \u03b22 receptors increases bronchial tone&#34;">Blockade of β2 receptors increases bronchial tone</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[5])">β2 receptors of the bronchi mediate bronchodilation; their blockade causes bronchospasm.</p>
+    </article>
     
-    <details class="fold"><summary>Hypoglycemia as a side effect of β-blockers is due to…</summary><p><strong>Blockade of β2 receptors in the liver, which decreases glycogenolysis</strong> <span class="muted">β2 receptors of the liver and pancreatic β-cells stimulate glycogenolysis and insulin release.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[6] }" @click="if (hide) shown[6] = !shown[6]">
+      <p class="fact-q">Hypoglycemia as a side effect of β-blockers is due to…</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[6] ? 'Tap to reveal the answer' : &#34;Blockade of \u03b22 receptors in the liver, which decreases glycogenolysis&#34;">Blockade of β2 receptors in the liver, which decreases glycogenolysis</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[6])">β2 receptors of the liver and pancreatic β-cells stimulate glycogenolysis and insulin release.</p>
+    </article>
     
-    <details class="fold"><summary>The hypotensive effect of β1-blockers also involves the kidney through…</summary><p><strong>A decrease in renin secretion by the juxtaglomerular cells</strong> <span class="muted">Less renin means less activity of the renin-angiotensin-aldosterone system.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[7] }" @click="if (hide) shown[7] = !shown[7]">
+      <p class="fact-q">The hypotensive effect of β1-blockers also involves the kidney through…</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[7] ? 'Tap to reveal the answer' : &#34;A decrease in renin secretion by the juxtaglomerular cells&#34;">A decrease in renin secretion by the juxtaglomerular cells</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[7])">Less renin means less activity of the renin-angiotensin-aldosterone system.</p>
+    </article>
     
-    <details class="fold"><summary>Orthostatic hypotension at the first dose is typical of…</summary><p><strong>α1-blockers such as prazosin</strong> <span class="muted">Vasodilation at the first dose of prazosin, terazosin or doxazosin causes orthostatic hypotension; the fall in blood pressure also causes reflex tachycardia.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[8] }" @click="if (hide) shown[8] = !shown[8]">
+      <p class="fact-q">Orthostatic hypotension at the first dose is typical of…</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[8] ? 'Tap to reveal the answer' : &#34;\u03b11-blockers such as prazosin&#34;">α1-blockers such as prazosin</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[8])">Vasodilation at the first dose of prazosin, terazosin or doxazosin causes orthostatic hypotension; the fall in blood pressure also causes reflex tachycardia.</p>
+    </article>
     
-    <details class="fold"><summary>Which set of symptoms is typical of poisoning by α-blockers?</summary><p><strong>Hypotension, dizziness, nasal congestion, reflex tachycardia, increased diuresis</strong> <span class="muted">Blockade of α receptors of vessels causes vasodilation (hypotension, orthostatic hypotension, drowsiness, nasal congestion); the fall in BP causes reflex tachycardia; blockade of the bladder sphincter increases diuresis.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[9] }" @click="if (hide) shown[9] = !shown[9]">
+      <p class="fact-q">Which set of symptoms is typical of poisoning by α-blockers?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[9] ? 'Tap to reveal the answer' : &#34;Hypotension, dizziness, nasal congestion, reflex tachycardia, increased diuresis&#34;">Hypotension, dizziness, nasal congestion, reflex tachycardia, increased diuresis</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[9])">Blockade of α receptors of vessels causes vasodilation (hypotension, orthostatic hypotension, drowsiness, nasal congestion); the fall in BP causes reflex tachycardia; blockade of the bladder sphincter increases diuresis.</p>
+    </article>
     
-    <details class="fold"><summary>Which set of symptoms is typical of poisoning by β-blockers?</summary><p><strong>Bronchospasm, atrioventricular block, heart failure, hypoglycemia, vivid dreams</strong> <span class="muted">β2 blockade: bronchospasm and hypoglycemia; β1 blockade: AV block and heart failure; central effects: weakness, confusion, vivid dreams, hallucinations, tremor.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[10] }" @click="if (hide) shown[10] = !shown[10]">
+      <p class="fact-q">Which set of symptoms is typical of poisoning by β-blockers?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[10] ? 'Tap to reveal the answer' : &#34;Bronchospasm, atrioventricular block, heart failure, hypoglycemia, vivid dreams&#34;">Bronchospasm, atrioventricular block, heart failure, hypoglycemia, vivid dreams</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[10])">β2 blockade: bronchospasm and hypoglycemia; β1 blockade: AV block and heart failure; central effects: weakness, confusion, vivid dreams, hallucinations, tremor.</p>
+    </article>
     
-    <details class="fold"><summary>Which set of symptoms is typical of poisoning by adrenergic agonists?</summary><p><strong>Mydriasis, increased blood pressure, tachycardia, anxiety, tremor, anuria</strong> <span class="muted">α1: mydriasis and vasoconstriction; β1: tachycardia; central effects: anxiety, insomnia, tremor; α1 (sphincter) and β2 (detrusor): anuria.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[11] }" @click="if (hide) shown[11] = !shown[11]">
+      <p class="fact-q">Which set of symptoms is typical of poisoning by adrenergic agonists?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[11] ? 'Tap to reveal the answer' : &#34;Mydriasis, increased blood pressure, tachycardia, anxiety, tremor, anuria&#34;">Mydriasis, increased blood pressure, tachycardia, anxiety, tremor, anuria</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[11])">α1: mydriasis and vasoconstriction; β1: tachycardia; central effects: anxiety, insomnia, tremor; α1 (sphincter) and β2 (detrusor): anuria.</p>
+    </article>
     
-    <details class="fold"><summary>Anuria in poisoning by adrenomimetics is caused by…</summary><p><strong>Stimulation of α1 receptors of the bladder sphincter and β2 receptors of the detrusor</strong> <span class="muted">α1 stimulation contracts the sphincter, β2 stimulation relaxes the detrusor.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[12] }" @click="if (hide) shown[12] = !shown[12]">
+      <p class="fact-q">Anuria in poisoning by adrenomimetics is caused by…</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[12] ? 'Tap to reveal the answer' : &#34;Stimulation of \u03b11 receptors of the bladder sphincter and \u03b22 receptors of the detrusor&#34;">Stimulation of α1 receptors of the bladder sphincter and β2 receptors of the detrusor</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[12])">α1 stimulation contracts the sphincter, β2 stimulation relaxes the detrusor.</p>
+    </article>
     
-    <details class="fold"><summary>Timolol and betaxolol reduce intraocular pressure by…</summary><p><strong>Reducing the production of intraocular fluid</strong> <span class="muted">Unlike pilocarpine (miosis) or phenylephrine (outflow), these β-blockers lower the production of aqueous humor.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[13] }" @click="if (hide) shown[13] = !shown[13]">
+      <p class="fact-q">Timolol and betaxolol reduce intraocular pressure by…</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[13] ? 'Tap to reveal the answer' : &#34;Reducing the production of intraocular fluid&#34;">Reducing the production of intraocular fluid</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[13])">Unlike pilocarpine (miosis) or phenylephrine (outflow), these β-blockers lower the production of aqueous humor.</p>
+    </article>
     
-    <details class="fold"><summary>Which β1-blocker additionally modulates the release of nitric oxide?</summary><p><strong>Nebivolol</strong> <span class="muted">Nebivolol modulates the release of the vasodilating factor NO.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[14] }" @click="if (hide) shown[14] = !shown[14]">
+      <p class="fact-q">Which β1-blocker additionally modulates the release of nitric oxide?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[14] ? 'Tap to reveal the answer' : &#34;Nebivolol&#34;">Nebivolol</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[14])">Nebivolol modulates the release of the vasodilating factor NO.</p>
+    </article>
     
-    <details class="fold"><summary>Reserpine and guanethidine lower blood pressure by…</summary><p><strong>Reducing the release of norepinephrine from nerve endings</strong> <span class="muted">Reserpine interferes with the uptake of amines into vesicles; guanethidine prevents the reverse transport of norepinephrine into vesicles.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[15] }" @click="if (hide) shown[15] = !shown[15]">
+      <p class="fact-q">Reserpine and guanethidine lower blood pressure by…</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[15] ? 'Tap to reveal the answer' : &#34;Reducing the release of norepinephrine from nerve endings&#34;">Reducing the release of norepinephrine from nerve endings</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[15])">Reserpine interferes with the uptake of amines into vesicles; guanethidine prevents the reverse transport of norepinephrine into vesicles.</p>
+    </article>
     
-    <details class="fold"><summary>Why is epinephrine added to solutions of local anesthetics?</summary><p><strong>Its vasoconstriction slows the absorption of the anesthetic and prolongs its action</strong> <span class="muted">Vasoconstriction at the site of application decreases absorption of the anesthetic.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[16] }" @click="if (hide) shown[16] = !shown[16]">
+      <p class="fact-q">Why is epinephrine added to solutions of local anesthetics?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[16] ? 'Tap to reveal the answer' : &#34;Its vasoconstriction slows the absorption of the anesthetic and prolongs its action&#34;">Its vasoconstriction slows the absorption of the anesthetic and prolongs its action</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[16])">Vasoconstriction at the site of application decreases absorption of the anesthetic.</p>
+    </article>
     
-    <details class="fold"><summary>Which β-blocker is effective for the prevention of migraine?</summary><p><strong>Propranolol</strong> <span class="muted">Propranolol penetrates the CNS and causes vasoconstriction.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[17] }" @click="if (hide) shown[17] = !shown[17]">
+      <p class="fact-q">Which β-blocker is effective for the prevention of migraine?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[17] ? 'Tap to reveal the answer' : &#34;Propranolol&#34;">Propranolol</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[17])">Propranolol penetrates the CNS and causes vasoconstriction.</p>
+    </article>
     
   </div>
 </section>

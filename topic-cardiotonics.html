@@ -381,47 +381,126 @@
 
 
 
-<section class="section">
-  <h2 class="section-title anchor" id="facts">Key facts</h2>
-  <div class="card">
+<section class="section" x-data="{ hide: false, shown: {} }">
+  <div class="section-head">
+    <h2 class="section-title anchor" id="facts">Key facts</h2>
+    <label class="figure-test"><input type="checkbox" x-model="hide" @change="shown = {}"> Test yourself: hide the answers</label>
+  </div>
+  <div class="facts">
     
-    <details class="fold"><summary>What is the best-documented mechanism of the cardiotonic action of cardiac glycosides?</summary><p><strong>Block of the Na⁺/K⁺-ATPase: intracellular Na⁺ rises, the Na⁺/Ca²⁺ exchanger removes less Ca²⁺ and systolic cytoplasmic calcium increases</strong> <span class="muted">Cardiac glycosides inhibit the Na⁺/K⁺-ATPase; the altered Na⁺/Ca²⁺ exchange raises the calcium available for contraction.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[0] }" @click="if (hide) shown[0] = !shown[0]">
+      <p class="fact-q">What is the best-documented mechanism of the cardiotonic action of cardiac glycosides?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[0] ? 'Tap to reveal the answer' : &#34;Block of the Na\u207a/K\u207a-ATPase: intracellular Na\u207a rises, the Na\u207a/Ca\u00b2\u207a exchanger removes less Ca\u00b2\u207a and systolic cytoplasmic calcium increases&#34;">Block of the Na⁺/K⁺-ATPase: intracellular Na⁺ rises, the Na⁺/Ca²⁺ exchanger removes less Ca²⁺ and systolic cytoplasmic calcium increases</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[0])">Cardiac glycosides inhibit the Na⁺/K⁺-ATPase; the altered Na⁺/Ca²⁺ exchange raises the calcium available for contraction.</p>
+    </article>
     
-    <details class="fold"><summary>Which part of a cardiac glycoside molecule is responsible for the cardiotonic effect?</summary><p><strong>The aglycone (genin): a steroid with a lactone ring</strong> <span class="muted">The aglycone gives the pharmacodynamic (cardiotonic) properties; the glycone (D-digitoxose, D-glucose, D-cimarose) determines absorption, accumulation and excretion.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[1] }" @click="if (hide) shown[1] = !shown[1]">
+      <p class="fact-q">Which part of a cardiac glycoside molecule is responsible for the cardiotonic effect?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[1] ? 'Tap to reveal the answer' : &#34;The aglycone (genin): a steroid with a lactone ring&#34;">The aglycone (genin): a steroid with a lactone ring</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[1])">The aglycone gives the pharmacodynamic (cardiotonic) properties; the glycone (D-digitoxose, D-glucose, D-cimarose) determines absorption, accumulation and excretion.</p>
+    </article>
     
-    <details class="fold"><summary>Why do cardiac glycosides cause bradycardia?</summary><p><strong>They activate the cardioinhibitory center (vagus) through the baroreceptor and cardio-cardiac reflexes</strong> <span class="muted">The negative chronotropic effect is vagal: the heart rate falls and the diastole lengthens.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[2] }" @click="if (hide) shown[2] = !shown[2]">
+      <p class="fact-q">Why do cardiac glycosides cause bradycardia?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[2] ? 'Tap to reveal the answer' : &#34;They activate the cardioinhibitory center (vagus) through the baroreceptor and cardio-cardiac reflexes&#34;">They activate the cardioinhibitory center (vagus) through the baroreceptor and cardio-cardiac reflexes</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[2])">The negative chronotropic effect is vagal: the heart rate falls and the diastole lengthens.</p>
+    </article>
     
-    <details class="fold"><summary>Why does diuresis increase during treatment with cardiac glycosides?</summary><p><strong>The Na⁺/K⁺-ATPase of the kidney is also blocked, so less sodium is reabsorbed</strong> <span class="muted">Less Na⁺ reabsorption means more water in the urine; the improved cardiac output also helps.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[3] }" @click="if (hide) shown[3] = !shown[3]">
+      <p class="fact-q">Why does diuresis increase during treatment with cardiac glycosides?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[3] ? 'Tap to reveal the answer' : &#34;The Na\u207a/K\u207a-ATPase of the kidney is also blocked, so less sodium is reabsorbed&#34;">The Na⁺/K⁺-ATPase of the kidney is also blocked, so less sodium is reabsorbed</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[3])">Less Na⁺ reabsorption means more water in the urine; the improved cardiac output also helps.</p>
+    </article>
     
-    <details class="fold"><summary>Which cardiac glycosides are used in acute heart failure?</summary><p><strong>Strophanthin and corglycon, intravenously</strong> <span class="muted">Polar glycosides given intravenously act fast and briefly and do not accumulate. Lanatoside C and digoxin are used both in acute (intravenously) and chronic (orally) heart failure; digitoxin only in chronic heart failure.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[4] }" @click="if (hide) shown[4] = !shown[4]">
+      <p class="fact-q">Which cardiac glycosides are used in acute heart failure?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[4] ? 'Tap to reveal the answer' : &#34;Strophanthin and corglycon, intravenously&#34;">Strophanthin and corglycon, intravenously</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[4])">Polar glycosides given intravenously act fast and briefly and do not accumulate. Lanatoside C and digoxin are used both in acute (intravenously) and chronic (orally) heart failure; digitoxin only in chronic heart failure.</p>
+    </article>
     
-    <details class="fold"><summary>Which cardiac glycoside is used only in chronic heart failure?</summary><p><strong>Digitoxin</strong> <span class="muted">Digitoxin is lipophilic: well absorbed, long acting and strongly accumulating, so it is given orally for chronic treatment.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[5] }" @click="if (hide) shown[5] = !shown[5]">
+      <p class="fact-q">Which cardiac glycoside is used only in chronic heart failure?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[5] ? 'Tap to reveal the answer' : &#34;Digitoxin&#34;">Digitoxin</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[5])">Digitoxin is lipophilic: well absorbed, long acting and strongly accumulating, so it is given orally for chronic treatment.</p>
+    </article>
     
-    <details class="fold"><summary>Who introduced the foxglove (Digitalis purpurea) into medicine?</summary><p><strong>William Withering (1741–1799)</strong> <span class="muted">Withering described the use of digitalis leaves for dropsy (edema of heart failure).</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[6] }" @click="if (hide) shown[6] = !shown[6]">
+      <p class="fact-q">Who introduced the foxglove (Digitalis purpurea) into medicine?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[6] ? 'Tap to reveal the answer' : &#34;William Withering (1741\u20131799)&#34;">William Withering (1741–1799)</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[6])">Withering described the use of digitalis leaves for dropsy (edema of heart failure).</p>
+    </article>
     
-    <details class="fold"><summary>What is a frog action unit (FAU)?</summary><p><strong>The minimum dose of a standard cardiac glycoside that causes systolic cardiac arrest in the majority of experimental frogs</strong> <span class="muted">Cat (CAU) and dove (DAU) action units were also used for biological standardization: 1 g of digitalis leaves contains 50–66 FAU, 1 g of digitoxin 8000–10000 FAU.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[7] }" @click="if (hide) shown[7] = !shown[7]">
+      <p class="fact-q">What is a frog action unit (FAU)?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[7] ? 'Tap to reveal the answer' : &#34;The minimum dose of a standard cardiac glycoside that causes systolic cardiac arrest in the majority of experimental frogs&#34;">The minimum dose of a standard cardiac glycoside that causes systolic cardiac arrest in the majority of experimental frogs</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[7])">Cat (CAU) and dove (DAU) action units were also used for biological standardization: 1 g of digitalis leaves contains 50–66 FAU, 1 g of digitoxin 8000–10000 FAU.</p>
+    </article>
     
-    <details class="fold"><summary>A patient taking digoxin sees everything in yellow and green. What is this?</summary><p><strong>Xanthopsia, a sign of digoxin toxicity</strong> <span class="muted">Visual disturbance (xanthopsia) is a typical sign of cardiac glycoside intoxication; the yellow of Van Gogh&#39;s Sunflowers is often used to remember it.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[8] }" @click="if (hide) shown[8] = !shown[8]">
+      <p class="fact-q">A patient taking digoxin sees everything in yellow and green. What is this?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[8] ? 'Tap to reveal the answer' : &#34;Xanthopsia, a sign of digoxin toxicity&#34;">Xanthopsia, a sign of digoxin toxicity</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[8])">Visual disturbance (xanthopsia) is a typical sign of cardiac glycoside intoxication; the yellow of Van Gogh&#39;s Sunflowers is often used to remember it.</p>
+    </article>
     
-    <details class="fold"><summary>What is the most common cause of death in cardiac glycoside intoxication?</summary><p><strong>Ventricular fibrillation</strong> <span class="muted">Ventricular extrasystoles (low K⁺, high Ca²⁺) progress to ventricular fibrillation.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[9] }" @click="if (hide) shown[9] = !shown[9]">
+      <p class="fact-q">What is the most common cause of death in cardiac glycoside intoxication?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[9] ? 'Tap to reveal the answer' : &#34;Ventricular fibrillation&#34;">Ventricular fibrillation</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[9])">Ventricular extrasystoles (low K⁺, high Ca²⁺) progress to ventricular fibrillation.</p>
+    </article>
     
-    <details class="fold"><summary>Why do cardiac glycosides cause nausea, vomiting, diarrhea and abdominal pain?</summary><p><strong>Increased tone of the parasympathetic nervous system</strong> <span class="muted">The vagal activation that slows the heart also stimulates the GIT.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[10] }" @click="if (hide) shown[10] = !shown[10]">
+      <p class="fact-q">Why do cardiac glycosides cause nausea, vomiting, diarrhea and abdominal pain?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[10] ? 'Tap to reveal the answer' : &#34;Increased tone of the parasympathetic nervous system&#34;">Increased tone of the parasympathetic nervous system</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[10])">The vagal activation that slows the heart also stimulates the GIT.</p>
+    </article>
     
-    <details class="fold"><summary>Which electrolyte changes favor ventricular extrasystoles during treatment with cardiac glycosides?</summary><p><strong>Low potassium and high calcium</strong> <span class="muted">Hypokalemia and hypercalcemia increase ventricular automatism; that is why potassium and magnesium preparations are part of the treatment of intoxication.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[11] }" @click="if (hide) shown[11] = !shown[11]">
+      <p class="fact-q">Which electrolyte changes favor ventricular extrasystoles during treatment with cardiac glycosides?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[11] ? 'Tap to reveal the answer' : &#34;Low potassium and high calcium&#34;">Low potassium and high calcium</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[11])">Hypokalemia and hypercalcemia increase ventricular automatism; that is why potassium and magnesium preparations are part of the treatment of intoxication.</p>
+    </article>
     
-    <details class="fold"><summary>Which drug treats the atrioventricular block caused by cardiac glycosides?</summary><p><strong>Atropine</strong> <span class="muted">Atropine blocks the M2 receptors of the heart and removes the vagal slowing of AV conduction.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[12] }" @click="if (hide) shown[12] = !shown[12]">
+      <p class="fact-q">Which drug treats the atrioventricular block caused by cardiac glycosides?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[12] ? 'Tap to reveal the answer' : &#34;Atropine&#34;">Atropine</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[12])">Atropine blocks the M2 receptors of the heart and removes the vagal slowing of AV conduction.</p>
+    </article>
     
-    <details class="fold"><summary>Which drugs treat the ventricular extrasystoles caused by cardiac glycosides?</summary><p><strong>Phenytoin or lidocaine, which block Na⁺ channels</strong> <span class="muted">Sodium channel blockers suppress the ectopic ventricular activity; atropine is for AV block.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[13] }" @click="if (hide) shown[13] = !shown[13]">
+      <p class="fact-q">Which drugs treat the ventricular extrasystoles caused by cardiac glycosides?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[13] ? 'Tap to reveal the answer' : &#34;Phenytoin or lidocaine, which block Na\u207a channels&#34;">Phenytoin or lidocaine, which block Na⁺ channels</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[13])">Sodium channel blockers suppress the ectopic ventricular activity; atropine is for AV block.</p>
+    </article>
     
-    <details class="fold"><summary>How does unithiol help in cardiac glycoside intoxication?</summary><p><strong>It donates sulfhydryl groups and reactivates the Na⁺/K⁺-ATPase</strong> <span class="muted">Potassium competes with digoxin for the enzyme; unithiol restores the enzyme itself.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[14] }" @click="if (hide) shown[14] = !shown[14]">
+      <p class="fact-q">How does unithiol help in cardiac glycoside intoxication?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[14] ? 'Tap to reveal the answer' : &#34;It donates sulfhydryl groups and reactivates the Na\u207a/K\u207a-ATPase&#34;">It donates sulfhydryl groups and reactivates the Na⁺/K⁺-ATPase</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[14])">Potassium competes with digoxin for the enzyme; unithiol restores the enzyme itself.</p>
+    </article>
     
-    <details class="fold"><summary>How does milrinone increase contractility?</summary><p><strong>It inhibits phosphodiesterase III, so cAMP accumulates in the cardiomyocytes</strong> <span class="muted">Its action is non-selective: cAMP also rises in the vessels, with vasodilation, lower total peripheral resistance and lower afterload.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[15] }" @click="if (hide) shown[15] = !shown[15]">
+      <p class="fact-q">How does milrinone increase contractility?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[15] ? 'Tap to reveal the answer' : &#34;It inhibits phosphodiesterase III, so cAMP accumulates in the cardiomyocytes&#34;">It inhibits phosphodiesterase III, so cAMP accumulates in the cardiomyocytes</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[15])">Its action is non-selective: cAMP also rises in the vessels, with vasodilation, lower total peripheral resistance and lower afterload.</p>
+    </article>
     
-    <details class="fold"><summary>What is the mechanism of action of levosimendan?</summary><p><strong>It binds troponin C and increases the sensitivity of the contractile proteins to calcium; it also inhibits phosphodiesterase</strong> <span class="muted">Levosimendan is a calcium sensitizer: contractility rises without an increase in intracellular calcium.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[16] }" @click="if (hide) shown[16] = !shown[16]">
+      <p class="fact-q">What is the mechanism of action of levosimendan?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[16] ? 'Tap to reveal the answer' : &#34;It binds troponin C and increases the sensitivity of the contractile proteins to calcium; it also inhibits phosphodiesterase&#34;">It binds troponin C and increases the sensitivity of the contractile proteins to calcium; it also inhibits phosphodiesterase</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[16])">Levosimendan is a calcium sensitizer: contractility rises without an increase in intracellular calcium.</p>
+    </article>
     
-    <details class="fold"><summary>What happens when dopamine is given in high doses?</summary><p><strong>It stimulates α1-adrenoceptors: pressor action</strong> <span class="muted">Dopamine acts on D receptors, β1 receptors (inotropic effect) and, in high doses, α1 receptors.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[17] }" @click="if (hide) shown[17] = !shown[17]">
+      <p class="fact-q">What happens when dopamine is given in high doses?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[17] ? 'Tap to reveal the answer' : &#34;It stimulates \u03b11-adrenoceptors: pressor action&#34;">It stimulates α1-adrenoceptors: pressor action</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[17])">Dopamine acts on D receptors, β1 receptors (inotropic effect) and, in high doses, α1 receptors.</p>
+    </article>
     
-    <details class="fold"><summary>On which receptors does dobutamine act?</summary><p><strong>β1-adrenoceptors of the heart</strong> <span class="muted">Dobutamine is a selective β1-adrenomimetic used in acute heart failure.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[18] }" @click="if (hide) shown[18] = !shown[18]">
+      <p class="fact-q">On which receptors does dobutamine act?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[18] ? 'Tap to reveal the answer' : &#34;\u03b21-adrenoceptors of the heart&#34;">β1-adrenoceptors of the heart</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[18])">Dobutamine is a selective β1-adrenomimetic used in acute heart failure.</p>
+    </article>
     
   </div>
 </section>

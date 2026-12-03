@@ -366,39 +366,102 @@
 
 
 
-<section class="section">
-  <h2 class="section-title anchor" id="facts">Key facts</h2>
-  <div class="card">
+<section class="section" x-data="{ hide: false, shown: {} }">
+  <div class="section-head">
+    <h2 class="section-title anchor" id="facts">Key facts</h2>
+    <label class="figure-test"><input type="checkbox" x-model="hide" @change="shown = {}"> Test yourself: hide the answers</label>
+  </div>
+  <div class="facts">
     
-    <details class="fold"><summary>Which lipoprotein carries most of the cholesterol and causes atherosclerosis?</summary><p><strong>LDL (low-density lipoprotein), about 55% cholesterol</strong> <span class="muted">LDL brings cholesterol to the tissues (cell membranes, steroid hormones) and to the vessel wall.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[0] }" @click="if (hide) shown[0] = !shown[0]">
+      <p class="fact-q">Which lipoprotein carries most of the cholesterol and causes atherosclerosis?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[0] ? 'Tap to reveal the answer' : &#34;LDL (low-density lipoprotein), about 55% cholesterol&#34;">LDL (low-density lipoprotein), about 55% cholesterol</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[0])">LDL brings cholesterol to the tissues (cell membranes, steroid hormones) and to the vessel wall.</p>
+    </article>
     
-    <details class="fold"><summary>What does HDL do?</summary><p><strong>It transports cholesterol from the tissues to the liver</strong> <span class="muted">That is why a high HDL protects against atherosclerosis; statins and nicotinic acid raise it.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[1] }" @click="if (hide) shown[1] = !shown[1]">
+      <p class="fact-q">What does HDL do?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[1] ? 'Tap to reveal the answer' : &#34;It transports cholesterol from the tissues to the liver&#34;">It transports cholesterol from the tissues to the liver</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[1])">That is why a high HDL protects against atherosclerosis; statins and nicotinic acid raise it.</p>
+    </article>
     
-    <details class="fold"><summary>How does VLDL become LDL?</summary><p><strong>Lipoprotein lipase in the capillaries removes the triglycerides from VLDL</strong> <span class="muted">VLDL (triglycerides, cholesterol, ApoB-100) loses triglycerides and becomes the cholesterol-rich LDL.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[2] }" @click="if (hide) shown[2] = !shown[2]">
+      <p class="fact-q">How does VLDL become LDL?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[2] ? 'Tap to reveal the answer' : &#34;Lipoprotein lipase in the capillaries removes the triglycerides from VLDL&#34;">Lipoprotein lipase in the capillaries removes the triglycerides from VLDL</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[2])">VLDL (triglycerides, cholesterol, ApoB-100) loses triglycerides and becomes the cholesterol-rich LDL.</p>
+    </article>
     
-    <details class="fold"><summary>What is HMG-CoA reductase?</summary><p><strong>3-Hydroxy-3-methylglutaryl-coenzyme A reductase, the key enzyme of cholesterol synthesis in the hepatocyte</strong> <span class="muted">Statins inhibit it; the hepatocyte answers with more LDL receptors.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[3] }" @click="if (hide) shown[3] = !shown[3]">
+      <p class="fact-q">What is HMG-CoA reductase?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[3] ? 'Tap to reveal the answer' : &#34;3-Hydroxy-3-methylglutaryl-coenzyme A reductase, the key enzyme of cholesterol synthesis in the hepatocyte&#34;">3-Hydroxy-3-methylglutaryl-coenzyme A reductase, the key enzyme of cholesterol synthesis in the hepatocyte</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[3])">Statins inhibit it; the hepatocyte answers with more LDL receptors.</p>
+    </article>
     
-    <details class="fold"><summary>What do resins, ezetimibe and statins have in common?</summary><p><strong>They lower the cholesterol inside the hepatocyte, which answers with a compensatory synthesis of LDL receptors and removes more LDL from the blood</strong> <span class="muted">Resins waste cholesterol into bile acids, ezetimibe blocks its absorption, statins block its synthesis.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[4] }" @click="if (hide) shown[4] = !shown[4]">
+      <p class="fact-q">What do resins, ezetimibe and statins have in common?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[4] ? 'Tap to reveal the answer' : &#34;They lower the cholesterol inside the hepatocyte, which answers with a compensatory synthesis of LDL receptors and removes more LDL from the blood&#34;">They lower the cholesterol inside the hepatocyte, which answers with a compensatory synthesis of LDL receptors and removes more LDL from the blood</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[4])">Resins waste cholesterol into bile acids, ezetimibe blocks its absorption, statins block its synthesis.</p>
+    </article>
     
-    <details class="fold"><summary>Which side effects are typical of bile acid resins?</summary><p><strong>Constipation, nausea, flatulence</strong> <span class="muted">The resins are not absorbed and act in the gut.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[5] }" @click="if (hide) shown[5] = !shown[5]">
+      <p class="fact-q">Which side effects are typical of bile acid resins?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[5] ? 'Tap to reveal the answer' : &#34;Constipation, nausea, flatulence&#34;">Constipation, nausea, flatulence</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[5])">The resins are not absorbed and act in the gut.</p>
+    </article>
     
-    <details class="fold"><summary>What is the target of ezetimibe?</summary><p><strong>The NPC1L1 (Niemann-Pick C1-Like 1) transporter that absorbs cholesterol in the gut</strong> <span class="muted">Less cholesterol is absorbed, so the hepatocyte makes more LDL receptors.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[6] }" @click="if (hide) shown[6] = !shown[6]">
+      <p class="fact-q">What is the target of ezetimibe?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[6] ? 'Tap to reveal the answer' : &#34;The NPC1L1 (Niemann-Pick C1-Like 1) transporter that absorbs cholesterol in the gut&#34;">The NPC1L1 (Niemann-Pick C1-Like 1) transporter that absorbs cholesterol in the gut</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[6])">Less cholesterol is absorbed, so the hepatocyte makes more LDL receptors.</p>
+    </article>
     
-    <details class="fold"><summary>Which side effects are typical of statins?</summary><p><strong>Myopathy; they are teratogenic</strong> <span class="muted">Muscle pain and weakness must be reported; statins are contraindicated in pregnancy.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[7] }" @click="if (hide) shown[7] = !shown[7]">
+      <p class="fact-q">Which side effects are typical of statins?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[7] ? 'Tap to reveal the answer' : &#34;Myopathy; they are teratogenic&#34;">Myopathy; they are teratogenic</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[7])">Muscle pain and weakness must be reported; statins are contraindicated in pregnancy.</p>
+    </article>
     
-    <details class="fold"><summary>How do statins change the lipoproteins of the blood?</summary><p><strong>LDL and VLDL fall, HDL rises</strong> <span class="muted">The compensatory synthesis of LDL receptors removes LDL (and VLDL remnants) from the blood.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[8] }" @click="if (hide) shown[8] = !shown[8]">
+      <p class="fact-q">How do statins change the lipoproteins of the blood?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[8] ? 'Tap to reveal the answer' : &#34;LDL and VLDL fall, HDL rises&#34;">LDL and VLDL fall, HDL rises</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[8])">The compensatory synthesis of LDL receptors removes LDL (and VLDL remnants) from the blood.</p>
+    </article>
     
-    <details class="fold"><summary>What is the mechanism of action of fibrates (gemfibrozil, fenofibrate)?</summary><p><strong>They activate PPARs: more lipoprotein lipase, faster removal of triglycerides from VLDL</strong> <span class="muted">Fibrates are the drugs of choice for high triglycerides; like statins they can cause myopathy.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[9] }" @click="if (hide) shown[9] = !shown[9]">
+      <p class="fact-q">What is the mechanism of action of fibrates (gemfibrozil, fenofibrate)?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[9] ? 'Tap to reveal the answer' : &#34;They activate PPARs: more lipoprotein lipase, faster removal of triglycerides from VLDL&#34;">They activate PPARs: more lipoprotein lipase, faster removal of triglycerides from VLDL</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[9])">Fibrates are the drugs of choice for high triglycerides; like statins they can cause myopathy.</p>
+    </article>
     
-    <details class="fold"><summary>What is the mechanism of action of nicotinic acid in hyperlipidemia?</summary><p><strong>It inhibits the triglyceride lipase of adipose tissue: fewer fatty acids reach the liver, less VLDL and LDL are made, HDL rises</strong> <span class="muted">Nicotinic acid is vitamin PP (B3), but the hypolipidemic doses are much higher than the vitamin dose.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[10] }" @click="if (hide) shown[10] = !shown[10]">
+      <p class="fact-q">What is the mechanism of action of nicotinic acid in hyperlipidemia?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[10] ? 'Tap to reveal the answer' : &#34;It inhibits the triglyceride lipase of adipose tissue: fewer fatty acids reach the liver, less VLDL and LDL are made, HDL rises&#34;">It inhibits the triglyceride lipase of adipose tissue: fewer fatty acids reach the liver, less VLDL and LDL are made, HDL rises</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[10])">Nicotinic acid is vitamin PP (B3), but the hypolipidemic doses are much higher than the vitamin dose.</p>
+    </article>
     
-    <details class="fold"><summary>Why does nicotinic acid cause a flush?</summary><p><strong>It releases prostaglandin D2, which dilates the skin vessels</strong> <span class="muted">The flush (redness and heat of the face) is the most typical side effect; the liver can also suffer.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[11] }" @click="if (hide) shown[11] = !shown[11]">
+      <p class="fact-q">Why does nicotinic acid cause a flush?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[11] ? 'Tap to reveal the answer' : &#34;It releases prostaglandin D2, which dilates the skin vessels&#34;">It releases prostaglandin D2, which dilates the skin vessels</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[11])">The flush (redness and heat of the face) is the most typical side effect; the liver can also suffer.</p>
+    </article>
     
-    <details class="fold"><summary>What does PCSK9 do, and how do alirocumab and evolocumab act?</summary><p><strong>PCSK9 binds the LDL receptor and sends it to lysosomal degradation; the antibodies bind PCSK9, so the receptors keep recycling and remove more LDL</strong> <span class="muted">PCSK9: protein convertase subtilisin-kexin type 9, a liver enzyme.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[12] }" @click="if (hide) shown[12] = !shown[12]">
+      <p class="fact-q">What does PCSK9 do, and how do alirocumab and evolocumab act?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[12] ? 'Tap to reveal the answer' : &#34;PCSK9 binds the LDL receptor and sends it to lysosomal degradation; the antibodies bind PCSK9, so the receptors keep recycling and remove more LDL&#34;">PCSK9 binds the LDL receptor and sends it to lysosomal degradation; the antibodies bind PCSK9, so the receptors keep recycling and remove more LDL</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[12])">PCSK9: protein convertase subtilisin-kexin type 9, a liver enzyme.</p>
+    </article>
     
-    <details class="fold"><summary>Which hypolipidemic drug raises HDL most?</summary><p><strong>Nicotinic acid</strong> <span class="muted">Statins raise HDL a little; nicotinic acid raises it most and also lowers VLDL and LDL.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[13] }" @click="if (hide) shown[13] = !shown[13]">
+      <p class="fact-q">Which hypolipidemic drug raises HDL most?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[13] ? 'Tap to reveal the answer' : &#34;Nicotinic acid&#34;">Nicotinic acid</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[13])">Statins raise HDL a little; nicotinic acid raises it most and also lowers VLDL and LDL.</p>
+    </article>
     
-    <details class="fold"><summary>Which drugs are chosen for high triglycerides (high VLDL)?</summary><p><strong>Fibrates (gemfibrozil, fenofibrate) and nicotinic acid</strong> <span class="muted">Fibrates speed up the removal of triglycerides from VLDL; niacin reduces the synthesis of VLDL.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[14] }" @click="if (hide) shown[14] = !shown[14]">
+      <p class="fact-q">Which drugs are chosen for high triglycerides (high VLDL)?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[14] ? 'Tap to reveal the answer' : &#34;Fibrates (gemfibrozil, fenofibrate) and nicotinic acid&#34;">Fibrates (gemfibrozil, fenofibrate) and nicotinic acid</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[14])">Fibrates speed up the removal of triglycerides from VLDL; niacin reduces the synthesis of VLDL.</p>
+    </article>
     
   </div>
 </section>

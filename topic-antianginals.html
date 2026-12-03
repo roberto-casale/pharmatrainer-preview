@@ -417,49 +417,132 @@
 
 
 
-<section class="section">
-  <h2 class="section-title anchor" id="facts">Key facts</h2>
-  <div class="card">
+<section class="section" x-data="{ hide: false, shown: {} }">
+  <div class="section-head">
+    <h2 class="section-title anchor" id="facts">Key facts</h2>
+    <label class="figure-test"><input type="checkbox" x-model="hide" @change="shown = {}"> Test yourself: hide the answers</label>
+  </div>
+  <div class="facts">
     
-    <details class="fold"><summary>When does the pain of angina pectoris appear?</summary><p><strong>When the oxygen demand of the myocardium exceeds its delivery</strong> <span class="muted">Antianginal drugs restore the balance: they reduce the demand, increase the delivery, or both.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[0] }" @click="if (hide) shown[0] = !shown[0]">
+      <p class="fact-q">When does the pain of angina pectoris appear?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[0] ? 'Tap to reveal the answer' : &#34;When the oxygen demand of the myocardium exceeds its delivery&#34;">When the oxygen demand of the myocardium exceeds its delivery</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[0])">Antianginal drugs restore the balance: they reduce the demand, increase the delivery, or both.</p>
+    </article>
     
-    <details class="fold"><summary>Which forms of chronic ischemic heart disease are distinguished?</summary><p><strong>Effort-induced (stable) angina, vasospastic (variant, Prinzmetal) angina and microvascular angina</strong> <span class="muted">Myocardial infarction and unstable angina are the acute forms.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[1] }" @click="if (hide) shown[1] = !shown[1]">
+      <p class="fact-q">Which forms of chronic ischemic heart disease are distinguished?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[1] ? 'Tap to reveal the answer' : &#34;Effort-induced (stable) angina, vasospastic (variant, Prinzmetal) angina and microvascular angina&#34;">Effort-induced (stable) angina, vasospastic (variant, Prinzmetal) angina and microvascular angina</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[1])">Myocardial infarction and unstable angina are the acute forms.</p>
+    </article>
     
-    <details class="fold"><summary>How do β-adrenoblockers reduce the oxygen demand of the myocardium?</summary><p><strong>β1 blockade lowers the heart rate and contractility</strong> <span class="muted">Less work means less oxygen needed; β2 blockade also redistributes blood from healthy to ischemic sites.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[2] }" @click="if (hide) shown[2] = !shown[2]">
+      <p class="fact-q">How do β-adrenoblockers reduce the oxygen demand of the myocardium?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[2] ? 'Tap to reveal the answer' : &#34;\u03b21 blockade lowers the heart rate and contractility&#34;">β1 blockade lowers the heart rate and contractility</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[2])">Less work means less oxygen needed; β2 blockade also redistributes blood from healthy to ischemic sites.</p>
+    </article>
     
-    <details class="fold"><summary>What is the effect of β2 blockade on the coronary vessels in a patient with angina?</summary><p><strong>Constriction of the vessels not affected by atherosclerosis, so blood is redistributed to the ischemic sites</strong> <span class="muted">The sclerotic vessels cannot constrict, so the blood supply to the ischemic area improves.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[3] }" @click="if (hide) shown[3] = !shown[3]">
+      <p class="fact-q">What is the effect of β2 blockade on the coronary vessels in a patient with angina?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[3] ? 'Tap to reveal the answer' : &#34;Constriction of the vessels not affected by atherosclerosis, so blood is redistributed to the ischemic sites&#34;">Constriction of the vessels not affected by atherosclerosis, so blood is redistributed to the ischemic sites</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[3])">The sclerotic vessels cannot constrict, so the blood supply to the ischemic area improves.</p>
+    </article>
     
-    <details class="fold"><summary>In which conditions are β-adrenoblockers contraindicated as antianginal drugs?</summary><p><strong>Vasospastic angina and bronchial asthma</strong> <span class="muted">β2 blockade favors vasospasm and bronchospasm; other side effects are lower AV conductivity, hypotension, peripheral vasospasm and withdrawal symptoms.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[4] }" @click="if (hide) shown[4] = !shown[4]">
+      <p class="fact-q">In which conditions are β-adrenoblockers contraindicated as antianginal drugs?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[4] ? 'Tap to reveal the answer' : &#34;Vasospastic angina and bronchial asthma&#34;">Vasospastic angina and bronchial asthma</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[4])">β2 blockade favors vasospasm and bronchospasm; other side effects are lower AV conductivity, hypotension, peripheral vasospasm and withdrawal symptoms.</p>
+    </article>
     
-    <details class="fold"><summary>What is the mechanism of action of ivabradine?</summary><p><strong>It lowers the automatism of the sinoatrial node: lower heart rate and oxygen demand</strong> <span class="muted">A bradycardic agent that does not lower contractility or blood pressure; its typical side effect is photopsia.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[5] }" @click="if (hide) shown[5] = !shown[5]">
+      <p class="fact-q">What is the mechanism of action of ivabradine?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[5] ? 'Tap to reveal the answer' : &#34;It lowers the automatism of the sinoatrial node: lower heart rate and oxygen demand&#34;">It lowers the automatism of the sinoatrial node: lower heart rate and oxygen demand</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[5])">A bradycardic agent that does not lower contractility or blood pressure; its typical side effect is photopsia.</p>
+    </article>
     
-    <details class="fold"><summary>A patient taking ivabradine sees flashes of light. What is this?</summary><p><strong>Photopsia, a change in light perception typical of ivabradine</strong> <span class="muted">Photopsia: flashes of light in the field of vision.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[6] }" @click="if (hide) shown[6] = !shown[6]">
+      <p class="fact-q">A patient taking ivabradine sees flashes of light. What is this?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[6] ? 'Tap to reveal the answer' : &#34;Photopsia, a change in light perception typical of ivabradine&#34;">Photopsia, a change in light perception typical of ivabradine</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[6])">Photopsia: flashes of light in the field of vision.</p>
+    </article>
     
-    <details class="fold"><summary>How do organic nitrates reduce the oxygen demand of the myocardium?</summary><p><strong>As donors of NO they dilate the veins and arteries: preload and afterload fall, so the work of the heart decreases</strong> <span class="muted">They also increase the oxygen delivery: coronary dilation and less compression of the subendocardial vessels.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[7] }" @click="if (hide) shown[7] = !shown[7]">
+      <p class="fact-q">How do organic nitrates reduce the oxygen demand of the myocardium?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[7] ? 'Tap to reveal the answer' : &#34;As donors of NO they dilate the veins and arteries: preload and afterload fall, so the work of the heart decreases&#34;">As donors of NO they dilate the veins and arteries: preload and afterload fall, so the work of the heart decreases</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[7])">They also increase the oxygen delivery: coronary dilation and less compression of the subendocardial vessels.</p>
+    </article>
     
-    <details class="fold"><summary>How do organic nitrates increase the oxygen delivery to the myocardium?</summary><p><strong>Dilation of the coronary vessels and less compression of the subendocardial vessels</strong> <span class="muted">Lower ventricular pressure (preload) relieves the subendocardial vessels, which are compressed most.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[8] }" @click="if (hide) shown[8] = !shown[8]">
+      <p class="fact-q">How do organic nitrates increase the oxygen delivery to the myocardium?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[8] ? 'Tap to reveal the answer' : &#34;Dilation of the coronary vessels and less compression of the subendocardial vessels&#34;">Dilation of the coronary vessels and less compression of the subendocardial vessels</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[8])">Lower ventricular pressure (preload) relieves the subendocardial vessels, which are compressed most.</p>
+    </article>
     
-    <details class="fold"><summary>Which side effects are typical of organic nitrates?</summary><p><strong>Hypotension with reflex tachycardia, headache at the first intakes, facial redness and sensation of heat, tolerance, withdrawal symptoms</strong> <span class="muted">The headache and the redness come from the dilation of the vessels of the head.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[9] }" @click="if (hide) shown[9] = !shown[9]">
+      <p class="fact-q">Which side effects are typical of organic nitrates?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[9] ? 'Tap to reveal the answer' : &#34;Hypotension with reflex tachycardia, headache at the first intakes, facial redness and sensation of heat, tolerance, withdrawal symptoms&#34;">Hypotension with reflex tachycardia, headache at the first intakes, facial redness and sensation of heat, tolerance, withdrawal symptoms</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[9])">The headache and the redness come from the dilation of the vessels of the head.</p>
+    </article>
     
-    <details class="fold"><summary>How is tolerance to nitrates avoided?</summary><p><strong>A nitrate-free break of 10–12 hours every day</strong> <span class="muted">Continuous exposure exhausts the mechanisms that release NO; the break restores the effect.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[10] }" @click="if (hide) shown[10] = !shown[10]">
+      <p class="fact-q">How is tolerance to nitrates avoided?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[10] ? 'Tap to reveal the answer' : &#34;A nitrate-free break of 10\u201312 hours every day&#34;">A nitrate-free break of 10–12 hours every day</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[10])">Continuous exposure exhausts the mechanisms that release NO; the break restores the effect.</p>
+    </article>
     
-    <details class="fold"><summary>How is nitroglycerin given to stop an attack of angina?</summary><p><strong>Sublingually</strong> <span class="muted">The sublingual route avoids the first pass through the liver and acts within minutes.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[11] }" @click="if (hide) shown[11] = !shown[11]">
+      <p class="fact-q">How is nitroglycerin given to stop an attack of angina?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[11] ? 'Tap to reveal the answer' : &#34;Sublingually&#34;">Sublingually</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[11])">The sublingual route avoids the first pass through the liver and acts within minutes.</p>
+    </article>
     
-    <details class="fold"><summary>To which chemical classes do verapamil, nifedipine and diltiazem belong?</summary><p><strong>Verapamil: phenylalkylamine (class I); nifedipine: dihydropyridine (class II); diltiazem: benzothiazepine (class III)</strong> <span class="muted">Class I acts mainly on the heart, class II on the vessels, class III on both.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[12] }" @click="if (hide) shown[12] = !shown[12]">
+      <p class="fact-q">To which chemical classes do verapamil, nifedipine and diltiazem belong?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[12] ? 'Tap to reveal the answer' : &#34;Verapamil: phenylalkylamine (class I); nifedipine: dihydropyridine (class II); diltiazem: benzothiazepine (class III)&#34;">Verapamil: phenylalkylamine (class I); nifedipine: dihydropyridine (class II); diltiazem: benzothiazepine (class III)</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[12])">Class I acts mainly on the heart, class II on the vessels, class III on both.</p>
+    </article>
     
-    <details class="fold"><summary>Which calcium channel blocker lowers the heart rate and contractility, and which acts on the vessels only?</summary><p><strong>Verapamil acts on the heart (and vessels); nifedipine and amlodipine act on the resistance arterioles and coronary vessels</strong> <span class="muted">Dihydropyridines cause reflex tachycardia because they lower the blood pressure without slowing the heart.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[13] }" @click="if (hide) shown[13] = !shown[13]">
+      <p class="fact-q">Which calcium channel blocker lowers the heart rate and contractility, and which acts on the vessels only?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[13] ? 'Tap to reveal the answer' : &#34;Verapamil acts on the heart (and vessels); nifedipine and amlodipine act on the resistance arterioles and coronary vessels&#34;">Verapamil acts on the heart (and vessels); nifedipine and amlodipine act on the resistance arterioles and coronary vessels</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[13])">Dihydropyridines cause reflex tachycardia because they lower the blood pressure without slowing the heart.</p>
+    </article>
     
-    <details class="fold"><summary>Which side effects are typical of calcium channel blockers?</summary><p><strong>Hypotension with reflex tachycardia (dihydropyridines) and edema</strong> <span class="muted">Verapamil and diltiazem can also lower AV conductivity and contractility.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[14] }" @click="if (hide) shown[14] = !shown[14]">
+      <p class="fact-q">Which side effects are typical of calcium channel blockers?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[14] ? 'Tap to reveal the answer' : &#34;Hypotension with reflex tachycardia (dihydropyridines) and edema&#34;">Hypotension with reflex tachycardia (dihydropyridines) and edema</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[14])">Verapamil and diltiazem can also lower AV conductivity and contractility.</p>
+    </article>
     
-    <details class="fold"><summary>What is the mechanism of the coronary dilating action of dipyridamole?</summary><p><strong>It raises the level of adenosine, a myotropic vasodilator</strong> <span class="muted">Dipyridamole inhibits the uptake of adenosine; it is also an antiaggregant.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[15] }" @click="if (hide) shown[15] = !shown[15]">
+      <p class="fact-q">What is the mechanism of the coronary dilating action of dipyridamole?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[15] ? 'Tap to reveal the answer' : &#34;It raises the level of adenosine, a myotropic vasodilator&#34;">It raises the level of adenosine, a myotropic vasodilator</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[15])">Dipyridamole inhibits the uptake of adenosine; it is also an antiaggregant.</p>
+    </article>
     
-    <details class="fold"><summary>What is the coronary steal phenomenon?</summary><p><strong>A myotropic dilator widens the arterioles of the healthy myocardium, which take the blood from the ischemic area whose arterioles are already fully dilated</strong> <span class="muted">That is why dipyridamole is used in vasospastic angina, not in effort-induced angina with atherosclerosis.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[16] }" @click="if (hide) shown[16] = !shown[16]">
+      <p class="fact-q">What is the coronary steal phenomenon?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[16] ? 'Tap to reveal the answer' : &#34;A myotropic dilator widens the arterioles of the healthy myocardium, which take the blood from the ischemic area whose arterioles are already fully dilated&#34;">A myotropic dilator widens the arterioles of the healthy myocardium, which take the blood from the ischemic area whose arterioles are already fully dilated</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[16])">That is why dipyridamole is used in vasospastic angina, not in effort-induced angina with atherosclerosis.</p>
+    </article>
     
-    <details class="fold"><summary>What is the mechanism of action of trimetazidine?</summary><p><strong>It inhibits the fatty acid oxidation pathway in the myocardium: ATP synthesis and the ion flows normalize, contractility improves</strong> <span class="muted">A cardioprotector: it does not change the heart rate or the blood pressure.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[17] }" @click="if (hide) shown[17] = !shown[17]">
+      <p class="fact-q">What is the mechanism of action of trimetazidine?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[17] ? 'Tap to reveal the answer' : &#34;It inhibits the fatty acid oxidation pathway in the myocardium: ATP synthesis and the ion flows normalize, contractility improves&#34;">It inhibits the fatty acid oxidation pathway in the myocardium: ATP synthesis and the ion flows normalize, contractility improves</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[17])">A cardioprotector: it does not change the heart rate or the blood pressure.</p>
+    </article>
     
-    <details class="fold"><summary>What is the mechanism of action of nicorandil?</summary><p><strong>It opens K⁺ channels of vascular smooth muscle and donates NO: vasodilation</strong> <span class="muted">Hyperpolarization of the smooth muscle cells closes the calcium channels and relaxes the vessels.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[18] }" @click="if (hide) shown[18] = !shown[18]">
+      <p class="fact-q">What is the mechanism of action of nicorandil?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[18] ? 'Tap to reveal the answer' : &#34;It opens K\u207a channels of vascular smooth muscle and donates NO: vasodilation&#34;">It opens K⁺ channels of vascular smooth muscle and donates NO: vasodilation</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[18])">Hyperpolarization of the smooth muscle cells closes the calcium channels and relaxes the vessels.</p>
+    </article>
     
-    <details class="fold"><summary>Which drugs are suitable for vasospastic (Prinzmetal) angina?</summary><p><strong>Calcium channel blockers and nitrates (also dipyridamole); β-adrenoblockers are contraindicated</strong> <span class="muted">Vasospasm is relieved by vasodilators; β2 blockade can worsen it.</span></p></details>
+    <article class="fact" :class="{ hidden: hide && !shown[19] }" @click="if (hide) shown[19] = !shown[19]">
+      <p class="fact-q">Which drugs are suitable for vasospastic (Prinzmetal) angina?</p>
+      <p class="fact-a"><span class="answer-chip" x-text="hide && !shown[19] ? 'Tap to reveal the answer' : &#34;Calcium channel blockers and nitrates (also dipyridamole); \u03b2-adrenoblockers are contraindicated&#34;">Calcium channel blockers and nitrates (also dipyridamole); β-adrenoblockers are contraindicated</span></p>
+      <p class="fact-why muted" x-show="!(hide && !shown[19])">Vasospasm is relieved by vasodilators; β2 blockade can worsen it.</p>
+    </article>
     
   </div>
 </section>
