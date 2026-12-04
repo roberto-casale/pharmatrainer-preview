@@ -1,4 +1,4 @@
-/* PharmaTrainer (static) — shared script: sounds, pronunciation, figures, the local practice session.
+/* PharmaTrainer (static) — shared script: sounds, figures, the local practice session.
    Nothing is sent anywhere. The device keeps only two temporary values in sessionStorage, gone when the tab
    closes: the mark that the terms were accepted and the study time of the visit (for the study diary). */
 "use strict";
@@ -35,67 +35,6 @@ function tone(freq, start, length, gain, type) {
 }
 function playGood() { if (!_audio) return; tone(660, 0, 0.14, 0.12); tone(880, 0.12, 0.22, 0.12); }
 function playBad() { if (!_audio) return; tone(220, 0, 0.28, 0.1, "triangle"); if (navigator.vibrate) navigator.vibrate(90); }
-
-/* ---------- pronunciation: the device's English voice, then the bundled clip, then a message ---------- */
-function englishVoices() {
-  if (!("speechSynthesis" in window)) return [];
-  return speechSynthesis.getVoices().filter((v) => /^en[-_]/i.test(v.lang));
-}
-function voiceScore(v) {
-  let score = 0;
-  if (/premium/i.test(v.name)) score += 50;
-  if (/enhanced|natural|neural/i.test(v.name)) score += 40;
-  if (/google/i.test(v.name)) score += 30;
-  if (/siri|aria|jenny|guy|ava|zoe|evan|nathan|allison|tom/i.test(v.name)) score += 10;
-  if (/^en[-_]US/i.test(v.lang)) score += 8; else if (/^en[-_]GB/i.test(v.lang)) score += 5;
-  if (/compact|espeak|eloquence|fred|zarvox|trinoids|whisper|bells|cellos|bad news|good news|bubbles|boing|bahh|jester|organ|superstar|wobble/i.test(v.name)) score -= 60;
-  return score;
-}
-function englishVoice() {
-  const voices = englishVoices();
-  if (!voices.length) return null;
-  return voices.slice().sort((a, b) => voiceScore(b) - voiceScore(a))[0];
-}
-let _utterance = null;   // kept on purpose: Chrome drops an utterance that is garbage-collected before it is spoken
-function speakWithDevice(text) {
-  return new Promise((resolve) => {
-    if (!("speechSynthesis" in window)) { resolve(false); return; }
-    const v = englishVoice();
-    if (!v) { resolve(false); return; }
-    const u = new SpeechSynthesisUtterance(text);
-    u.voice = v; u.lang = v.lang; u.rate = 0.88;
-    let settled = false, timer = null;
-    const finish = (ok) => { if (!settled) { settled = true; clearTimeout(timer); resolve(ok); } };
-    u.onstart = () => finish(true);
-    u.onend = () => finish(true);
-    u.onerror = (e) => finish(e.error === "interrupted" || e.error === "canceled");
-    timer = setTimeout(() => { finish(false); speechSynthesis.cancel(); }, 2500);
-    _utterance = u;
-    if (speechSynthesis.speaking || speechSynthesis.pending) {
-      speechSynthesis.cancel();
-      setTimeout(() => speechSynthesis.speak(u), 120);
-    } else {
-      speechSynthesis.speak(u);
-    }
-  });
-}
-function nameSlug(text) { return text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, ""); }
-let _clip = null;
-function playClip(text) {
-  return new Promise((resolve) => {
-    if (typeof Audio !== "function") { resolve(false); return; }
-    const a = new Audio("./audio-" + nameSlug(text) + ".m4a");
-    _clip = a;
-    a.onerror = () => resolve(false);
-    a.play().then(() => resolve(true)).catch(() => resolve(false));
-  });
-}
-async function say(text, auto) {
-  if (!text) return;
-  if (await speakWithDevice(text)) return;
-  if (await playClip(text)) return;
-  if (!auto && window.Alpine) Alpine.store("toast").show("Pronunciation is not available for this name on this device: no English voice is installed and there is no recorded clip.");
-}
 
 /* Offline use: the service worker caches every file at the first opening (https or localhost only). */
 if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) {
@@ -323,7 +262,6 @@ document.addEventListener("alpine:init", () => {
       this.result = { correct };
       this.phase = "feedback";
       if (correct) playGood(); else playBad();
-      if (correct && this.step.say) say(this.step.say, true);
     },
     answerText() {
       const s = this.step;
