@@ -24,6 +24,7 @@
   
   <header class="topbar">
     <a class="brand" href="./index.html" aria-label="PharmaTrainer, home"><img src="./icon-192.png" alt="" width="34" height="34"><span>Pharma<b>Trainer</b></span></a>
+    <span class="study-time" x-data x-cloak x-show="$store.time.seconds !== null" :aria-label="$store.time.label()" title="Minutes this visit has been on screen, counted on your device only"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3.5 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span><span class="study-time-word">Study time: </span><span x-text="$store.time.minutes + ' min'"></span></span></span>
   </header>
   
   

@@ -147,9 +147,10 @@
         <div class="stats-row">
           <div class="stat"><span class="stat-value" x-text="summary.accuracy + '%'"></span><span class="stat-label">right first time</span></div>
           <div class="stat"><span class="stat-value" x-text="summary.correct + '/' + summary.questions"></span><span class="stat-label">questions</span></div>
+          <div class="stat"><span class="stat-value" x-text="summary.minutes"></span><span class="stat-label">minutes</span></div>
         </div>
         <p class="advice"><strong x-text="summary.advice"></strong></p>
-        <p class="muted small" x-text="'Unit: ' + unitName"></p>
+        <p class="muted small" x-text="'Unit: ' + unitName + ' · ' + $store.time.label().toLowerCase() + ' in this visit'"></p>
         <div class="actions">
           <button type="button" class="btn btn-primary" @click="restart()">Practise again</button>
           <a class="btn" :href="'./topic-' + slug + '.html#practice'">Back to the topic</a>

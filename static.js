@@ -1,6 +1,6 @@
 /* PharmaTrainer (static) — shared script: sounds, pronunciation, figures, the local practice session.
-   Nothing is stored on the device and nothing is sent anywhere: a session lives in this page and is gone when
-   the page is closed. */
+   Nothing is sent anywhere. The device keeps only two temporary values in sessionStorage, gone when the tab
+   closes: the mark that the terms were accepted and the study time of the visit (for the study diary). */
 "use strict";
 
 function shuffle(list) {
@@ -139,8 +139,30 @@ function advice(accuracy) {
   return "Repeat this unit in a week, and again in 2–3 weeks.";
 }
 
-const ACCEPTED = "pt.accepted";   // the only thing ever written on the device: a mark in sessionStorage, gone when the tab closes
+const ACCEPTED = "pt.accepted";   // a mark in sessionStorage, gone when the tab closes
 function hasAccepted() { try { return sessionStorage.getItem(ACCEPTED) === "1"; } catch (e) { return false; } }
+
+/* ---------- study time: the minutes this visit has been on screen, counted on the device only ----------
+   The study diary asks students for the time spent on the site. The count runs only while the page is visible
+   (a locked phone or another app pauses it), starts after the terms are accepted, and lives in sessionStorage
+   next to the acceptance mark, so it survives moving between pages and disappears when the tab is closed. */
+const TIME = "pt.time";
+const TICK_MS = 5000;
+let _timeSeconds = (() => { try { return Math.max(0, Number(sessionStorage.getItem(TIME)) || 0); } catch (e) { return 0; } })();
+let _timeLast = null;   // when the last tick found the page visible, its time; null while hidden or before acceptance
+function timeCounting() { return document.visibilityState === "visible" && hasAccepted(); }
+function timeTick() {
+  const now = Date.now();
+  if (_timeLast !== null) _timeSeconds += Math.min(Math.max(0, now - _timeLast), 2 * TICK_MS) / 1000;
+  _timeLast = timeCounting() ? now : null;
+  try { sessionStorage.setItem(TIME, String(Math.round(_timeSeconds))); } catch (e) { /* private mode: the count lives in this page only */ }
+  if (window.Alpine && Alpine.store("time")) Alpine.store("time").seconds = hasAccepted() ? Math.floor(_timeSeconds) : null;
+}
+function studySeconds() { timeTick(); return _timeSeconds; }
+document.addEventListener("visibilitychange", timeTick);
+window.addEventListener("pagehide", timeTick);
+setInterval(timeTick, TICK_MS);
+timeTick();   // start counting from the opening of the page, not from the first tick
 
 document.addEventListener("alpine:init", () => {
   // The first screen: the terms must be accepted before anything else, once per visit.
@@ -151,8 +173,16 @@ document.addEventListener("alpine:init", () => {
       try { sessionStorage.setItem(ACCEPTED, "1"); } catch (e) { /* private mode: the gate shows again on the next page */ }
       this.accepted = true;
       document.body.classList.remove("no-scroll");
+      timeTick();
     },
   }));
+
+  // The study time shown in the top bar and at the end of a session.
+  Alpine.store("time", {
+    seconds: hasAccepted() ? Math.floor(_timeSeconds) : null,
+    get minutes() { return this.seconds === null ? 0 : Math.floor(this.seconds / 60); },
+    label() { return "Study time: " + this.minutes + " min"; },
+  });
 
   Alpine.store("toast", {
     text: "", _timer: null,
@@ -214,7 +244,7 @@ document.addEventListener("alpine:init", () => {
     pairs: {}, leftSel: null,
     placed: {}, pickId: null,
     result: null,
-    firstTry: 0, answered: 0, summary: null,
+    firstTry: 0, answered: 0, summary: null, startSeconds: 0,
 
     get step() { return this.steps[this.stepIndex] || null; },
     get total() { return this.planned; },
@@ -258,6 +288,7 @@ document.addEventListener("alpine:init", () => {
       this.steps = buildSession(this.bank, unit, this.size);
       this.planned = this.steps.length;
       this.stepIndex = 0; this.answered = 0; this.firstTry = 0; this.summary = null;
+      this.startSeconds = studySeconds();
       if (!this.planned) { this.error = "There is nothing to practise here yet."; this.phase = "error"; return; }
       this.resetStep(); this.phase = "question";
     },
@@ -316,7 +347,9 @@ document.addEventListener("alpine:init", () => {
     },
     finish() {
       const accuracy = this.planned ? Math.round(100 * this.firstTry / this.planned) : 0;
-      this.summary = { questions: this.planned, correct: this.firstTry, accuracy, advice: advice(accuracy) };
+      const seconds = Math.max(0, studySeconds() - this.startSeconds);
+      this.summary = { questions: this.planned, correct: this.firstTry, accuracy, advice: advice(accuracy),
+                       minutes: seconds < 60 ? "<1" : String(Math.round(seconds / 60)) };
       this.phase = "done";
     },
     restart() { this.start(); },
